@@ -1,0 +1,1213 @@
+{
+  "meta": {
+    "version": "1.0",
+    "month": 11,
+    "month_name": "november",
+    "year": 2026,
+    "total_days": 30
+  },
+  "daily_readings": {
+    "2026-11-01": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-01": {
+          "date": "2026-11-01",
+          "liturgical_date": "Solemnity of All Saints",
+          "liturgical_color": "white",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Revelation 7:2-4, 9-14",
+              "content": "I, John, saw another angel come up from the East,\n\nholding the seal of the living God.\n\nHe cried out in a loud voice to the four angels\n\nwho were given power to damage the land and the sea,\n\n\"Do not damage the land or the sea or the trees\n\nuntil we put the seal on the foreheads of the servants of our God.\"\n\nI heard the number of those who had been marked with the seal,\n\none hundred and forty-four thousand marked\n\nfrom every tribe of the children of Israel.\n\nAfter this I had a vision of a great multitude,\n\nwhich no one could count,\n\nfrom every nation, race, people, and tongue.\n\nThey stood before the throne and before the Lamb,\n\nwearing white robes and holding palm branches in their hands.\n\nThey cried out in a loud voice:\n\n\"Salvation comes from our God, who is seated on the throne,\n\nand from the Lamb.\"\n\nAll the angels stood around the throne\n\nand around the elders and the four living creatures.\n\nThey prostrated themselves before the throne,\n\nworshiped God, and exclaimed:\n\n\"Amen. Blessing and glory, wisdom and thanksgiving,\n\nhonor, power, and might\n\nbe to our God forever and ever. Amen.\"\n\nThen one of the elders spoke up and said to me,\n\n\"Who are these wearing white robes, and where did they come from?\"\n\nI said to him, \"My lord, you are the one who knows.\"\n\nHe said to me,\n\n\"These are the ones who have survived the time of great distress;\n\nthey have washed their robes\n\nand made them white in the Blood of the Lamb.\""
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 24:1bc-2, 3-4ab, 5-6",
+              "content": "R. (see 6) Lord, this is the people that longs to see your face.\n\nThe LORD's are the earth and its fullness;\n\nthe world and those who dwell in it.\n\nFor he founded it upon the seas\n\nand established it upon the rivers.\n\nR. Lord, this is the people that longs to see your face.\n\nWho can ascend the mountain of the LORD?\n\nor who may stand in his holy place?\n\nOne whose hands are sinless, whose heart is clean,\n\nwho desires not what is vain.\n\nR. Lord, this is the people that longs to see your face.\n\nHe shall receive a blessing from the LORD,\n\na reward from God his savior.\n\nSuch is the race that seeks him,\n\nthat seeks the face of the God of Jacob.\n\nR. Lord, this is the people that longs to see your face.",
+              "response": "R. (see 6) Lord, this is the people that longs to see your face."
+            },
+            "second_reading": {
+              "citation": "Reading 2 1 John 3:1-3",
+              "content": "Beloved:\n\nSee what love the Father has bestowed on us\n\nthat we may be called the children of God.\n\nYet so we are.\n\nThe reason the world does not know us\n\nis that it did not know him.\n\nBeloved, we are God's children now;\n\nwhat we shall be has not yet been revealed.\n\nWe do know that when it is revealed we shall be like him,\n\nfor we shall see him as he is.\n\nEveryone who has this hope based on him makes himself pure,\n\nas he is pure."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Matthew 11:28",
+              "content": "R. Alleluia, alleluia.\n\nCome to me, all you who labor and are burdened,\n\nAnd I will give you rest, says the Lord.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Matthew 5:1-12a",
+              "content": "When Jesus saw the crowds, he went up the mountain,\n\nand after he had sat down, his disciples came to him.\n\nHe began to teach them, saying:\n\n\"Blessed are the poor in spirit,\n\nfor theirs is the Kingdom of heaven.\n\nBlessed are they who mourn,\n\nfor they will be comforted.\n\nBlessed are the meek,\n\nfor they will inherit the land.\n\nBlessed are they who hunger and thirst for righteousness,\n\nfor they will be satisfied.\n\nBlessed are the merciful,\n\nfor they will be shown mercy.\n\nBlessed are the clean of heart,\n\nfor they will see God.\n\nBlessed are the peacemakers,\n\nfor they will be called children of God.\n\nBlessed are they who are persecuted for the sake of righteousness,\n\nfor theirs is the Kingdom of heaven.\n\nBlessed are you when they insult you and persecute you\n\nand utter every kind of evil against you falsely because of me.\n\nRejoice and be glad,\n\nfor your reward will be great in heaven.\""
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-02": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-02": {
+          "date": "2026-11-02",
+          "liturgical_date": "The Commemoration of All the Faithful Departed\n\n(All Souls)",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading I Wisdom 3:1-9",
+              "content": "The souls of the just are in the hand of God,\n\nand no torment shall touch them.\n\nThey seemed, in the view of the foolish, to be dead;\n\nand their passing away was thought an affliction\n\nand their going forth from us, utter destruction.\n\nBut they are in peace.\n\nFor if before men, indeed, they be punished,\n\nyet is their hope full of immortality;\n\nchastised a little, they shall be greatly blessed,\n\nbecause God tried them\n\nand found them worthy of himself.\n\nAs gold in the furnace, he proved them,\n\nand as sacrificial offerings he took them to himself.\n\nIn the time of their visitation they shall shine,\n\nand shall dart about as sparks through stubble;\n\nthey shall judge nations and rule over peoples,\n\nand the Lord shall be their King forever.\n\nThose who trust in him shall understand truth,\n\nand the faithful shall abide with him in love:\n\nbecause grace and mercy are with his holy ones,\n\nand his care is with his elect."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 23:1-3a, 3b-4, 5, 6",
+              "content": "R. (1) The Lord is my shepherd; there is nothing I shall want.\n\nor:\n\nR. Though I walk in the valley of darkness, I fear no evil, for you are with me.\n\nThe LORD is my shepherd; I shall not want.\n\nIn verdant pastures he gives me repose;\n\nbeside restful waters he leads me;\n\nhe refreshes my soul.\n\nR. The Lord is my shepherd; there is nothing I shall want.\n\nor:\n\nR. Though I walk in the valley of darkness, I fear no evil, for you are with me.\n\nHe guides me in right paths\n\nfor his name’s sake.\n\nEven though I walk in the dark valley\n\nI fear no evil; for you are at my side\n\nwith your rod and your staff\n\nthat give me courage.\n\nR. The Lord is my shepherd; there is nothing I shall want.\n\nor:\n\nR. Though I walk in the valley of darkness, I fear no evil, for you are with me.\n\nYou spread the table before me\n\nin the sight of my foes;\n\nYou anoint my head with oil;\n\nmy cup overflows.\n\nR. The Lord is my shepherd; there is nothing I shall want.\n\nor:\n\nR. Though I walk in the valley of darkness, I fear no evil, for you are with me.\n\nOnly goodness and kindness follow me\n\nall the days of my life;\n\nand I shall dwell in the house of the LORD\n\nfor years to come.\n\nR. The Lord is my shepherd; there is nothing I shall want.\n\nor:\n\nR. Though I walk in the valley of darkness, I fear no evil, for you are with me.",
+              "response": "R. (1) The Lord is my shepherd; there is nothing I shall want."
+            },
+            "second_reading": {
+              "citation": "Reading II Romans 5:5-11",
+              "content": "Brothers and sisters:\n\nHope does not disappoint,\n\nbecause the love of God has been poured out into our hearts\n\nthrough the Holy Spirit who has been given to us.\n\nFor Christ, while we were still helpless,\n\ndied at the appointed time for the ungodly.\n\nIndeed, only with difficulty does one die for a just person,\n\nthough perhaps for a good person\n\none might even find courage to die.\n\nBut God proves his love for us\n\nin that while we were still sinners Christ died for us.\n\nHow much more then, since we are now justified by his Blood,\n\nwill we be saved through him from the wrath.\n\nIndeed, if, while we were enemies,\n\nwe were reconciled to God through the death of his Son,\n\nhow much more, once reconciled,\n\nwill we be saved by his life.\n\nNot only that,\n\nbut we also boast of God through our Lord Jesus Christ,\n\nthrough whom we have now received reconciliation."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Matthew 25:34",
+              "content": "R. Alleluia, alleluia.\n\nCome, you who are blessed by my Father;\n\ninherit the Kingdom prepared for you from the foundation of the world.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel John 6:37-40",
+              "content": "Jesus said to the crowds:\n\n“Everything that the Father gives me will come to me,\n\nand I will not reject anyone who comes to me,\n\nbecause I came down from heaven not to do my own will\n\nbut the will of the one who sent me.\n\nAnd this is the will of the one who sent me,\n\nthat I should not lose anything of what he gave me,\n\nbut that I should raise it on the last day.\n\nFor this is the will of my Father,\n\nthat everyone who sees the Son and believes in him\n\nmay have eternal life,\n\nand I shall raise him on the last day.”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-03": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-03": {
+          "date": "2026-11-03",
+          "liturgical_date": "Tuesday of the Thirty-first Week in Ordinary Time",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Philippians 2:5-11",
+              "content": "Brothers and sisters:\nHave among yourselves the same attitude\nthat is also yours in Christ Jesus,\nWho, though he was in the form of God,\ndid not regard equality with God\nsomething to be grasped.\nRather, he emptied himself,\ntaking the form of a slave,\ncoming in human likeness;\nand, found human in appearance,\nhe humbled himself,\nbecoming obedient to death,\neven death on a cross.\nBecause of this, God greatly exalted him\nand bestowed on him the name\nthat is above every name,\nthat at the name of Jesus\nevery knee should bend,\nof those in heaven and on earth and under the earth,\nand every tongue confess that\nJesus Christ is Lord,\nto the glory of God the Father."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 22:26b-27, 28-30ab, 30e, 31-32",
+              "content": "R. (26a) I will praise you, Lord, in the assembly of your people.\nI will fulfill my vows before those who fear him.\nThe lowly shall eat their fill;\nthey who seek the LORD shall praise him:\n“May your hearts be ever merry!”\nR. I will praise you, Lord, in the assembly of your people.\nAll the ends of the earth\nshall remember and turn to the LORD;\nAll the families of the nations\nshall bow down before him.\nR. I will praise you, Lord, in the assembly of your people.\nFor dominion is the LORD’s,\nand he rules the nations.\nTo him alone shall bow down\nall who sleep in the earth.\nR. I will praise you, Lord, in the assembly of your people.\nTo him my soul shall live;\nmy descendants shall serve him.\nLet the coming generation be told of the LORD\nthat they may proclaim to a people yet to be born\nthe justice he has shown.\nR. I will praise you, Lord, in the assembly of your people.",
+              "response": "R. (26a) I will praise you, Lord, in the assembly of your people."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Matthew 11:28",
+              "content": "R. Alleluia, alleluia.\nCome to me, all you who labor and are burdened,\nand I will give you rest, says the Lord.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 14:15-24",
+              "content": "One of those at table with Jesus said to him,\n“Blessed is the one who will dine in the Kingdom of God.”\nHe replied to him,\n“A man gave a great dinner to which he invited many.\nWhen the time for the dinner came,\nhe dispatched his servant to say to those invited,\n‘Come, everything is now ready.’\nBut one by one, they all began to excuse themselves.\nThe first said to him,\n‘I have purchased a field and must go to examine it;\nI ask you, consider me excused.’\nAnd another said, ‘I have purchased five yoke of oxen\nand am on my way to evaluate them;\nI ask you, consider me excused.’\nAnd another said, ‘I have just married a woman,\nand therefore I cannot come.’\nThe servant went and reported this to his master.\nThen the master of the house in a rage commanded his servant,\n‘Go out quickly into the streets and alleys of the town\nand bring in here the poor and the crippled, the blind and the lame.’\nThe servant reported, ‘Sir, your orders have been carried out\nand still there is room.’\nThe master then ordered the servant,\n‘Go out to the highways and hedgerows\nand make people come in that my home may be filled.\nFor, I tell you, none of those men who were invited will taste my dinner.’”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-04": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-04": {
+          "date": "2026-11-04",
+          "liturgical_date": "Memorial of Saint Charles Borromeo, Bishop",
+          "liturgical_color": "white",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Phiippians 2:12-18",
+              "content": "My beloved, obedient as you have always been,\nnot only when I am present but all the more now when I am absent,\nwork out your salvation with fear and trembling.\nFor God is the one who, for his good purpose,\nworks in you both to desire and to work.\nDo everything without grumbling or questioning,\nthat you may be blameless and innocent,\nchildren of God without blemish\nin the midst of a crooked and perverse generation,\namong whom you shine like lights in the world,\nas you hold on to the word of life,\nso that my boast for the day of Christ may be\nthat I did not run in vain or labor in vain.\nBut, even if I am poured out as a libation\nupon the sacrificial service of your faith,\nI rejoice and share my joy with all of you.\nIn the same way you also should rejoice and share your joy with me."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 27:1, 4, 13-14",
+              "content": "R. (1a) The Lord is my light and my salvation.\nThe LORD is my light and my salvation;\nwhom should I fear?\nThe LORD is my life’s refuge;\nof whom should I be afraid?\nR. The Lord is my light and my salvation.\nOne thing I ask of the LORD;\nthis I seek:\nTo dwell in the house of the LORD\nall the days of my life,\nThat I may gaze on the loveliness of the LORD\nand contemplate his temple.\nR. The Lord is my light and my salvation.\nI believe that I shall see the bounty of the LORD\nin the land of the living.\nWait for the LORD with courage;\nbe stouthearted, and wait for the LORD.\nR. The Lord is my light and my salvation.",
+              "response": "R. (1a) The Lord is my light and my salvation."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia 1 Peter 4:14",
+              "content": "R. Alleluia, alleluia.\nIf you are insulted for the name of Christ, blessed are you,\nfor the Spirit of God rests upon you.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 14:25-33",
+              "content": "Great crowds were traveling with Jesus,\nand he turned and addressed them,\n“If anyone comes to me without hating his father and mother,\nwife and children, brothers and sisters,\nand even his own life,\nhe cannot be my disciple.\nWhoever does not carry his own cross and come after me\ncannot be my disciple.\nWhich of you wishing to construct a tower\ndoes not first sit down and calculate the cost\nto see if there is enough for its completion?\nOtherwise, after laying the foundation\nand finding himself unable to finish the work\nthe onlookers should laugh at him and say,\n‘This one began to build but did not have the resources to finish.’\nOr what king marching into battle would not first sit down\nand decide whether with ten thousand troops\nhe can successfully oppose another king\nadvancing upon him with twenty thousand troops?\nBut if not, while he is still far away,\nhe will send a delegation to ask for peace terms.\nIn the same way,\neveryone of you who does not renounce all his possessions\ncannot be my disciple.”"
+            }
+          },
+          "saint_of_day": {
+            "name": "Charles Borromeo, Bishop",
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-05": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-05": {
+          "date": "2026-11-05",
+          "liturgical_date": "Thursday of the Thirty-first Week in Ordinary Time",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Philippians 3:3-8a",
+              "content": "Brothers and sisters:\nWe are the circumcision,\nwe who worship through the Spirit of God,\nwho boast in Christ Jesus and do not put our confidence in flesh,\nalthough I myself have grounds for confidence even in the flesh.\n\nIf anyone else thinks he can be confident in flesh, all the more can I.\nCircumcised on the eighth day,\nof the race of Israel, of the tribe of Benjamin,\na Hebrew of Hebrew parentage,\nin observance of the law a Pharisee,\nin zeal I persecuted the Church,\nin righteousness based on the law I was blameless.\n\nBut whatever gains I had,\nthese I have come to consider a loss because of Christ.\nMore than that, I even consider everything as a loss\nbecause of the supreme good of knowing Christ Jesus my Lord."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 105:2-3, 4-5, 6-7",
+              "content": "R. (3b) Let hearts rejoice who search for the Lord.\nor:\nR. Alleluia.\nSing to him, sing his praise,\nproclaim all his wondrous deeds.\nGlory in his holy name;\nrejoice, O hearts that seek the LORD!\nR. Let hearts rejoice who search for the Lord.\nor:\nR. Alleluia.\nLook to the LORD in his strength;\nseek to serve him constantly.\nRecall the wondrous deeds that he has wrought,\nhis portents, and the judgments he has uttered.\nR. Let hearts rejoice who search for the Lord.\nor:\nR. Alleluia.\nYou descendants of Abraham, his servants,\nsons of Jacob, his chosen ones!\nHe, the LORD, is our God;\nthroughout the earth his judgments prevail.\nR. Let hearts rejoice who search for the Lord.\nor:\nR. Alleluia.",
+              "response": "R. (3b) Let hearts rejoice who search for the Lord."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Matthew 11:28",
+              "content": "R. Alleluia, alleluia.\nCome to me, all you who labor and are burdened,\nand I will give you rest, says the Lord.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 15:1-10",
+              "content": "The tax collectors and sinners were all drawing near to listen to Jesus,\nbut the Pharisees and scribes began to complain, saying,\n“This man welcomes sinners and eats with them.”\nSo Jesus addressed this parable to them.\n“What man among you having a hundred sheep and losing one of them\nwould not leave the ninety-nine in the desert\nand go after the lost one until he finds it?\nAnd when he does find it,\nhe sets it on his shoulders with great joy\nand, upon his arrival home,\nhe calls together his friends and neighbors and says to them,\n‘Rejoice with me because I have found my lost sheep.’\nI tell you, in just the same way\nthere will be more joy in heaven over one sinner who repents\nthan over ninety-nine righteous people\nwho have no need of repentance.\n\n“Or what woman having ten coins and losing one\nwould not light a lamp and sweep the house,\nsearching carefully until she finds it?\nAnd when she does find it,\nshe calls together her friends and neighbors\nand says to them,\n‘Rejoice with me because I have found the coin that I lost.’\nIn just the same way, I tell you,\nthere will be rejoicing among the angels of God\nover one sinner who repents.”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-06": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-06": {
+          "date": "2026-11-06",
+          "liturgical_date": "Friday of the Thirty-first Week in Ordinary Time",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Philippians 3:17—4:1",
+              "content": "Join with others in being imitators of me, brothers and sisters,\nand observe those who thus conduct themselves\naccording to the model you have in us.\nFor many, as I have often told you\nand now tell you even in tears,\nconduct themselves as enemies of the cross of Christ.\nTheir end is destruction.\nTheir God is their stomach;\ntheir glory is in their “shame.”\nTheir minds are occupied with earthly things.\nBut our citizenship is in heaven,\nand from it we also await a savior, the Lord Jesus Christ.\nHe will change our lowly body\nto conform with his glorified Body\nby the power that enables him also\nto bring all things into subjection to himself.\n\nTherefore, my brothers and sisters,\nwhom I love and long for, my joy and crown,\nin this way stand firm in the Lord, beloved."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 122:1-2, 3-4ab, 4cd-5",
+              "content": "R. (1) Let us go rejoicing to the house of the Lord.\nI rejoiced because they said to me,\n“We will go up to the house of the LORD.”\nAnd now we have set foot\nwithin your gates, O Jerusalem.\nR. Let us go rejoicing to the house of the Lord.\nJerusalem, built as a city\nwith compact unity.\nTo it the tribes go up,\nthe tribes of the LORD.\nR. Let us go rejoicing to the house of the Lord.\nAccording to the decree for Israel,\nto give thanks to the name of the LORD.\nIn it are set up judgment seats,\nseats for the house of David.\nR. Let us go rejoicing to the house of the Lord.",
+              "response": "R. (1) Let us go rejoicing to the house of the Lord."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia 1 John 2:5",
+              "content": "R. Alleluia, alleluia.\nWhoever keeps the word of Christ,\nthe love of God is truly perfected in him.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 16:1-8",
+              "content": "Jesus said to his disciples, “A rich man had a steward\nwho was reported to him for squandering his property.\nHe summoned him and said,\n‘What is this I hear about you?\nPrepare a full account of your stewardship,\nbecause you can no longer be my steward.’\nThe steward said to himself, ‘What shall I do,\nnow that my master is taking the position of steward away from me?\nI am not strong enough to dig and I am ashamed to beg.\nI know what I shall do so that,\nwhen I am removed from the stewardship,\nthey may welcome me into their homes.’\nHe called in his master’s debtors one by one.\nTo the first he said, ‘How much do you owe my master?’\nHe replied, ‘One hundred measures of olive oil.’\nHe said to him, ‘Here is your promissory note.\nSit down and quickly write one for fifty.’\nThen to another he said, ‘And you, how much do you owe?’\nHe replied, ‘One hundred measures of wheat.’\nHe said to him, ‘Here is your promissory note;\nwrite one for eighty.’\nAnd the master commended that dishonest steward for acting prudently.\nFor the children of this world\nare more prudent in dealing with their own generation\nthan the children of light.”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-07": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-07": {
+          "date": "2026-11-07",
+          "liturgical_date": "Saturday of the Thirty-first Week in Ordinary Time",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Philippians 4:10-19",
+              "content": "Brothers and sisters:\nI rejoice greatly in the Lord\nthat now at last you revived your concern for me.\nYou were, of course, concerned about me but lacked an opportunity.\nNot that I say this because of need,\nfor I have learned, in whatever situation I find myself,\nto be self-sufficient.\nI know indeed how to live in humble circumstances;\nI know also how to live with abundance.\nIn every circumstance and in all things\nI have learned the secret of being well fed and of going hungry,\nof living in abundance and of being in need.\nI have the strength for everything through him who empowers me.\nStill, it was kind of you to share in my distress.\n\nYou Philippians indeed know that at the beginning of the Gospel,\nwhen I left Macedonia,\nnot a single church shared with me\nin an account of giving and receiving, except you alone.\nFor even when I was at Thessalonica\nyou sent me something for my needs,\nnot only once but more than once.\nIt is not that I am eager for the gift;\nrather, I am eager for the profit that accrues to your account.\nI have received full payment and I abound.\nI am very well supplied because of what I received from you\nthrough Epaphroditus,\n“a fragrant aroma,” an acceptable sacrifice, pleasing to God.\nMy God will fully supply whatever you need,\nin accord with his glorious riches in Christ Jesus."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 112:1b-2, 5-6, 8a, 9",
+              "content": "R. Blessed the man who fears the Lord.\nor:\nR. Alleluia.\nBlessed the man who fears the LORD,\nwho greatly delights in his commands.\nHis posterity shall be mighty upon the earth;\nthe upright generation shall be blessed.\nR. Blessed the man who fears the Lord.\nor:\nR. Alleluia.\nWell for the man who is gracious and lends,\nwho conducts his affairs with justice;\nHe shall never be moved;\nthe just one shall be in everlasting remembrance.\nR. Blessed the man who fears the Lord.\nor:\nR. Alleluia.\nHis heart is steadfast; he shall not fear.\nLavishly he gives to the poor;\nhis generosity shall endure forever;\nhis horn shall be exalted in glory.\nR. Blessed the man who fears the Lord.\nor:\nR. Alleluia.",
+              "response": "R. Blessed the man who fears the Lord."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia 2 Corinthians 8:9",
+              "content": "R. Alleluia, alleluia.\nJesus Christ became poor although he was rich,\nSo that by his poverty you might become rich.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 16:9-15",
+              "content": "Jesus said to his disciples:\n“I tell you, make friends for yourselves with dishonest wealth,\nso that when it fails, you will be welcomed into eternal dwellings.\nThe person who is trustworthy in very small matters\nis also trustworthy in great ones;\nand the person who is dishonest in very small matters\nis also dishonest in great ones.\nIf, therefore, you are not trustworthy with dishonest wealth,\nwho will trust you with true wealth?\nIf you are not trustworthy with what belongs to another,\nwho will give you what is yours?\nNo servant can serve two masters.\nHe will either hate one and love the other,\nor be devoted to one and despise the other.\nYou cannot serve God and mammon.”\n\nThe Pharisees, who loved money,\nheard all these things and sneered at him.\nAnd he said to them,\n“You justify yourselves in the sight of others,\nbut God knows your hearts;\nfor what is of human esteem is an abomination in the sight of God.”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-08": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-08": {
+          "date": "2026-11-08",
+          "liturgical_date": "Thirty-second Sunday in Ordinary Time",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Wisdom 6:12-16",
+              "content": "Resplendent and unfading is wisdom,\nand she is readily perceived by those who love her,\nand found by those who seek her.\nShe hastens to make herself known in anticipation of their desire;\nWhoever watches for her at dawn shall not be disappointed,\nfor he shall find her sitting by his gate.\nFor taking thought of wisdom is the perfection of prudence,\nand whoever for her sake keeps vigil\nshall quickly be free from care;\nbecause she makes her own rounds, seeking those worthy of her,\nand graciously appears to them in the ways,\nand meets them with all solicitude."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 63:2, 3-4, 5-6, 7-8",
+              "content": "R. (2b) My soul is thirsting for you, O Lord my God.\nO God, you are my God whom I seek;\nfor you my flesh pines and my soul thirsts\nlike the earth, parched, lifeless and without water.\nR. My soul is thirsting for you, O Lord my God.\nThus have I gazed toward you in the sanctuary\nto see your power and your glory,\nFor your kindness is a greater good than life;\nmy lips shall glorify you.\nR. My soul is thirsting for you, O Lord my God.\nThus will I bless you while I live;\nlifting up my hands, I will call upon your name.\nAs with the riches of a banquet shall my soul be satisfied,\nand with exultant lips my mouth shall praise you.\nR. My soul is thirsting for you, O Lord my God.\nI will remember you upon my couch,\nand through the night-watches I will meditate on you:\nYou are my help,\nand in the shadow of your wings I shout for joy.\nR. My soul is thirsting for you, O Lord my God.",
+              "response": "R. (2b) My soul is thirsting for you, O Lord my God."
+            },
+            "second_reading": {
+              "citation": "Reading 2 1 Thessalonians 4:13-18",
+              "content": "We do not want you to be unaware, brothers and sisters,\nabout those who have fallen asleep,\nso that you may not grieve like the rest, who have no hope.\nFor if we believe that Jesus died and rose,\nso too will God, through Jesus,\nbring with him those who have fallen asleep.\nIndeed, we tell you this, on the word of the Lord,\nthat we who are alive,\nwho are left until the coming of the Lord,\nwill surely not precede those who have fallen asleep.\nFor the Lord himself, with a word of command,\nwith the voice of an archangel and with the trumpet of God,\nwill come down from heaven,\nand the dead in Christ will rise first.\nThen we who are alive, who are left,\nwill be caught up together with them in the clouds\nto meet the Lord in the air.\nThus we shall always be with the Lord.\nTherefore, console one another with these words."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Matthew 24:42a, 44",
+              "content": "R. Alleluia, alleluia.\nStay awake and be ready!\nFor you do not know on what day your Lord will come.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Matthew 25:1-13",
+              "content": "Jesus told his disciples this parable:\n\"The kingdom of heaven will be like ten virgins\nwho took their lamps and went out to meet the bridegroom.\nFive of them were foolish and five were wise.\nThe foolish ones, when taking their lamps,\nbrought no oil with them,\nbut the wise brought flasks of oil with their lamps.\nSince the bridegroom was long delayed,\nthey all became drowsy and fell asleep.\nAt midnight, there was a cry,\n'Behold, the bridegroom! Come out to meet him!'\nThen all those virgins got up and trimmed their lamps.\nThe foolish ones said to the wise,\n'Give us some of your oil,\nfor our lamps are going out.'\nBut the wise ones replied,\n'No, for there may not be enough for us and you.\nGo instead to the merchants and buy some for yourselves.'\nWhile they went off to buy it,\nthe bridegroom came\nand those who were ready went into the wedding feast with him.\nThen the door was locked.\nAfterwards the other virgins came and said,\n'Lord, Lord, open the door for us!'\nBut he said in reply,\n'Amen, I say to you, I do not know you.'\nTherefore, stay awake,\nfor you know neither the day nor the hour.\""
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-09": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-09": {
+          "date": "2026-11-09",
+          "liturgical_date": "Feast of the Dedication of the Lateran Basilica in Rome",
+          "liturgical_color": "white",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Ezekiel 47:1-2, 8-9, 12",
+              "content": "The angel brought me\n\nback to the entrance of the temple,\n\nand I saw water flowing out\n\nfrom beneath the threshold of the temple toward the east,\n\nfor the façade of the temple was toward the east;\n\nthe water flowed down from the southern side of the temple,\n\nsouth of the altar.\n\nHe led me outside by the north gate,\n\nand around to the outer gate facing the east,\n\nwhere I saw water trickling from the southern side.\n\nHe said to me,\n\n\"This water flows into the eastern district down upon the Arabah,\n\nand empties into the sea, the salt waters, which it makes fresh.\n\nWherever the river flows,\n\nevery sort of living creature that can multiply shall live,\n\nand there shall be abundant fish,\n\nfor wherever this water comes the sea shall be made fresh.\n\nAlong both banks of the river, fruit trees of every kind shall grow;\n\ntheir leaves shall not fade, nor their fruit fail.\n\nEvery month they shall bear fresh fruit,\n\nfor they shall be watered by the flow from the sanctuary.\n\nTheir fruit shall serve for food, and their leaves for medicine.\""
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 46:2-3, 5-6, 8-9",
+              "content": "R. (5) The waters of the river gladden the city of God, the holy dwelling of the Most High!\n\nGod is our refuge and our strength,\n\nan ever-present help in distress.\n\nTherefore, we fear not, though the earth be shaken\n\nand mountains plunge into the depths of the sea.\n\nR. The waters of the river gladden the city of God, the holy dwelling of the Most High!\n\nThere is a stream whose runlets gladden the city of God,\n\nthe holy dwelling of the Most High.\n\nGod is in its midst; it shall not be disturbed;\n\nGod will help it at the break of dawn.\n\nR. The waters of the river gladden the city of God, the holy dwelling of the Most High!\n\nThe LORD of hosts is with us;\n\nour stronghold is the God of Jacob.\n\nCome! behold the deeds of the LORD,\n\nthe astounding things he has wrought on earth.\n\nR. The waters of the river gladden the city of God, the holy dwelling of the Most High!",
+              "response": "R. (5) The waters of the river gladden the city of God, the holy dwelling of the Most High!"
+            },
+            "second_reading": {
+              "citation": "Reading 2 1 Corinthians 3:9c-11, 16-17",
+              "content": "Brothers and sisters:\n\nYou are God's building.\n\nAccording to the grace of God given to me,\n\nlike a wise master builder I laid a foundation,\n\nand another is building upon it.\n\nBut each one must be careful how he builds upon it,\n\nfor no one can lay a foundation other than the one that is there,\n\nnamely, Jesus Christ.\n\nDo you not know that you are the temple of God,\n\nand that the Spirit of God dwells in you?\n\nIf anyone destroys God's temple,\n\nGod will destroy that person;\n\nfor the temple of God, which you are, is holy."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia 2 Chronicles 7:16",
+              "content": "R. Alleluia, alleluia.\n\nI have chosen and consecrated this house, says the Lord,\n\nthat my name may be there forever.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel John 2:13-22",
+              "content": "Since the Passover of the Jews was near,\n\nJesus went up to Jerusalem.\n\nHe found in the temple area those who sold oxen, sheep, and doves,\n\nas well as the money-changers seated there.\n\nHe made a whip out of cords\n\nand drove them all out of the temple area, with the sheep and oxen,\n\nand spilled the coins of the money-changers\n\nand overturned their tables,\n\nand to those who sold doves he said,\n\n\"Take these out of here,\n\nand stop making my Father's house a marketplace.\"\n\nHis disciples recalled the words of Scripture,\n\nZeal for your house will consume me.\n\nAt this the Jews answered and said to him,\n\n\"What sign can you show us for doing this?\"\n\nJesus answered and said to them,\n\n\"Destroy this temple and in three days I will raise it up.\"\n\nThe Jews said,\n\n\"This temple has been under construction for forty-six years,\n\nand you will raise it up in three days?\"\n\nBut he was speaking about the temple of his Body.\n\nTherefore, when he was raised from the dead,\n\nhis disciples remembered that he had said this,\n\nand they came to believe the Scripture\n\nand the word Jesus had spoken."
+            }
+          },
+          "saint_of_day": {
+            "name": "the Dedication of the Lateran Basilica in Rome",
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-10": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-10": {
+          "date": "2026-11-10",
+          "liturgical_date": "Memorial of Saint Leo the Great, Pope and Doctor of the Church",
+          "liturgical_color": "white",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Titus 2:1-8, 11-14",
+              "content": "Beloved:\nYou must say what is consistent with sound doctrine,\nnamely, that older men should be temperate, dignified,\nself-controlled, sound in faith, love, and endurance.\nSimilarly, older women should be reverent in their behavior,\nnot slanderers, not addicted to drink,\nteaching what is good, so that they may train younger women\nto love their husbands and children,\nto be self-controlled, chaste, good homemakers,\nunder the control of their husbands,\nso that the word of God may not be discredited.\n\nUrge the younger men, similarly, to control themselves,\nshowing yourself as a model of good deeds in every respect,\nwith integrity in your teaching, dignity, and sound speech\nthat cannot be criticized,\nso that the opponent will be put to shame\nwithout anything bad to say about us.\n\nFor the grace of God has appeared, saving all\nand training us to reject godless ways and worldly desires\nand to live temperately, justly, and devoutly in this age,\nas we await the blessed hope,\nthe appearance of the glory of the great God\nand of our savior Jesus Christ,\nwho gave himself for us to deliver us from all lawlessness\nand to cleanse for himself a people as his own,\neager to do what is good."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 37:3-4, 18 and 23, 27 and 29",
+              "content": "R. (39a) The salvation of the just comes from the Lord.\nTrust in the LORD and do good,\nthat you may dwell in the land and be fed in security.\nTake delight in the LORD,\nand he will grant you your heart’s requests.\nR. The salvation of the just comes from the Lord.\nThe LORD watches over the lives of the wholehearted;\ntheir inheritance lasts forever.\nBy the LORD are the steps of a man made firm,\nand he approves his way.\nR. The salvation of the just comes from the Lord.\nTurn from evil and do good,\nthat you may abide forever;\nThe just shall possess the land\nand dwell in it forever.\nR. The salvation of the just comes from the Lord.",
+              "response": "R. (39a) The salvation of the just comes from the Lord."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia John 14:23",
+              "content": "R. Alleluia, alleluia.\nWhoever loves me will keep my word,\nand my Father will love him,\nand we will come to him.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 17:7-10",
+              "content": "Jesus said to the Apostles:\n“Who among you would say to your servant\nwho has just come in from plowing or tending sheep in the field,\n‘Come here immediately and take your place at table’?\nWould he not rather say to him,\n‘Prepare something for me to eat.\nPut on your apron and wait on me while I eat and drink.\nYou may eat and drink when I am finished’?\nIs he grateful to that servant because he did what was commanded?\nSo should it be with you.\nWhen you have done all you have been commanded, say,\n‘We are unprofitable servants;\nwe have done what we were obliged to do.’”"
+            }
+          },
+          "saint_of_day": {
+            "name": "Leo the Great, Pope and Doctor of the Church",
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-11": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-11": {
+          "date": "2026-11-11",
+          "liturgical_date": "Memorial of Saint Martin of Tours, Bishop",
+          "liturgical_color": "white",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Titus 3:1-7",
+              "content": "Beloved:\nRemind them to be under the control of magistrates and authorities,\nto be obedient, to be open to every good enterprise.\nThey are to slander no one, to be peaceable, considerate,\nexercising all graciousness toward everyone.\nFor we ourselves were once foolish, disobedient, deluded,\nslaves to various desires and pleasures,\nliving in malice and envy,\nhateful ourselves and hating one another.\n\nBut when the kindness and generous love\nof God our savior appeared,\nnot because of any righteous deeds we had done\nbut because of his mercy,\nhe saved us through the bath of rebirth\nand renewal by the Holy Spirit,\nwhom he richly poured out on us\nthrough Jesus Christ our savior,\nso that we might be justified by his grace\nand become heirs in hope of eternal life."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 23:1b-3a, 3bc-4, 5, 6",
+              "content": "R. (1) The Lord is my shepherd; there is nothing I shall want.\nThe LORD is my shepherd; I shall not want.\nIn verdant pastures he gives me repose;\nBeside restful waters he leads me;\nhe refreshes my soul.\nR. The Lord is my shepherd; there is nothing I shall want.\nHe guides me in right paths\nfor his name’s sake.\nEven though I walk in the dark valley\nI fear no evil; for you are at my side\nWith your rod and your staff\nthat give me courage.\nR. The Lord is my shepherd; there is nothing I shall want.\nYou spread the table before me\nin the sight of my foes;\nYou anoint my head with oil;\nmy cup overflows.\nR. The Lord is my shepherd; there is nothing I shall want.\nOnly goodness and kindness follow me\nall the days of my life;\nAnd I shall dwell in the house of the LORD\nfor years to come.\nR. The Lord is my shepherd; there is nothing I shall want.",
+              "response": "R. (1) The Lord is my shepherd; there is nothing I shall want."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia 1 Thessalonians 5:18",
+              "content": "R. Alleluia, alleluia.\nIn all circumstances, give thanks,\nfor this is the will of God for you in Christ Jesus.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 17:11-19",
+              "content": "As Jesus continued his journey to Jerusalem,\nhe traveled through Samaria and Galilee.\nAs he was entering a village, ten lepers met him.\nThey stood at a distance from him and raised their voice, saying,\n“Jesus, Master! Have pity on us!”\nAnd when he saw them, he said,\n“Go show yourselves to the priests.”\nAs they were going they were cleansed.\nAnd one of them, realizing he had been healed,\nreturned, glorifying God in a loud voice;\nand he fell at the feet of Jesus and thanked him.\nHe was a Samaritan.\nJesus said in reply,\n“Ten were cleansed, were they not?\nWhere are the other nine?\nHas none but this foreigner returned to give thanks to God?”\nThen he said to him, “Stand up and go;\nyour faith has saved you.”"
+            }
+          },
+          "saint_of_day": {
+            "name": "Martin of Tours, Bishop",
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-12": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-12": {
+          "date": "2026-11-12",
+          "liturgical_date": "Memorial of Saint Josaphat, Bishop and Martyr",
+          "liturgical_color": "red",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Philemon 7-20",
+              "content": "Beloved:\nI have experienced much joy and encouragement from your love,\nbecause the hearts of the holy ones\nhave been refreshed by you, brother.\nTherefore, although I have the full right in Christ\nto order you to do what is proper,\nI rather urge you out of love,\nbeing as I am, Paul, an old man,\nand now also a prisoner for Christ Jesus.\nI urge you on behalf of my child Onesimus,\nwhose father I have become in my imprisonment,\nwho was once useless to you but is now useful to both you and me.\nI am sending him, that is, my own heart, back to you.\nI should have liked to retain him for myself,\nso that he might serve me on your behalf\nin my imprisonment for the Gospel,\nbut I did not want to do anything without your consent,\nso that the good you do might not be forced but voluntary.\nPerhaps this is why he was away from you for a while,\nthat you might have him back forever,\nno longer as a slave but more than a slave, a brother,\nbeloved especially to me, but even more so to you,\nas a man and in the Lord.\nSo if you regard me as a partner, welcome him as you would me.\nAnd if he has done you any injustice\nor owes you anything, charge it to me.\nI, Paul, write this in my own hand: I will pay.\nMay I not tell you that you owe me your very self.\nYes, brother, may I profit from you in the Lord.\nRefresh my heart in Christ."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 146:7, 8-9a, 9bc-10",
+              "content": "R. (5a) Blessed is he whose help is the God of Jacob.\nor:\nR. Alleluia.\nThe LORD secures justice for the oppressed,\ngives food to the hungry.\nThe LORD sets captives free.\nR. Blessed is he whose help is the God of Jacob.\nor:\nR. Alleluia.\nThe LORD gives sight to the blind.\nThe LORD raises up those who were bowed down;\nthe LORD loves the just.\nThe LORD protects strangers.\nR. Blessed is he whose help is the God of Jacob.\nor:\nR. Alleluia.\nThe fatherless and the widow he sustains,\nbut the way of the wicked he thwarts.\nThe LORD shall reign forever;\nyour God, O Zion, through all generations. Alleluia.\nR. Blessed is he whose help is the God of Jacob.\nor:\nR. Alleluia.",
+              "response": "R. (5a) Blessed is he whose help is the God of Jacob."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia John 15:5",
+              "content": "R. Alleluia, alleluia.\nI am the vine, you are the branches, says the Lord:\nwhoever remains in me and I in him will bear much fruit.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 17:20-25",
+              "content": "Asked by the Pharisees when the Kingdom of God would come,\nJesus said in reply,\n“The coming of the Kingdom of God cannot be observed,\nand no one will announce, ‘Look, here it is,’ or, ‘There it is.’\nFor behold, the Kingdom of God is among you.”\n\nThen he said to his disciples,\n“The days will come when you will long to see\none of the days of the Son of Man, but you will not see it.\nThere will be those who will say to you,\n‘Look, there he is,’ or ‘Look, here he is.’\nDo not go off, do not run in pursuit.\nFor just as lightning flashes\nand lights up the sky from one side to the other,\nso will the Son of Man be in his day.\nBut first he must suffer greatly and be rejected by this generation.”"
+            }
+          },
+          "saint_of_day": {
+            "name": "Josaphat, Bishop and Martyr",
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-13": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-13": {
+          "date": "2026-11-13",
+          "liturgical_date": "Memorial of Saint Frances Xavier Cabrini, Virgin [In the Dioceses of the United States]",
+          "liturgical_color": "white",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 2 John 4-9",
+              "content": "[Chosen Lady:]\nI rejoiced greatly to find some of your children walking in the truth\njust as we were commanded by the Father.\nBut now, Lady, I ask you,\nnot as though I were writing a new commandment\nbut the one we have had from the beginning:\nlet us love one another.\nFor this is love, that we walk according to his commandments;\nthis is the commandment, as you heard from the beginning,\nin which you should walk.\n\nMany deceivers have gone out into the world,\nthose who do not acknowledge Jesus Christ as coming in the flesh;\nsuch is the deceitful one and the antichrist.\nLook to yourselves that you do not lose what we worked for\nbut may receive a full recompense.\nAnyone who is so “progressive”\nas not to remain in the teaching of the Christ does not have God;\nwhoever remains in the teaching has the Father and the Son."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 119:1, 2, 10, 11, 17, 18",
+              "content": "R. (1b) Blessed are they who follow the law of the Lord!\nBlessed are they whose way is blameless,\nwho walk in the law of the LORD.\nR. Blessed are they who follow the law of the Lord!\nBlessed are they who observe his decrees,\nwho seek him with all their heart.\nR. Blessed are they who follow the law of the Lord!\nWith all my heart I seek you;\nlet me not stray from your commands.\nR. Blessed are they who follow the law of the Lord!\nWithin my heart I treasure your promise,\nthat I may not sin against you.\nR. Blessed are they who follow the law of the Lord!\nBe good to your servant, that I may live\nand keep your words.\nR. Blessed are they who follow the law of the Lord!\nOpen my eyes, that I may consider\nthe wonders of your law.\nR. Blessed are they who follow the law of the Lord!",
+              "response": "R. (1b) Blessed are they who follow the law of the Lord!"
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Luke 21:28",
+              "content": "R. Alleluia, alleluia.\nStand erect and raise your heads\nbecause your redemption is at hand.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 17:26-37",
+              "content": "Jesus said to his disciples:\n“As it was in the days of Noah,\nso it will be in the days of the Son of Man;\nthey were eating and drinking,\nmarrying and giving in marriage up to the day\nthat Noah entered the ark,\nand the flood came and destroyed them all.\nSimilarly, as it was in the days of Lot:\nthey were eating, drinking, buying,\nselling, planting, building;\non the day when Lot left Sodom,\nfire and brimstone rained from the sky to destroy them all.\nSo it will be on the day the Son of Man is revealed.\nOn that day, someone who is on the housetop\nand whose belongings are in the house\nmust not go down to get them,\nand likewise one in the field\nmust not return to what was left behind.\nRemember the wife of Lot.\nWhoever seeks to preserve his life will lose it,\nbut whoever loses it will save it.\nI tell you, on that night there will be two people in one bed;\none will be taken, the other left.\nAnd there will be two women grinding meal together;\none will be taken, the other left.”\nThey said to him in reply, “Where, Lord?”\nHe said to them, “Where the body is,\nthere also the vultures will gather.”"
+            }
+          },
+          "saint_of_day": {
+            "name": "Frances Xavier Cabrini, Virgin [In the Dioceses of the United States]",
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-14": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-14": {
+          "date": "2026-11-14",
+          "liturgical_date": "Saturday of the Thirty-second Week in Ordinary Time",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 3 John 5-8",
+              "content": "Beloved, you are faithful in all you do for the brothers and sisters,\nespecially for strangers;\nthey have testified to your love before the Church.\nPlease help them in a way worthy of God to continue their journey.\nFor they have set out for the sake of the Name\nand are accepting nothing from the pagans.\nTherefore, we ought to support such persons,\nso that we may be co-workers in the truth."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 112:1-2, 3-4, 5-6",
+              "content": "R. Blessed the man who fears the Lord.\nor:\nR. Alleluia.\nBlessed the man who fears the LORD,\nwho greatly delights in his commands.\nHis posterity shall be mighty upon the earth;\nthe upright generation shall be blessed.\nR. Blessed the man who fears the Lord.\nor:\nR. Alleluia.\nWealth and riches shall be in his house;\nhis generosity shall endure forever.\nLight shines through the darkness for the upright;\nhe is gracious and merciful and just.\nR. Blessed the man who fears the Lord.\nor:\nR. Alleluia.\nWell for the man who is gracious and lends,\nwho conducts his affairs with justice;\nHe shall never be moved;\nthe just one shall be in everlasting remembrance.\nR. Blessed the man who fears the Lord.\nor:\nR. Alleluia.",
+              "response": "R. Blessed the man who fears the Lord."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia See 2 Thessalonians 2:14",
+              "content": "R. Alleluia, alleluia.\nGod has called us through the Gospel,\nto possess the glory of our Lord Jesus Christ.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 18:1-8",
+              "content": "Jesus told his disciples a parable\nabout the necessity for them to pray always without becoming weary.\nHe said, “There was a judge in a certain town\nwho neither feared God nor respected any human being.\nAnd a widow in that town used to come to him and say,\n‘Render a just decision for me against my adversary.’\nFor a long time the judge was unwilling, but eventually he thought,\n‘While it is true that I neither fear God nor respect any human being,\nbecause this widow keeps bothering me\nI shall deliver a just decision for her\nlest she finally come and strike me.’”\nThe Lord said, “Pay attention to what the dishonest judge says.\nWill not God then secure the rights of his chosen ones\nwho call out to him day and night?\nWill he be slow to answer them?\nI tell you, he will see to it that justice is done for them speedily.\nBut when the Son of Man comes, will he find faith on earth?”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-15": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-15": {
+          "date": "2026-11-15",
+          "liturgical_date": "Thirty-third Sunday in Ordinary Time",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Proverbs 31:10-13, 19-20, 30-31",
+              "content": "When one finds a worthy wife,\nher value is far beyond pearls.\nHer husband, entrusting his heart to her,\nhas an unfailing prize.\nShe brings him good, and not evil,\nall the days of her life.\nShe obtains wool and flax\nand works with loving hands.\nShe puts her hands to the distaff,\nand her fingers ply the spindle.\nShe reaches out her hands to the poor,\nand extends her arms to the needy.\nCharm is deceptive and beauty fleeting;\nthe woman who fears the LORD is to be praised.\nGive her a reward for her labors,\nand let her works praise her at the city gates."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 128:1-2, 3, 4-5",
+              "content": "R. (cf. 1a) Blessed are those who fear the Lord.\nBlessed are you who fear the LORD,\nwho walk in his ways!\nFor you shall eat the fruit of your handiwork;\nblessed shall you be, and favored.\nR. Blessed are those who fear the Lord.\nYour wife shall be like a fruitful vine\nin the recesses of your home;\nYour children like olive plants\naround your table.\nR. Blessed are those who fear the Lord.\nBehold, thus is the man blessed\nwho fears the LORD.\nThe LORD bless you from Zion:\nmay you see the prosperity of Jerusalem\nall the days of your life.\nR. Blessed are those who fear the Lord.",
+              "response": "R. (cf. 1a) Blessed are those who fear the Lord."
+            },
+            "second_reading": {
+              "citation": "Reading 2 1 Thessalonians 5:1-6",
+              "content": "Concerning times and seasons, brothers and sisters,\nyou have no need for anything to be written to you.\nFor you yourselves know very well that the day of the Lord will come\nlike a thief at night.\nWhen people are saying, \"Peace and security, \"\nthen sudden disaster comes upon them,\nlike labor pains upon a pregnant woman,\nand they will not escape.\n\nBut you, brothers and sisters, are not in darkness,\nfor that day to overtake you like a thief.\nFor all of you are children of the light\nand children of the day.\nWe are not of the night or of darkness.\nTherefore, let us not sleep as the rest do,\nbut let us stay alert and sober."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia John 15:4a, 5b",
+              "content": "R. Alleluia, alleluia.\nRemain in me as I remain in you, says the Lord.\nWhoever remains in me bears much fruit.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Matthew 25:14-30",
+              "content": "Jesus told his disciples this parable:\n\"A man going on a journey\ncalled in his servants and entrusted his possessions to them.\nTo one he gave five talents; to another, two; to a third, one--\nto each according to his ability.\nThen he went away.\nImmediately the one who received five talents went and traded with them,\nand made another five.\nLikewise, the one who received two made another two.\nBut the man who received one went off and dug a hole in the ground\nand buried his master's money.\n\n\"After a long time\nthe master of those servants came back\nand settled accounts with them.\nThe one who had received five talents came forward\nbringing the additional five.\nHe said, 'Master, you gave me five talents.\nSee, I have made five more.'\nHis master said to him, 'Well done, my good and faithful servant.\nSince you were faithful in small matters,\nI will give you great responsibilities.\nCome, share your master's joy.'\nThen the one who had received two talents also came forward and said,\n'Master, you gave me two talents.\nSee, I have made two more.'\nHis master said to him, 'Well done, my good and faithful servant.\nSince you were faithful in small matters,\nI will give you great responsibilities.\nCome, share your master's joy.'\nThen the one who had received the one talent came forward and said,\n'Master, I knew you were a demanding person,\nharvesting where you did not plant\nand gathering where you did not scatter;\nso out of fear I went off and buried your talent in the ground.\nHere it is back.'\nHis master said to him in reply, 'You wicked, lazy servant!\nSo you knew that I harvest where I did not plant\nand gather where I did not scatter?\nShould you not then have put my money in the bank\nso that I could have got it back with interest on my return?\nNow then! Take the talent from him and give it to the one with ten.\nFor to everyone who has,\nmore will be given and he will grow rich;\nbut from the one who has not,\neven what he has will be taken away.\nAnd throw this useless servant into the darkness outside,\nwhere there will be wailing and grinding of teeth.'\""
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-16": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-16": {
+          "date": "2026-11-16",
+          "liturgical_date": "Monday of the Thirty-third Week in Ordinary Time",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Revelation 1:1-4; 2:1-5",
+              "content": "The revelation of Jesus Christ, which God gave to him,\nto show his servants what must happen soon.\nHe made it known by sending his angel to his servant John,\nwho gives witness to the word of God\nand to the testimony of Jesus Christ by reporting what he saw.\nBlessed is the one who reads aloud\nand blessed are those who listen to this prophetic message\nand heed what is written in it, for the appointed time is near.\n\nJohn, to the seven churches in Asia: grace to you and peace\nfrom him who is and who was and who is to come,\nand from the seven spirits before his throne.\n\nI heard the Lord saying to me:\n“To the angel of the Church in Ephesus, write this:\n\n“‘The one who holds the seven stars in his right hand\nand walks in the midst of the seven gold lampstands says this:\n“I know your works, your labor, and your endurance,\nand that you cannot tolerate the wicked;\nyou have tested those who call themselves Apostles but are not,\nand discovered that they are impostors.\nMoreover, you have endurance and have suffered for my name,\nand you have not grown weary.\nYet I hold this against you:\nyou have lost the love you had at first.\nRealize how far you have fallen.\nRepent, and do the works you did at first.\nOtherwise, I will come to you\nand remove your lampstand from its place, unless you repent.”’”"
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 1:1-2, 3, 4, 6",
+              "content": "R. (Rev. 2:17) Those who are victorious I will feed from the tree of life.\nBlessed the man who follows not\nthe counsel of the wicked\nNor walks in the way of sinners,\nnor sits in the company of the insolent,\nBut delights in the law of the LORD\nand meditates on his law day and night.\nR. Those who are victorious I will feed from the tree of life.\nHe is like a tree\nplanted near running water,\nThat yields its fruit in due season,\nand whose leaves never fade.\nWhatever he does, prospers.\nR. Those who are victorious I will feed from the tree of life.\nNot so the wicked, not so;\nthey are like chaff which the wind drives away.\nFor the LORD watches over the way of the just,\nbut the way of the wicked vanishes.\nR. Those who are victorious I will feed from the tree of life.",
+              "response": "R. (Rev. 2:17) Those who are victorious I will feed from the tree of life."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia John 8:12",
+              "content": "R. Alleluia, alleluia.\nI am the light of the world, says the Lord;\nwhoever follows me will have the light of life.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 18:35-43",
+              "content": "As Jesus approached Jericho\na blind man was sitting by the roadside begging,\nand hearing a crowd going by, he inquired what was happening.\nThey told him,\n“Jesus of Nazareth is passing by.”\nHe shouted, “Jesus, Son of David, have pity on me!”\nThe people walking in front rebuked him,\ntelling him to be silent,\nbut he kept calling out all the more,\n“Son of David, have pity on me!”\nThen Jesus stopped and ordered that he be brought to him;\nand when he came near, Jesus asked him,\n“What do you want me to do for you?”\nHe replied, “Lord, please let me see.”\nJesus told him, “Have sight; your faith has saved you.”\nHe immediately received his sight\nand followed him, giving glory to God.\nWhen they saw this, all the people gave praise to God."
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-17": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-17": {
+          "date": "2026-11-17",
+          "liturgical_date": "Memorial of Saint Elizabeth of Hungary, Religious",
+          "liturgical_color": "white",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Revelation 3:1-6, 14-22",
+              "content": "I, John, heard the Lord saying to me:\n“To the angel of the Church in Sardis, write this:\n\n“‘The one who has the seven spirits of God\nand the seven stars says this: “I know your works,\nthat you have the reputation of being alive, but you are dead.\nBe watchful and strengthen what is left, which is going to die,\nfor I have not found your works complete in the sight of my God.\nRemember then how you accepted and heard; keep it, and repent.\nIf you are not watchful, I will come like a thief,\nand you will never know at what hour I will come upon you.\nHowever, you have a few people in Sardis\nwho have not soiled their garments;\nthey will walk with me dressed in white,\nbecause they are worthy.“‘\n\nThe victor will thus be dressed in white,\nand I will never erase his name from the book of life\nbut will acknowledge his name in the presence of my Father\nand of his angels.\n\n“‘Whoever has ears ought to hear what the Spirit says to the churches.’”“\n\n\"To the angel of the Church in Laodicea, write this:\n\n“‘The Amen, the faithful and true witness,\nthe source of God’s creation, says this:\n“I know your works;\nI know that you are neither cold nor hot.\nI wish you were either cold or hot.\nSo, because you are lukewarm, neither hot nor cold,\nI will spit you out of my mouth.\nFor you say, ‘I am rich and affluent and have no need of anything,’\nand yet do not realize that you are wretched,\npitiable, poor, blind, and naked.\nI advise you to buy from me gold refined by fire so that you may be rich,\nand white garments to put on\nso that your shameful nakedness may not be exposed,\nand buy ointment to smear on your eyes so that you may see.\nThose whom I love, I reprove and chastise.\nBe earnest, therefore, and repent.\n\n“‘Behold, I stand at the door and knock.\nIf anyone hears my voice and opens the door,\nthen I will enter his house and dine with him,\nand he with me.\nI will give the victor the right to sit with me on my throne,\nas I myself first won the victory\nand sit with my Father on his throne.\n\n“‘Whoever has ears ought to hear\nwhat the Spirit says to the churches.’”"
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 15:2-3a, 3bc-4ab, 5",
+              "content": "R. (Rev. 3: 21) I will seat the victor beside me on my throne.\nHe who walks blamelessly and does justice;\nwho thinks the truth in his heart\nand slanders not with his tongue.\nR. I will seat the victor beside me on my throne.\nWho harms not his fellow man,\nnor takes up a reproach against his neighbor;\nBy whom the reprobate is despised,\nwhile he honors those who fear the LORD.\nR. I will seat the victor beside me on my throne.\nWho lends not his money at usury\nand accepts no bribe against the innocent.\nHe who does these things\nshall never be disturbed.\nR. I will seat the victor beside me on my throne.",
+              "response": "R. (Rev. 3: 21) I will seat the victor beside me on my throne."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia 1 John 4:10b",
+              "content": "R. Alleluia, alleluia.\nGod loved us, and sent his Son\nas expiation for our sins.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 19:1-10",
+              "content": "At that time Jesus came to Jericho and intended to pass through the town.\nNow a man there named Zacchaeus,\nwho was a chief tax collector and also a wealthy man,\nwas seeking to see who Jesus was;\nbut he could not see him because of the crowd,\nfor he was short in stature.\nSo he ran ahead and climbed a sycamore tree in order to see Jesus,\nwho was about to pass that way.\nWhen he reached the place, Jesus looked up and said,\n“Zacchaeus, come down quickly,\nfor today I must stay at your house.”\nAnd he came down quickly and received him with joy.\nWhen they saw this, they began to grumble, saying,\n“He has gone to stay at the house of a sinner.”\nBut Zacchaeus stood there and said to the Lord,\n“Behold, half of my possessions, Lord, I shall give to the poor,\nand if I have extorted anything from anyone\nI shall repay it four times over.”\nAnd Jesus said to him,\n“Today salvation has come to this house\nbecause this man too is a descendant of Abraham.\nFor the Son of Man has come to seek\nand to save what was lost.”"
+            }
+          },
+          "saint_of_day": {
+            "name": "Elizabeth of Hungary, Religious",
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-18": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-18": {
+          "date": "2026-11-18",
+          "liturgical_date": "Wednesday of the Thirty-third Week in Ordinary Time",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Revelation 4:1-11",
+              "content": "I, John, had a vision of an open door to heaven,\nand I heard the trumpetlike voice\nthat had spoken to me before, saying,\n“Come up here and I will show you what must happen afterwards.”\nAt once I was caught up in spirit.\nA throne was there in heaven, and on the throne sat one\nwhose appearance sparkled like jasper and carnelian.\nAround the throne was a halo as brilliant as an emerald.\nSurrounding the throne I saw twenty-four other thrones\non which twenty-four elders sat,\ndressed in white garments and with gold crowns on their heads.\nFrom the throne came flashes of lightning,\nrumblings, and peals of thunder.\nSeven flaming torches burned in front of the throne,\nwhich are the seven spirits of God.\nIn front of the throne was something that resembled\na sea of glass like crystal.\n\nIn the center and around the throne,\nthere were four living creatures\ncovered with eyes in front and in back.\nThe first creature resembled a lion, the second was like a calf,\nthe third had a face like that of a man,\nand the fourth looked like an eagle in flight.\nThe four living creatures, each of them with six wings,\nwere covered with eyes inside and out.\nDay and night they do not stop exclaiming:\n“Holy, holy, holy is the Lord God almighty,\nwho was, and who is, and who is to come.”\nWhenever the living creatures give glory and honor and thanks\nto the one who sits on the throne, who lives forever and ever,\nthe twenty-four elders fall down\nbefore the one who sits on the throne\nand worship him, who lives forever and ever.\nThey throw down their crowns before the throne, exclaiming:\n\n“Worthy are you, Lord our God,\nto receive glory and honor and power,\nfor you created all things;\nbecause of your will they came to be and were created.”"
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 150:1b-2, 3-4, 5-6",
+              "content": "R. (1b) Holy, holy, holy Lord, mighty God!\nPraise the LORD in his sanctuary,\npraise him in the firmament of his strength.\nPraise him for his mighty deeds,\npraise him for his sovereign majesty.\nR. Holy, holy, holy Lord, mighty God!\nPraise him with the blast of the trumpet,\npraise him with lyre and harp,\nPraise him with timbrel and dance,\npraise him with strings and pipe.\nR. Holy, holy, holy Lord, mighty God!\nPraise him with sounding cymbals,\npraise him with clanging cymbals.\nLet everything that has breath\npraise the LORD! Alleluia.\nR. Holy, holy, holy Lord, mighty God!",
+              "response": "R. (1b) Holy, holy, holy Lord, mighty God!"
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia See John 15:16",
+              "content": "R. Alleluia, alleluia.\nI chose you from the world,\nto go and bear fruit that will last, says the Lord.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 19:11-28",
+              "content": "While people were listening to Jesus speak,\nhe proceeded to tell a parable because he was near Jerusalem\nand they thought that the Kingdom of God\nwould appear there immediately.\nSo he said,\n“A nobleman went off to a distant country\nto obtain the kingship for himself and then to return.\nHe called ten of his servants and gave them ten gold coins\nand told them, ‘Engage in trade with these until I return.’\nHis fellow citizens, however, despised him\nand sent a delegation after him to announce,\n‘We do not want this man to be our king.’\nBut when he returned after obtaining the kingship,\nhe had the servants called, to whom he had given the money,\nto learn what they had gained by trading.\nThe first came forward and said,\n‘Sir, your gold coin has earned ten additional ones.’\nHe replied, ‘Well done, good servant!\nYou have been faithful in this very small matter;\ntake charge of ten cities.’\nThen the second came and reported,\n‘Your gold coin, sir, has earned five more.’\nAnd to this servant too he said,\n‘You, take charge of five cities.’\nThen the other servant came and said,\n‘Sir, here is your gold coin;\nI kept it stored away in a handkerchief,\nfor I was afraid of you, because you are a demanding man;\nyou take up what you did not lay down\nand you harvest what you did not plant.’\nHe said to him,\n‘With your own words I shall condemn you,\nyou wicked servant.\nYou knew I was a demanding man,\ntaking up what I did not lay down\nand harvesting what I did not plant;\nwhy did you not put my money in a bank?\nThen on my return I would have collected it with interest.’\nAnd to those standing by he said,\n‘Take the gold coin from him\nand give it to the servant who has ten.’\nBut they said to him,\n‘Sir, he has ten gold coins.’\nHe replied, ‘I tell you,\nto everyone who has, more will be given,\nbut from the one who has not,\neven what he has will be taken away.\nNow as for those enemies of mine who did not want me as their king,\nbring them here and slay them before me.’”\n\nAfter he had said this,\nhe proceeded on his journey up to Jerusalem."
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-19": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-19": {
+          "date": "2026-11-19",
+          "liturgical_date": "Thursday of the Thirty-third Week in Ordinary Time",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Revelation 5:1-10",
+              "content": "I, John, saw a scroll in the right hand of the one who sat on the throne.\nIt had writing on both sides and was sealed with seven seals.\nThen I saw a mighty angel who proclaimed in a loud voice,\n“Who is worthy to open the scroll and break its seals?”\nBut no one in heaven or on earth or under the earth\nwas able to open the scroll or to examine it.\nI shed many tears because no one was found worthy\nto open the scroll or to examine it.\nOne of the elders said to me, “Do not weep.\nThe lion of the tribe of Judah, the root of David, has triumphed,\nenabling him to open the scroll with its seven seals.”\n\nThen I saw standing in the midst of the throne\nand the four living creatures and the elders\na Lamb that seemed to have been slain.\nHe had seven horns and seven eyes;\nthese are the seven spirits of God sent out into the whole world.\nHe came and received the scroll from the right hand\nof the one who sat on the throne.\nWhen he took it,\nthe four living creatures and the twenty-four elders\nfell down before the Lamb.\nEach of the elders held a harp and gold bowls filled with incense,\nwhich are the prayers of the holy ones.\nThey sang a new hymn:\n\n“Worthy are you to receive the scroll\nand break open its seals,\nfor you were slain and with your Blood you purchased for God\nthose from every tribe and tongue, people and nation.\nYou made them a kingdom and priests for our God,\nand they will reign on earth.”"
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 149:1b-2, 3-4, 5-6b, 9b",
+              "content": "R. (Rev. 5:10) The Lamb has made us a kingdom of priests to serve our God.\nor:\nR. Alleluia.\nSing to the LORD a new song\nof praise in the assembly of the faithful.\nLet Israel be glad in their maker,\nlet the children of Zion rejoice in their king.\nR. The Lamb has made us a kingdom of priests to serve our God.\nor:\nR. Alleluia.\nLet them praise his name in the festive dance,\nlet them sing praise to him with timbrel and harp.\nFor the LORD loves his people,\nand he adorns the lowly with victory.\nR. The Lamb has made us a kingdom of priests to serve our God.\nor:\nR. Alleluia.\nLet the faithful exult in glory;\nlet them sing for joy upon their couches;\nLet the high praises of God be in their throats.\nThis is the glory of all his faithful. Alleluia.\nR. The Lamb has made us a kingdom of priests to serve our God.\nor:\nR. Alleluia.",
+              "response": "R. (Rev. 5:10) The Lamb has made us a kingdom of priests to serve our God."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Psalm 95:8",
+              "content": "R. Alleluia, alleluia.\nIf today you hear his voice,\nharden not your hearts.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 19:41-44",
+              "content": "As Jesus drew near Jerusalem,\nhe saw the city and wept over it, saying,\n“If this day you only knew what makes for peace–\nbut now it is hidden from your eyes.\nFor the days are coming upon you\nwhen your enemies will raise a palisade against you;\nthey will encircle you and hem you in on all sides.\nThey will smash you to the ground and your children within you,\nand they will not leave one stone upon another within you\nbecause you did not recognize the time of your visitation.”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-20": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-20": {
+          "date": "2026-11-20",
+          "liturgical_date": "Friday of the Thirty-third Week in Ordinary Time",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Revelation 10:8-11",
+              "content": "I, John, heard a voice from heaven speak to me.\nThen the voice spoke to me and said:\n“Go, take the scroll that lies open in the hand of the angel\nwho is standing on the sea and on the land.”\nSo I went up to the angel and told him to give me the small scroll.\nHe said to me, “Take and swallow it.\nIt will turn your stomach sour,\nbut in your mouth it will taste as sweet as honey.”\nI took the small scroll from the angel’s hand and swallowed it.\nIn my mouth it was like sweet honey,\nbut when I had eaten it, my stomach turned sour.\nThen someone said to me, “You must prophesy again\nabout many peoples, nations, tongues, and kings.”"
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 119:14, 24, 72, 103, 111, 131",
+              "content": "R. (103a) How sweet to my taste is your promise!\nIn the way of your decrees I rejoice,\nas much as in all riches.\nR. How sweet to my taste is your promise!\nYes, your decrees are my delight;\nthey are my counselors.\nR. How sweet to my taste is your promise!\nThe law of your mouth is to me more precious\nthan thousands of gold and silver pieces.\nR. How sweet to my taste is your promise!\nHow sweet to my palate are your promises,\nsweeter than honey to my mouth!\nR. How sweet to my taste is your promise!\nYour decrees are my inheritance forever;\nthe joy of my heart they are.\nR. How sweet to my taste is your promise!\nI gasp with open mouth\nin my yearning for your commands.\nR. How sweet to my taste is your promise!",
+              "response": "R. (103a) How sweet to my taste is your promise!"
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia John 10:27",
+              "content": "R. Alleluia, alleluia.\nMy sheep hear my voice, says the Lord;\nI know them, and they follow me.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 19:45-48",
+              "content": "Jesus entered the temple area and proceeded to drive out\nthose who were selling things, saying to them,\n“It is written,\nMy house shall be a house of prayer,\nbut you have made it a den of thieves.”\nAnd every day he was teaching in the temple area.\nThe chief priests, the scribes, and the leaders of the people, meanwhile,\nwere seeking to put him to death,\nbut they could find no way to accomplish their purpose\nbecause all the people were hanging on his words."
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-21": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-21": {
+          "date": "2026-11-21",
+          "liturgical_date": "Memorial of the Presentation of the Blessed Virgin Mary",
+          "liturgical_color": "white",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading Revelation 11:4-12",
+              "content": "I, John, heard a voice from heaven speak to me:\nHere are my two witnesses:\nThese are the two olive trees and the two lampstands\nthat stand before the Lord of the earth.\nIf anyone wants to harm them, fire comes out of their mouths\nand devours their enemies.\nIn this way, anyone wanting to harm them is sure to be slain.\nThey have the power to close up the sky\nso that no rain can fall during the time of their prophesying.\nThey also have power to turn water into blood\nand to afflict the earth with any plague as often as they wish.\n\nWhen they have finished their testimony,\nthe beast that comes up from the abyss\nwill wage war against them and conquer them and kill them.\nTheir corpses will lie in the main street of the great city,\nwhich has the symbolic names “Sodom” and “Egypt,”\nwhere indeed their Lord was crucified.\nThose from every people, tribe, tongue, and nation\nwill gaze on their corpses for three and a half days,\nand they will not allow their corpses to be buried.\nThe inhabitants of the earth will gloat over them\nand be glad and exchange gifts\nbecause these two prophets tormented the inhabitants of the earth.\nBut after the three and a half days,\na breath of life from God entered them.\nWhen they stood on their feet, great fear fell on those who saw them.\nThen they heard a loud voice from heaven say to them, “Come up here.”\nSo they went up to heaven in a cloud as their enemies looked on."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 144:1, 2, 9-10",
+              "content": "R. (1b) Blessed be the Lord, my Rock!\nBlessed be the LORD, my rock,\nwho trains my hands for battle, my fingers for war.\nR. Blessed be the Lord, my Rock!\nMy mercy and my fortress,\nmy stronghold, my deliverer,\nMy shield, in whom I trust,\nwho subdues my people under me.\nR. Blessed be the Lord, my Rock!\nO God, I will sing a new song to you;\nwith a ten stringed lyre I will chant your praise,\nYou who give victory to kings,\nand deliver David, your servant from the evil sword.\nR. Blessed be the Lord, my Rock!",
+              "response": "R. (1b) Blessed be the Lord, my Rock!"
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia See 2 Timothy 1:10",
+              "content": "R. Alleluia, alleluia.\nOur Savior Jesus Christ has destroyed death\nand brought life to light through the Gospel.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 20:27-40",
+              "content": "Some Sadducees, those who deny that there is a resurrection,\ncame forward and put this question to Jesus, saying,\n“Teacher, Moses wrote for us,\nIf someone’s brother dies leaving a wife but no child,\nhis brother must take the wife\nand raise up descendants for his brother.\nNow there were seven brothers;\nthe first married a woman but died childless.\nThen the second and the third married her,\nand likewise all the seven died childless.\nFinally the woman also died.\nNow at the resurrection whose wife will that woman be?\nFor all seven had been married to her.”\nJesus said to them,\n“The children of this age marry and remarry;\nbut those who are deemed worthy to attain to the coming age\nand to the resurrection of the dead\nneither marry nor are given in marriage.\nThey can no longer die,\nfor they are like angels;\nand they are the children of God\nbecause they are the ones who will rise.\nThat the dead will rise\neven Moses made known in the passage about the bush,\nwhen he called ‘Lord’\nthe God of Abraham, the God of Isaac, and the God of Jacob;\nand he is not God of the dead, but of the living,\nfor to him all are alive.”\nSome of the scribes said in reply,\n“Teacher, you have answered well.”\nAnd they no longer dared to ask him anything."
+            }
+          },
+          "saint_of_day": {
+            "name": "the Presentation of the Blessed Virgin Mary",
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-22": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-22": {
+          "date": "2026-11-22",
+          "liturgical_date": "The Solemnity of Our Lord Jesus Christ, King of the Universe",
+          "liturgical_color": "white",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Ezekiel 34:11-12, 15-17",
+              "content": "Thus says the Lord GOD:\nI myself will look after and tend my sheep.\nAs a shepherd tends his flock\nwhen he finds himself among his scattered sheep,\nso will I tend my sheep.\nI will rescue them from every place where they were scattered\nwhen it was cloudy and dark.\nI myself will pasture my sheep;\nI myself will give them rest, says the Lord GOD.\nThe lost I will seek out,\nthe strayed I will bring back,\nthe injured I will bind up,\nthe sick I will heal,\nbut the sleek and the strong I will destroy,\nshepherding them rightly.\n\nAs for you, my sheep, says the Lord GOD,\nI will judge between one sheep and another,\nbetween rams and goats."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 23:1-2, 2-3, 5-6",
+              "content": "R. (1) The Lord is my shepherd; there is nothing I shall want.\nThe LORD is my shepherd; I shall not want.\nIn verdant pastures he gives me repose.\nR. The Lord is my shepherd; there is nothing I shall want.\nBeside restful waters he leads me;\nhe refreshes my soul.\nHe guides me in right paths\nfor his name's sake.\nR. The Lord is my shepherd; there is nothing I shall want.\nYou spread the table before me\nin the sight of my foes;\nyou anoint my head with oil;\nmy cup overflows.\nR. The Lord is my shepherd; there is nothing I shall want.\nOnly goodness and kindness follow me\nall the days of my life;\nand I shall dwell in the house of the LORD\nfor years to come.\nR. The Lord is my shepherd; there is nothing I shall want.",
+              "response": "R. (1) The Lord is my shepherd; there is nothing I shall want."
+            },
+            "second_reading": {
+              "citation": "Reading 2 1 Corinthians 15:20-26, 28",
+              "content": "Brothers and sisters:\nChrist has been raised from the dead,\nthe firstfruits of those who have fallen asleep.\nFor since death came through man,\nthe resurrection of the dead came also through man.\nFor just as in Adam all die,\nso too in Christ shall all be brought to life,\nbut each one in proper order:\nChrist the firstfruits;\nthen, at his coming, those who belong to Christ;\nthen comes the end,\nwhen he hands over the kingdom to his God and Father,\nwhen he has destroyed every sovereignty\nand every authority and power.\nFor he must reign until he has put all his enemies under his feet.\nThe last enemy to be destroyed is death.\nWhen everything is subjected to him,\nthen the Son himself will also be subjected\nto the one who subjected everything to him,\nso that God may be all in all."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Mark 11:9, 10",
+              "content": "R. Alleluia, alleluia.\nBlessed is he who comes in the name of the Lord!\nBlessed is the kingdom of our father David that is to come!\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Matthew 25:31-46",
+              "content": "Jesus said to his disciples:\n\"When the Son of Man comes in his glory,\nand all the angels with him,\nhe will sit upon his glorious throne,\nand all the nations will be assembled before him.\nAnd he will separate them one from another,\nas a shepherd separates the sheep from the goats.\nHe will place the sheep on his right and the goats on his left.\nThen the king will say to those on his right,\n'Come, you who are blessed by my Father.\nInherit the kingdom prepared for you from the foundation of the world.\nFor I was hungry and you gave me food,\nI was thirsty and you gave me drink,\na stranger and you welcomed me,\nnaked and you clothed me,\nill and you cared for me,\nin prison and you visited me.'\nThen the righteous will answer him and say,\n'Lord, when did we see you hungry and feed you,\nor thirsty and give you drink?\nWhen did we see you a stranger and welcome you,\nor naked and clothe you?\nWhen did we see you ill or in prison, and visit you?'\nAnd the king will say to them in reply,\n'Amen, I say to you, whatever you did\nfor one of the least brothers of mine, you did for me.'\nThen he will say to those on his left,\n'Depart from me, you accursed,\ninto the eternal fire prepared for the devil and his angels.\nFor I was hungry and you gave me no food,\nI was thirsty and you gave me no drink,\na stranger and you gave me no welcome,\nnaked and you gave me no clothing,\nill and in prison, and you did not care for me.'\nThen they will answer and say,\n'Lord, when did we see you hungry or thirsty\nor a stranger or naked or ill or in prison,\nand not minister to your needs?'\nHe will answer them, 'Amen, I say to you,\nwhat you did not do for one of these least ones,\nyou did not do for me.'\nAnd these will go off to eternal punishment,\nbut the righteous to eternal life.\""
+            }
+          },
+          "saint_of_day": {
+            "name": "Our Lord Jesus Christ, King of the Universe",
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-23": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-23": {
+          "date": "2026-11-23",
+          "liturgical_date": "Monday of the Thirty-fourth Week in Ordinary Time",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Revelation 14:1-3, 4b-5",
+              "content": "I, John, looked and there was the Lamb standing on Mount Zion,\nand with him a hundred and forty-four thousand\nwho had his name and his Father’s name written on their foreheads.\nI heard a sound from heaven\nlike the sound of rushing water or a loud peal of thunder.\nThe sound I heard was like that of harpists playing their harps.\nThey were singing what seemed to be a new hymn before the throne,\nbefore the four living creatures and the elders.\nNo one could learn this hymn except the hundred and forty-four thousand\nwho had been ransomed from the earth.\nThese are the ones who follow the Lamb wherever he goes.\nThey have been ransomed as the first fruits\nof the human race for God and the Lamb.\nOn their lips no deceit has been found; they are unblemished."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 24:1bc-2, 3-4ab, 5-6",
+              "content": "R. (see 6) Lord, this is the people that longs to see your face.\n\nThe LORD’s are the earth and its fullness;\nthe world and those who dwell in it.\nFor he founded it upon the seas\nand established it upon the rivers.\n\nR. Lord, this is the people that longs to see your face.\n\nWho can ascend the mountain of the LORD?\nor who may stand in his holy place?\nHe whose hands are sinless, whose heart is clean,\nwho desires not what is vain.\n\nR. Lord, this is the people that longs to see your face.\n\nHe shall receive a blessing from the LORD,\na reward from God his savior.\nSuch is the race that seeks for him,\nthat seeks the face of the God of Jacob.\n\nR. Lord, this is the people that longs to see your face.",
+              "response": "R. (see 6) Lord, this is the people that longs to see your face."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Matthew 24:42a, 44",
+              "content": "R. Alleluia, alleluia.\n\nStay awake!\nFor you do not know when the Son of Man will come.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 21:1-4",
+              "content": "When Jesus looked up he saw some wealthy people\nputting their offerings into the treasury\nand he noticed a poor widow putting in two small coins.\nHe said, “I tell you truly,\nthis poor widow put in more than all the rest;\nfor those others have all made offerings from their surplus wealth,\nbut she, from her poverty, has offered her whole livelihood.”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-24": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-24": {
+          "date": "2026-11-24",
+          "liturgical_date": "Memorial of Saint Andrew Dung-Lac, Priest, and Companions, Martyrs",
+          "liturgical_color": "red",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Revelation 14:14-19",
+              "content": "I, John, looked and there was a white cloud,\nand sitting on the cloud one who looked like a son of man,\nwith a gold crown on his head and a sharp sickle in his hand.\nAnother angel came out of the temple,\ncrying out in a loud voice to the one sitting on the cloud,\n“Use your sickle and reap the harvest,\nfor the time to reap has come,\nbecause the earth’s harvest is fully ripe.”\nSo the one who was sitting on the cloud swung his sickle over the earth,\nand the earth was harvested.\n\nThen another angel came out of the temple in heaven\nwho also had a sharp sickle.\nThen another angel came from the altar, who was in charge of the fire,\nand cried out in a loud voice\nto the one who had the sharp sickle,\n“Use your sharp sickle and cut the clusters from the earth’s vines,\nfor its grapes are ripe.”\nSo the angel swung his sickle over the earth and cut the earth’s vintage.\nHe threw it into the great wine press of God’s fury."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 96:10, 11-12, 13",
+              "content": "R. (13b) The Lord comes to judge the earth.\nSay among the nations: The LORD is king.\nHe has made the world firm, not to be moved;\nhe governs the peoples with equity.\nR. The Lord comes to judge the earth.\nLet the heavens be glad and the earth rejoice;\nlet the sea and what fills it resound;\nlet the plains be joyful and all that is in them!\nThen shall all the trees of the forest exult.\nR. The Lord comes to judge the earth.\nBefore the LORD, for he comes;\nfor he comes to rule the earth.\nHe shall rule the world with justice\nand the peoples with his constancy.\nR. The Lord comes to judge the earth.",
+              "response": "R. (13b) The Lord comes to judge the earth."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Revelation 2:10c",
+              "content": "R. Alleluia, alleluia.\nRemain faithful until death,\nand I will give you the crown of life.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 21:5-11",
+              "content": "While some people were speaking about\nhow the temple was adorned with costly stones and votive offerings,\nJesus said, “All that you see here–\nthe days will come when there will not be left\na stone upon another stone that will not be thrown down.”\n\nThen they asked him,\n“Teacher, when will this happen?\nAnd what sign will there be when all these things are about to happen?”\nHe answered,\n“See that you not be deceived,\nfor many will come in my name, saying,\n‘I am he,’ and ‘The time has come.’\nDo not follow them!\nWhen you hear of wars and insurrections,\ndo not be terrified; for such things must happen first,\nbut it will not immediately be the end.”\nThen he said to them,\n“Nation will rise against nation, and kingdom against kingdom.\nThere will be powerful earthquakes, famines, and plagues\nfrom place to place;\nand awesome sights and mighty signs will come from the sky.”"
+            }
+          },
+          "saint_of_day": {
+            "name": "Andrew Dung-Lac, Priest, and Companions, Martyrs",
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-25": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-25": {
+          "date": "2026-11-25",
+          "liturgical_date": "Wednesday of the Thirty-fourth Week in Ordinary Time",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Revelation 15:1-4",
+              "content": "I, John, saw in heaven another sign, great and awe-inspiring:\nseven angels with the seven last plagues,\nfor through them God’s fury is accomplished.\n\nThen I saw something like a sea of glass mingled with fire.\nOn the sea of glass were standing those\nwho had won the victory over the beast\nand its image and the number that signified its name.\nThey were holding God’s harps,\nand they sang the song of Moses, the servant of God,\nand the song of the Lamb:\n\n“Great and wonderful are your works,\nLord God almighty.\nJust and true are your ways,\nO king of the nations.\nWho will not fear you, Lord,\nor glorify your name?\nFor you alone are holy.\nAll the nations will come\nand worship before you,\nfor your righteous acts have been revealed.”"
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 98:1, 2-3ab, 7-8, 9",
+              "content": "R. (Rev. 15: 3b) Great and wonderful are all your works, Lord, mighty God!\nSing to the LORD a new song,\nfor he has done wondrous deeds;\nHis right hand has won victory for him,\nhis holy arm.\nR. Great and wonderful are all your works, Lord, mighty God!\nThe LORD has made his salvation known:\nin the sight of the nations he has revealed his justice.\nHe has remembered his kindness and his faithfulness\ntoward the house of Israel.\nR. Great and wonderful are all your works, Lord, mighty God!\nLet the sea and what fills it resound,\nthe world and those who dwell in it;\nLet the rivers clap their hands,\nthe mountains shout with them for joy.\nR. Great and wonderful are all your works, Lord, mighty God!\nBefore the LORD, for he comes,\nfor he comes to rule the earth;\nHe will rule the world with justice\nand the peoples with equity.\nR. Great and wonderful are all your works, Lord, mighty God!",
+              "response": "R. (Rev. 15: 3b) Great and wonderful are all your works, Lord, mighty God!"
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Revelation 2:10c",
+              "content": "R. Alleluia, alleluia.\nRemain faithful until death,\nand I will give you the crown of life.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 21:12-19",
+              "content": "Jesus said to the crowd:\n“They will seize and persecute you,\nthey will hand you over to the synagogues and to prisons,\nand they will have you led before kings and governors\nbecause of my name.\nIt will lead to your giving testimony.\nRemember, you are not to prepare your defense beforehand,\nfor I myself shall give you a wisdom in speaking\nthat all your adversaries will be powerless to resist or refute.\nYou will even be handed over by parents,\nbrothers, relatives, and friends,\nand they will put some of you to death.\nYou will be hated by all because of my name,\nbut not a hair on your head will be destroyed.\nBy your perseverance you will secure your lives.”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-26": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-26": {
+          "date": "2026-11-26",
+          "liturgical_date": "Thanksgiving Day\n\n[In the Dioceses of the United States]",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading I Sirach 50:22-24",
+              "content": "And now, bless the God of all,\nwho has done wondrous things on earth;\nWho fosters people’s growth from their mother’s womb,\nand fashions them according to his will!\nMay he grant you joy of heart\nand may peace abide among you;\nMay his goodness toward us endure in Israel\nto deliver us in our days."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 145:2-3, 4-5, 6-7, 8-9, 10-11",
+              "content": "R. (see 1) I will praise your name for ever, Lord.\nEvery day will I bless you,\nand I will praise your name forever and ever.\nGreat is the LORD and highly to be praised;\nhis greatness is unsearchable.\nR. I will praise your name for ever, Lord.\nGeneration after generation praises your works\nand proclaims your might.\nThey speak of the splendor of your glorious majesty\nand tell of your wondrous works.\nR. I will praise your name for ever, Lord.\nThey discourse of the power of your terrible deeds\nand declare your greatness.\nThey publish the fame of your abundant goodness\nand joyfully sing of your justice.\nR. I will praise your name for ever, Lord.\nThe LORD is gracious and merciful,\nslow to anger and of great kindness.\nThe LORD is good to all\nand compassionate toward all his works.\nR. I will praise your name for ever, Lord.\nLet all your works give you thanks, O LORD,\nand let your faithful ones bless you.\nLet them discourse of the glory of your Kingdom\nand speak of your might.\nR. I will praise your name for ever, Lord",
+              "response": "R. (see 1) I will praise your name for ever, Lord."
+            },
+            "second_reading": {
+              "citation": "Reading II 1 Corinthians 1:3-9",
+              "content": "Brothers and sisters:\nGrace to you and peace from God our Father\nand the Lord Jesus Christ.\n\nI give thanks to my God always on your account\nfor the grace of God bestowed on you in Christ Jesus,\nthat in him you were enriched in every way,\nwith all discourse and all knowledge,\nas the testimony to Christ was confirmed among you,\nso that you are not lacking in any spiritual gift\nas you wait for the revelation of our Lord Jesus Christ.\nHe will keep you firm to the end,\nirreproachable on the day of our Lord Jesus Christ.\nGod is faithful,\nand by him you were called to fellowship with his Son, Jesus Christ our Lord."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia 1 Thessalonians 5:18",
+              "content": "R. Alleluia, alleluia.\nIn all circumstances, give thanks,\nfor this is the will of God for you in Christ Jesus.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 17:11-19",
+              "content": "As Jesus continued his journey to Jerusalem,\nhe traveled through Samaria and Galilee.\nAs he was entering a village, ten persons with leprosy met him.\nThey stood at a distance from him and raised their voices, saying,\n“Jesus, Master! Have pity on us!”\nAnd when he saw them, he said,\n“Go show yourselves to the priests.”\nAs they were going they were cleansed.\nAnd one of them, realizing he had been healed,\nreturned, glorifying God in a loud voice;\nand he fell at the feet of Jesus and thanked him.\nHe was a Samaritan.\nJesus said in reply,\n“Ten were cleansed, were they not?\nWhere are the other nine?\nHas none but this foreigner returned to give thanks to God?”\nThen he said to him, “Stand up and go;\nyour faith has saved you.”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-27": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-27": {
+          "date": "2026-11-27",
+          "liturgical_date": "Friday of the Thirty-fourth Week in Ordinary Time",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Revelation 20:1-4, 11—21:2",
+              "content": "I, John, saw an angel come down from heaven,\nholding in his hand the key to the abyss and a heavy chain.\nHe seized the dragon, the ancient serpent,\nwhich is the Devil or Satan,\nand tied it up for a thousand years and threw it into the abyss,\nwhich he locked over it and sealed,\nso that it could no longer lead the nations astray\nuntil the thousand years are completed.\nAfter this, it is to be released for a short time.\n\nThen I saw thrones; those who sat on them were entrusted with judgment.\nI also saw the souls of those who had been beheaded\nfor their witness to Jesus and for the word of God,\nand who had not worshiped the beast or its image\nnor had accepted its mark on their foreheads or hands.\nThey came to life and they reigned with Christ for a thousand years.\n\nNext I saw a large white throne and the one who was sitting on it.\nThe earth and the sky fled from his presence\nand there was no place for them.\nI saw the dead, the great and the lowly, standing before the throne,\nand scrolls were opened.\nThen another scroll was opened, the book of life.\nThe dead were judged according to their deeds,\nby what was written in the scrolls.\nThe sea gave up its dead;\nthen Death and Hades gave up their dead.\nAll the dead were judged according to their deeds.\nThen Death and Hades were thrown into the pool of fire.\n(This pool of fire is the second death.)\nAnyone whose name was not found written in the book of life\nwas thrown into the pool of fire.\n\nThen I saw a new heaven and a new earth.\nThe former heaven and the former earth had passed away,\nand the sea was no more.\nI also saw the holy city, a new Jerusalem,\ncoming down out of heaven from God,\nprepared as a bride adorned for her husband."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 84:3, 4, 5-6a, 8a",
+              "content": "R. (Revelation 21:3b) Here God lives among his people.\nMy soul yearns and pines\nfor the courts of the LORD.\nMy heart and my flesh\ncry out for the living God.\nR. Here God lives among his people.\nEven the sparrow finds a home,\nand the swallow a nest\nin which she puts her young–\nYour altars, O LORD of hosts,\nmy king and my God!\nR. Here God lives among his people.\nBlessed they who dwell in your house!\ncontinually they praise you.\nBlessed the men whose strength you are!\nThey go from strength to strength.\nR. Here God lives among his people.",
+              "response": "R. (Revelation 21:3b) Here God lives among his people."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Luke 21:28",
+              "content": "R. Alleluia, alleluia.\nStand erect and raise your heads\nbecause your redemption is at hand.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 21:29-33",
+              "content": "Jesus told his disciples a parable.\n“Consider the fig tree and all the other trees.\nWhen their buds burst open,\nyou see for yourselves and know that summer is now near;\nin the same way, when you see these things happening,\nknow that the Kingdom of God is near.\nAmen, I say to you, this generation will not pass away\nuntil all these things have taken place.\nHeaven and earth will pass away,\nbut my words will not pass away.”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-28": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-28": {
+          "date": "2026-11-28",
+          "liturgical_date": "Saturday of the Thirty-fourth Week in Ordinary Time",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Revelation 22:1-7",
+              "content": "John said:\nAn angel showed me the river of life-giving water,\nsparkling like crystal, flowing from the throne of God\nand of the Lamb down the middle of the street,\nOn either side of the river grew the tree of life\nthat produces fruit twelve times a year, once each month;\nthe leaves of the trees serve as medicine for the nations.\nNothing accursed will be found anymore.\nThe throne of God and of the Lamb will be in it,\nand his servants will worship him.\nThey will look upon his face, and his name will be on their foreheads.\nNight will be no more, nor will they need light from lamp or sun,\nfor the Lord God shall give them light,\nand they shall reign forever and ever.\n\nAnd he said to me,\n“These words are trustworthy and true,\nand the Lord, the God of prophetic spirits,\nsent his angel to show his servants what must happen soon.”\n“Behold, I am coming soon.”\nBlessed is the one who keeps the prophetic message of this book."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 95:1-2, 3-5, 6-7ab",
+              "content": "R. (1 Cor 16: 22b, see Rev. 22: 20c) Marana tha! Come, Lord Jesus!\nCome, let us sing joyfully to the LORD;\nlet us acclaim the Rock of our salvation.\nLet us come into his presence with thanksgiving;\nlet us joyfully sing psalms to him.\nR. Marana tha! Come, Lord Jesus!\nFor the LORD is a great God,\nand a great king above all gods;\nIn his hands are the depths of the earth,\nand the tops of the mountains are his.\nHis is the sea, for he has made it,\nand the dry land, which his hands have formed.\nR. Marana tha! Come, Lord Jesus!\nCome, let us bow down in worship;\nlet us kneel before the LORD who made us.\nFor he is our God,\nand we are the people he shepherds, the flock he guides.\nR. Marana tha! Come, Lord Jesus!",
+              "response": "R. (1 Cor 16: 22b, see Rev. 22: 20c) Marana tha! Come, Lord Jesus!"
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Luke 21:36",
+              "content": "R. Alleluia, alleluia.\nBe vigilant at all times and pray\nthat you may have the strength to stand before the Son of Man.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 21:34-36",
+              "content": "Jesus said to his disciples:\n“Beware that your hearts do not become drowsy\nfrom carousing and drunkenness\nand the anxieties of daily life,\nand that day catch you by surprise like a trap.\nFor that day will assault everyone\nwho lives on the face of the earth.\nBe vigilant at all times\nand pray that you have the strength\nto escape the tribulations that are imminent\nand to stand before the Son of Man.”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-29": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-29": {
+          "date": "2026-11-29",
+          "liturgical_date": "First Sunday of Advent",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Isaiah 63:16b-17, 19b; 64:2-7",
+              "content": "You, LORD, are our father,\nour redeemer you are named forever.\nWhy do you let us wander, O LORD, from your ways,\nand harden our hearts so that we fear you not?\nReturn for the sake of your servants,\nthe tribes of your heritage.\nOh, that you would rend the heavens and come down,\nwith the mountains quaking before you,\nwhile you wrought awesome deeds we could not hope for,\nsuch as they had not heard of from of old.\nNo ear has ever heard, no eye ever seen, any God but you\ndoing such deeds for those who wait for him.\nWould that you might meet us doing right,\nthat we were mindful of you in our ways!\nBehold, you are angry, and we are sinful;\nall of us have become like unclean people,\nall our good deeds are like polluted rags;\nwe have all withered like leaves,\nand our guilt carries us away like the wind.\nThere is none who calls upon your name,\nwho rouses himself to cling to you;\nfor you have hidden your face from us\nand have delivered us up to our guilt.\nYet, O LORD, you are our father;\nwe are the clay and you the potter:\nwe are all the work of your hands."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 80:2-3, 15-16, 18-19",
+              "content": "R. (4) Lord, make us turn to you; let us see your face and we shall be saved.\nO shepherd of Israel, hearken,\nfrom your throne upon the cherubim, shine forth.\nRouse your power,\nand come to save us.\nR. Lord, make us turn to you; let us see your face and we shall be saved.\nOnce again, O LORD of hosts,\nlook down from heaven, and see;\ntake care of this vine,\nand protect what your right hand has planted\nthe son of man whom you yourself made strong.\nR. Lord, make us turn to you; let us see your face and we shall be saved.\nMay your help be with the man of your right hand,\nwith the son of man whom you yourself made strong.\nThen we will no more withdraw from you;\ngive us new life, and we will call upon your name.\nR. Lord, make us turn to you; let us see your face and we shall be saved.",
+              "response": "R. (4) Lord, make us turn to you; let us see your face and we shall be saved."
+            },
+            "second_reading": {
+              "citation": "Reading II 1 Corinthians 1:3-9",
+              "content": "Brothers and sisters:\nGrace to you and peace from God our Father\nand the Lord Jesus Christ.\n\nI give thanks to my God always on your account\nfor the grace of God bestowed on you in Christ Jesus,\nthat in him you were enriched in every way,\nwith all discourse and all knowledge,\nas the testimony to Christ was confirmed among you,\nso that you are not lacking in any spiritual gift\nas you wait for the revelation of our Lord Jesus Christ.\nHe will keep you firm to the end,\nirreproachable on the day of our Lord Jesus Christ.\nGod is faithful,\nand by him you were called to fellowship with his Son,\nJesus Christ our Lord."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Psalm 85:8",
+              "content": "R. Alleluia, alleluia.\nShow us Lord, your love;\nand grant us your salvation.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Mark 13:33-37",
+              "content": "Jesus said to his disciples:\n“Be watchful! Be alert!\nYou do not know when the time will come.\nIt is like a man traveling abroad.\nHe leaves home and places his servants in charge,\neach with his own work,\nand orders the gatekeeper to be on the watch.\nWatch, therefore;\nyou do not know when the lord of the house is coming,\nwhether in the evening, or at midnight,\nor at cockcrow, or in the morning.\nMay he not come suddenly and find you sleeping.\nWhat I say to you, I say to all: ‘Watch!’”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-11-30": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.087Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-11-30": {
+          "date": "2026-11-30",
+          "liturgical_date": "Feast of Saint Andrew, Apostle",
+          "liturgical_color": "white",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading I Romans 10:9-18",
+              "content": "Brothers and sisters:\nIf you confess with your mouth that Jesus is Lord\nand believe in your heart that God raised him from the dead,\nyou will be saved.\nFor one believes with the heart and so is justified,\nand one confesses with the mouth and so is saved.\nThe Scripture says,\nNo one who believes in him will be put to shame.\nThere is no distinction between Jew and Greek;\nthe same Lord is Lord of all,\nenriching all who call upon him.\nFor everyone who calls on the name of the Lord will be saved.\n\nBut how can they call on him in whom they have not believed?\nAnd how can they believe in him of whom they have not heard?\nAnd how can they hear without someone to preach?\nAnd how can people preach unless they are sent?\nAs it is written,\nHow beautiful are the feet of those who bring the good news!\nBut not everyone has heeded the good news;\nfor Isaiah says, Lord, who has believed what was heard from us?\nThus faith comes from what is heard,\nand what is heard comes through the word of Christ.\nBut I ask, did they not hear?\nCertainly they did; for\n\nTheir voice has gone forth to all the earth,\nand their words to the ends of the world."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 19:8, 9, 10, 11",
+              "content": "R. (10) The judgments of the Lord are true, and all of them are just.\nor:\nR. (John 6:63) Your words, Lord, are Spirit and life.\nThe law of the LORD is perfect,\nrefreshing the soul;\nThe decree of the LORD is trustworthy,\ngiving wisdom to the simple.\nR. The judgments of the Lord are true, and all of them are just.\nor:\nR. Your words, Lord, are Spirit and life.\nThe precepts of the LORD are right,\nrejoicing the heart;\nThe command of the LORD is clear,\nenlightening the eye.\nR. The judgments of the Lord are true, and all of them are just.\nor:\nR. Your words, Lord, are Spirit and life.\nThe fear of the LORD is pure,\nenduring forever;\nThe ordinances of the LORD are true,\nall of them just.\nR. The judgments of the Lord are true, and all of them are just.\nor:\nR. Your words, Lord, are Spirit and life.\nThey are more precious than gold,\nthan a heap of purest gold;\nSweeter also than syrup\nor honey from the comb.\nR. The judgments of the Lord are true, and all of them are just.\nor:\nR. Your words, Lord, are Spirit and life.",
+              "response": "R. (10) The judgments of the Lord are true, and all of them are just."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Matthew 4:19",
+              "content": "R. Alleluia, alleluia.\nCome after me, says the Lord,\nand I will make you fishers of men.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Matthew 4:18-22",
+              "content": "As Jesus was walking by the Sea of Galilee, he saw two brothers,\nSimon who is called Peter, and his brother Andrew,\ncasting a net into the sea; they were fishermen.\nHe said to them,\n“Come after me, and I will make you fishers of men.”\nAt once they left their nets and followed him.\nHe walked along from there and saw two other brothers,\nJames, the son of Zebedee, and his brother John.\nThey were in a boat, with their father Zebedee, mending their nets.\nHe called them, and immediately they left their boat and their father\nand followed him."
+            }
+          },
+          "saint_of_day": {
+            "name": "Andrew, Apostle",
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    }
+  }
+}

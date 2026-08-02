@@ -1,0 +1,1244 @@
+{
+  "meta": {
+    "version": "1.0",
+    "month": 12,
+    "month_name": "december",
+    "year": 2026,
+    "total_days": 31
+  },
+  "daily_readings": {
+    "2026-12-01": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-01": {
+          "date": "2026-12-01",
+          "liturgical_date": "Tuesday of the First Week of Advent",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Isaiah 11:1-10",
+              "content": "On that day,\n\nA shoot shall sprout from the stump of Jesse,\n\nand from his roots a bud shall blossom.\n\nThe Spirit of the LORD shall rest upon him:\n\na Spirit of wisdom and of understanding,\n\nA Spirit of counsel and of strength,\n\na Spirit of knowledge and of fear of the LORD,\n\nand his delight shall be the fear of the LORD.\n\nNot by appearance shall he judge,\n\nnor by hearsay shall he decide,\n\nBut he shall judge the poor with justice,\n\nand decide aright for the land's afflicted.\n\nHe shall strike the ruthless with the rod of his mouth,\n\nand with the breath of his lips he shall slay the wicked.\n\nJustice shall be the band around his waist,\n\nand faithfulness a belt upon his hips.\n\nThen the wolf shall be a guest of the lamb,\n\nand the leopard shall lie down with the kid;\n\nThe calf and the young lion shall browse together,\n\nwith a little child to guide them.\n\nThe cow and the bear shall be neighbors,\n\ntogether their young shall rest;\n\nthe lion shall eat hay like the ox.\n\nThe baby shall play by the cobra's den,\n\nand the child lay his hand on the adder's lair.\n\nThere shall be no harm or ruin on all my holy mountain;\n\nfor the earth shall be filled with knowledge of the LORD,\n\nas water covers the sea.\n\nOn that day,\n\nThe root of Jesse,\n\nset up as a signal for the nations,\n\nThe Gentiles shall seek out,\n\nfor his dwelling shall be glorious."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 72:1-2, 7-8, 12-13, 17",
+              "content": "R. (see 7) Justice shall flourish in his time, and fullness of peace for ever.\n\nO God, with your judgment endow the king,\n\nand with your justice, the king's son;\n\nHe shall govern your people with justice\n\nand your afflicted ones with judgment.\n\nR. Justice shall flourish in his time, and fullness of peace for ever.\n\nJustice shall flower in his days,\n\nand profound peace, till the moon be no more.\n\nMay he rule from sea to sea,\n\nand from the River to the ends of the earth.\n\nR. Justice shall flourish in his time, and fullness of peace for ever.\n\nHe shall rescue the poor when he cries out,\n\nand the afflicted when he has no one to help him.\n\nHe shall have pity for the lowly and the poor;\n\nthe lives of the poor he shall save.\n\nR. Justice shall flourish in his time, and fullness of peace for ever.\n\nMay his name be blessed forever;\n\nas long as the sun his name shall remain.\n\nIn him shall all the tribes of the earth be blessed;\n\nall the nations shall proclaim his happiness.\n\nR. Justice shall flourish in his time, and fullness of peace for ever.",
+              "response": "R. (see 7) Justice shall flourish in his time, and fullness of peace for ever."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia",
+              "content": "R. Alleluia, alleluia.\n\nBehold, our Lord shall come with power;\n\nhe will enlighten the eyes of his servants.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 10:21-24",
+              "content": "Jesus rejoiced in the Holy Spirit and said,\n\n\"I give you praise, Father, Lord of heaven and earth,\n\nfor although you have hidden these things\n\nfrom the wise and the learned\n\nyou have revealed them to the childlike.\n\nYes, Father, such has been your gracious will.\n\nAll things have been handed over to me by my Father.\n\nNo one knows who the Son is except the Father,\n\nand who the Father is except the Son\n\nand anyone to whom the Son wishes to reveal him.\"\n\nTurning to the disciples in private he said,\n\n\"Blessed are the eyes that see what you see.\n\nFor I say to you,\n\nmany prophets and kings desired to see what you see,\n\nbut did not see it,\n\nand to hear what you hear, but did not hear it.\""
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-02": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-02": {
+          "date": "2026-12-02",
+          "liturgical_date": "Wednesday of the First Week of Advent",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Isaiah 25:6-10a",
+              "content": "On this mountain the LORD of hosts\n\nwill provide for all peoples\n\nA feast of rich food and choice wines,\n\njuicy, rich food and pure, choice wines.\n\nOn this mountain he will destroy\n\nthe veil that veils all peoples,\n\nThe web that is woven over all nations;\n\nhe will destroy death forever.\n\nThe Lord GOD will wipe away\n\nthe tears from all faces;\n\nThe reproach of his people he will remove\n\nfrom the whole earth; for the LORD has spoken.\n\nOn that day it will be said:\n\n\"Behold our God, to whom we looked to save us!\n\nThis is the LORD for whom we looked;\n\nlet us rejoice and be glad that he has saved us!\"\n\nFor the hand of the LORD will rest on this mountain."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 23:1-3a, 3b-4, 5, 6",
+              "content": "R. (6cd) I shall live in the house of the Lord all the days of my life.\n\nThe LORD is my shepherd; I shall not want.\n\nIn verdant pastures he gives me repose;\n\nBeside restful waters he leads me;\n\nhe refreshes my soul.\n\nR. I shall live in the house of the Lord all the days of my life.\n\nHe guides me in right paths\n\nfor his name's sake.\n\nEven though I walk in the dark valley\n\nI fear no evil; for you are at my side\n\nWith your rod and your staff\n\nthat give me courage.\n\nR. I shall live in the house of the Lord all the days of my life.\n\nYou spread the table before me\n\nin the sight of my foes;\n\nYou anoint my head with oil;\n\nmy cup overflows.\n\nR. I shall live in the house of the Lord all the days of my life.\n\nOnly goodness and kindness follow me\n\nall the days of my life;\n\nAnd I shall dwell in the house of the LORD\n\nfor years to come.\n\nR. I shall live in the house of the Lord all the days of my life.",
+              "response": "R. (6cd) I shall live in the house of the Lord all the days of my life."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia",
+              "content": "R. Alleluia, alleluia.\n\nBehold, the Lord comes to save his people;\n\nblessed are those prepared to meet him.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Matthew 15:29-37",
+              "content": "At that time:\n\nJesus walked by the Sea of Galilee,\n\nwent up on the mountain, and sat down there.\n\nGreat crowds came to him,\n\nhaving with them the lame, the blind, the deformed, the mute,\n\nand many others.\n\nThey placed them at his feet, and he cured them.\n\nThe crowds were amazed when they saw the mute speaking,\n\nthe deformed made whole,\n\nthe lame walking,\n\nand the blind able to see,\n\nand they glorified the God of Israel.\n\nJesus summoned his disciples and said,\n\n\"My heart is moved with pity for the crowd,\n\nfor they have been with me now for three days\n\nand have nothing to eat.\n\nI do not want to send them away hungry,\n\nfor fear they may collapse on the way.\"\n\nThe disciples said to him,\n\n\"Where could we ever get enough bread in this deserted place\n\nto satisfy such a crowd?\"\n\nJesus said to them, \"How many loaves do you have?\"\n\n\"Seven,\" they replied, \"and a few fish.\"\n\nHe ordered the crowd to sit down on the ground.\n\nThen he took the seven loaves and the fish,\n\ngave thanks, broke the loaves,\n\nand gave them to the disciples, who in turn gave them to the crowds.\n\nThey all ate and were satisfied.\n\nThey picked up the fragments left over–seven baskets full."
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-03": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-03": {
+          "date": "2026-12-03",
+          "liturgical_date": "Memorial of Saint Francis Xavier, Priest",
+          "liturgical_color": "white",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading I Isaiah 26:1-6",
+              "content": "On that day they will sing this song in the land of Judah:\n\n“A strong city have we;\n\nhe sets up walls and ramparts to protect us.\n\nOpen up the gates\n\nto let in a nation that is just,\n\none that keeps faith.\n\nA nation of firm purpose you keep in peace;\n\nin peace, for its trust in you.”\n\nTrust in the LORD forever!\n\nFor the LORD is an eternal Rock.\n\nHe humbles those in high places,\n\nand the lofty city he brings down;\n\nHe tumbles it to the ground,\n\nlevels it with the dust.\n\nIt is trampled underfoot by the needy,\n\nby the footsteps of the poor."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 118:1 and 8-9, 19-21, 25-27a",
+              "content": "R. (26a) Blessed is he who comes in the name of the Lord.\n\nor:\n\nR. Alleluia.\n\nGive thanks to the LORD, for he is good,\n\nfor his mercy endures forever.\n\nIt is better to take refuge in the LORD\n\nthan to trust in man.\n\nIt is better to take refuge in the LORD\n\nthan to trust in princes.\n\nR. Blessed is he who comes in the name of the Lord.\n\nor:\n\nR. Alleluia.\n\nOpen to me the gates of justice;\n\nI will enter them and give thanks to the LORD.\n\nThis gate is the LORD’s;\n\nthe just shall enter it.\n\nI will give thanks to you, for you have answered me\n\nand have been my savior.\n\nR. Blessed is he who comes in the name of the Lord.\n\nor:\n\nR. Alleluia.\n\nO LORD, grant salvation!\n\nO LORD, grant prosperity!\n\nBlessed is he who comes in the name of the LORD;\n\nwe bless you from the house of the LORD.\n\nThe LORD is God, and he has given us light.\n\nR. Blessed is he who comes in the name of the Lord.\n\nor:\n\nR. Alleluia.",
+              "response": "R. (26a) Blessed is he who comes in the name of the Lord."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Isaiah 55:6",
+              "content": "R. Alleluia, alleluia.\n\nSeek the LORD while he may be found;\n\ncall him while he is near.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Matthew 7:21, 24-27",
+              "content": "Jesus said to his disciples:\n\n“Not everyone who says to me, ‘Lord, Lord,’\n\nwill enter the Kingdom of heaven,\n\nbut only the one who does the will of my Father in heaven.\n\n“Everyone who listens to these words of mine and acts on them\n\nwill be like a wise man who built his house on rock.\n\nThe rain fell, the floods came,\n\nand the winds blew and buffeted the house.\n\nBut it did not collapse; it had been set solidly on rock.\n\nAnd everyone who listens to these words of mine\n\nbut does not act on them\n\nwill be like a fool who built his house on sand.\n\nThe rain fell, the floods came,\n\nand the winds blew and buffeted the house.\n\nAnd it collapsed and was completely ruined.”"
+            }
+          },
+          "saint_of_day": {
+            "name": "Francis Xavier, Priest",
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-04": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-04": {
+          "date": "2026-12-04",
+          "liturgical_date": "Friday of the First Week of Advent",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Isaiah 29:17-24",
+              "content": "Thus says the Lord GOD:\n\nBut a very little while,\n\nand Lebanon shall be changed into an orchard,\n\nand the orchard be regarded as a forest!\n\nOn that day the deaf shall hear\n\nthe words of a book;\n\nAnd out of gloom and darkness,\n\nthe eyes of the blind shall see.\n\nThe lowly will ever find joy in the LORD,\n\nand the poor rejoice in the Holy One of Israel.\n\nFor the tyrant will be no more\n\nand the arrogant will have gone;\n\nAll who are alert to do evil will be cut off,\n\nthose whose mere word condemns a man,\n\nWho ensnare his defender at the gate,\n\nand leave the just man with an empty claim.\n\nTherefore thus says the LORD,\n\nthe God of the house of Jacob,\n\nwho redeemed Abraham:\n\nNow Jacob shall have nothing to be ashamed of,\n\nnor shall his face grow pale.\n\nWhen his children see\n\nthe work of my hands in his midst,\n\nThey shall keep my name holy;\n\nthey shall reverence the Holy One of Jacob,\n\nand be in awe of the God of Israel.\n\nThose who err in spirit shall acquire understanding,\n\nand those who find fault shall receive instruction."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 27:1, 4, 13-14",
+              "content": "R. (1a) The Lord is my light and my salvation.\n\nThe LORD is my light and my salvation;\n\nwhom should I fear?\n\nThe LORD is my life's refuge;\n\nof whom should I be afraid?\n\nR. The Lord is my light and my salvation.\n\nOne thing I ask of the LORD;\n\nthis I seek:\n\nTo dwell in the house of the LORD\n\nall the days of my life,\n\nThat I may gaze on the loveliness of the LORD\n\nand contemplate his temple.\n\nR. The Lord is my light and my salvation.\n\nI believe that I shall see the bounty of the LORD\n\nin the land of the living.\n\nWait for the LORD with courage;\n\nbe stouthearted, and wait for the LORD.\n\nR. The Lord is my light and my salvation.",
+              "response": "R. (1a) The Lord is my light and my salvation."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia",
+              "content": "R. Alleluia, alleluia.\n\nBehold, our Lord shall come with power;\n\nhe will enlighten the eyes of his servants.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Matthew 9:27-31",
+              "content": "As Jesus passed by, two blind men followed him, crying out,\n\n\"Son of David, have pity on us!\"\n\nWhen he entered the house,\n\nthe blind men approached him and Jesus said to them,\n\n\"Do you believe that I can do this?\"\n\n\"Yes, Lord,\" they said to him.\n\nThen he touched their eyes and said,\n\n\"Let it be done for you according to your faith.\"\n\nAnd their eyes were opened.\n\nJesus warned them sternly,\n\n\"See that no one knows about this.\"\n\nBut they went out and spread word of him through all that land."
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-05": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-05": {
+          "date": "2026-12-05",
+          "liturgical_date": "Saturday of the First Week of Advent",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Isaiah 30:19-21, 23-26",
+              "content": "Thus says the Lord GOD,\n\nthe Holy One of Israel:\n\nO people of Zion, who dwell in Jerusalem,\n\nno more will you weep;\n\nHe will be gracious to you when you cry out,\n\nas soon as he hears he will answer you.\n\nThe Lord will give you the bread you need\n\nand the water for which you thirst.\n\nNo longer will your Teacher hide himself,\n\nbut with your own eyes you shall see your Teacher,\n\nWhile from behind, a voice shall sound in your ears:\n\n\"This is the way; walk in it,\"\n\nwhen you would turn to the right or to the left.\n\nHe will give rain for the seed\n\nthat you sow in the ground,\n\nAnd the wheat that the soil produces\n\nwill be rich and abundant.\n\nOn that day your flock will be given pasture\n\nand the lamb will graze in spacious meadows;\n\nThe oxen and the asses that till the ground\n\nwill eat silage tossed to them\n\nwith shovel and pitchfork.\n\nUpon every high mountain and lofty hill\n\nthere will be streams of running water.\n\nOn the day of the great slaughter,\n\nwhen the towers fall,\n\nThe light of the moon will be like that of the sun\n\nand the light of the sun will be seven times greater\n\nlike the light of seven days.\n\nOn the day the LORD binds up the wounds of his people,\n\nhe will heal the bruises left by his blows."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 147:1-2, 3-4, 5-6",
+              "content": "R. (see Isaiah 30:18d) Blessed are all who wait for the Lord.\n\nPraise the LORD, for he is good;\n\nsing praise to our God, for he is gracious;\n\nit is fitting to praise him.\n\nThe LORD rebuilds Jerusalem;\n\nthe dispersed of Israel he gathers.\n\nR. Blessed are all who wait for the Lord.\n\nHe heals the brokenhearted\n\nand binds up their wounds.\n\nHe tells the number of the stars;\n\nhe calls each by name.\n\nR. Blessed are all who wait for the Lord.\n\nGreat is our LORD and mighty in power:\n\nto his wisdom there is no limit.\n\nThe LORD sustains the lowly;\n\nthe wicked he casts to the ground.\n\nR. Blessed are all who wait for the Lord.",
+              "response": "R. (see Isaiah 30:18d) Blessed are all who wait for the Lord."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Isaiah 33:22",
+              "content": "R. Alleluia, alleluia.\n\nThe LORD is our Judge, our Lawgiver, our King;\n\nhe it is who will save us.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Matthew 9:35–10:1, 5a, 6-8",
+              "content": "Jesus went around to all the towns and villages,\n\nteaching in their synagogues,\n\nproclaiming the Gospel of the Kingdom,\n\nand curing every disease and illness.\n\nAt the sight of the crowds, his heart was moved with pity for them\n\nbecause they were troubled and abandoned,\n\nlike sheep without a shepherd.\n\nThen he said to his disciples,\n\n\"The harvest is abundant but the laborers are few;\n\nso ask the master of the harvest\n\nto send out laborers for his harvest.\"\n\nThen he summoned his Twelve disciples\n\nand gave them authority over unclean spirits to drive them out\n\nand to cure every disease and every illness.\n\nJesus sent out these Twelve after instructing them thus,\n\n\"Go to the lost sheep of the house of Israel.\n\nAs you go, make this proclamation: 'The Kingdom of heaven is at hand.'\n\nCure the sick, raise the dead,\n\ncleanse lepers, drive out demons.\n\nWithout cost you have received; without cost you are to give.\""
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-06": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-06": {
+          "date": "2026-12-06",
+          "liturgical_date": "Second Sunday of Advent",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Isaiah 40:1-5, 9-11",
+              "content": "Comfort, give comfort to my people,\nsays your God.\nSpeak tenderly to Jerusalem, and proclaim to her\nthat her service is at an end,\nher guilt is expiated;\nindeed, she has received from the hand of the LORD\ndouble for all her sins.\n\nA voice cries out:\nIn the desert prepare the way of the LORD!\nMake straight in the wasteland a highway for our God!\nEvery valley shall be filled in,\nevery mountain and hill shall be made low;\nthe rugged land shall be made a plain,\nthe rough country, a broad valley.\nThen the glory of the LORD shall be revealed,\nand all people shall see it together;\nfor the mouth of the LORD has spoken.\n\nGo up on to a high mountain,\nZion, herald of glad tidings;\ncry out at the top of your voice,\nJerusalem, herald of good news!\nFear not to cry out\nand say to the cities of Judah:\nHere is your God!\nHere comes with power\nthe Lord GOD,\nwho rules by his strong arm;\nhere is his reward with him,\nhis recompense before him.\nLike a shepherd he feeds his flock;\nin his arms he gathers the lambs,\ncarrying them in his bosom,\nand leading the ewes with care."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 85:9-10-11-12, 13-14",
+              "content": "R. (8) Lord, let us see your kindness, and grant us your salvation.\nI will hear what God proclaims;\nthe LORD—for he proclaims peace to his people.\nNear indeed is his salvation to those who fear him,\nglory dwelling in our land.\nR. Lord, let us see your kindness, and grant us your salvation.\nKindness and truth shall meet;\njustice and peace shall kiss.\nTruth shall spring out of the earth,\nand justice shall look down from heaven.\nR. Lord, let us see your kindness, and grant us your salvation.\nThe LORD himself will give his benefits;\nour land shall yield its increase.\nJustice shall walk before him,\nand prepare the way of his steps.\nR. Lord, let us see your kindness, and grant us your salvation.",
+              "response": "R. (8) Lord, let us see your kindness, and grant us your salvation."
+            },
+            "second_reading": {
+              "citation": "Reading 2 2 Peter 3:8-14",
+              "content": "Do not ignore this one fact, beloved,\nthat with the Lord one day is like a thousand years\nand a thousand years like one day.\nThe Lord does not delay his promise, as some regard “delay,”\nbut he is patient with you,\nnot wishing that any should perish\nbut that all should come to repentance.\nBut the day of the Lord will come like a thief,\nand then the heavens will pass away with a mighty roar\nand the elements will be dissolved by fire,\nand the earth and everything done on it will be found out.\n\nSince everything is to be dissolved in this way,\nwhat sort of persons ought you to be,\nconducting yourselves in holiness and devotion,\nwaiting for and hastening the coming of the day of God,\nbecause of which the heavens will be dissolved in flames\nand the elements melted by fire.\nBut according to his promise\nwe await new heavens and a new earth\nin which righteousness dwells.\nTherefore, beloved, since you await these things,\nbe eager to be found without spot or blemish before him, at peace."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Luke 3:4, 6",
+              "content": "R. Alleluia, alleluia.\nPrepare the way of the Lord, make straight his paths:\nAll flesh shall see the salvation of God.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Mark 1:1-8",
+              "content": "The beginning of the gospel of Jesus Christ the Son of God.\n\nAs it is written in Isaiah the prophet:\nBehold, I am sending my messenger ahead of you;\nhe will prepare your way.\nA voice of one crying out in the desert:\n“Prepare the way of the Lord,\nmake straight his paths.”\nJohn the Baptist appeared in the desert\nproclaiming a baptism of repentance for the forgiveness of sins.\nPeople of the whole Judean countryside\nand all the inhabitants of Jerusalem\nwere going out to him\nand were being baptized by him in the Jordan River\nas they acknowledged their sins.\nJohn was clothed in camel’s hair,\nwith a leather belt around his waist.\nHe fed on locusts and wild honey.\nAnd this is what he proclaimed:\n“One mightier than I is coming after me.\nI am not worthy to stoop and loosen the thongs of his sandals.\nI have baptized you with water;\nhe will baptize you with the Holy Spirit.”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-07": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-07": {
+          "date": "2026-12-07",
+          "liturgical_date": "Memorial of Saint Ambrose, Bishop and Doctor of the Church",
+          "liturgical_color": "white",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Isaiah 35:1-10",
+              "content": "The desert and the parched land will exult;\nthe steppe will rejoice and bloom.\nThey will bloom with abundant flowers,\nand rejoice with joyful song.\nThe glory of Lebanon will be given to them,\nthe splendor of Carmel and Sharon;\nThey will see the glory of the LORD,\nthe splendor of our God.\nStrengthen the hands that are feeble,\nmake firm the knees that are weak,\nSay to those whose hearts are frightened:\nBe strong, fear not!\nHere is your God,\nhe comes with vindication;\nWith divine recompense\nhe comes to save you.\nThen will the eyes of the blind be opened,\nthe ears of the deaf be cleared;\nThen will the lame leap like a stag,\nthen the tongue of the mute will sing.\n\nStreams will burst forth in the desert,\nand rivers in the steppe.\nThe burning sands will become pools,\nand the thirsty ground, springs of water;\nThe abode where jackals lurk\nwill be a marsh for the reed and papyrus.\nA highway will be there,\ncalled the holy way;\nNo one unclean may pass over it,\nnor fools go astray on it.\nNo lion will be there,\nnor beast of prey go up to be met upon it.\nIt is for those with a journey to make,\nand on it the redeemed will walk.\nThose whom the LORD has ransomed will return\nand enter Zion singing,\ncrowned with everlasting joy;\nThey will meet with joy and gladness,\nsorrow and mourning will flee."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 85:9ab and 10, 11-12, 13-14",
+              "content": "R. (Isaiah 35:4f) Our God will come to save us!\nI will hear what God proclaims;\nthe LORD –for he proclaims peace to his people.\nNear indeed is his salvation to those who fear him,\nglory dwelling in our land.\nR. Our God will come to save us!\nKindness and truth shall meet;\njustice and peace shall kiss.\nTruth shall spring out of the earth,\nand justice shall look down from heaven.\nR. Our God will come to save us!\nThe LORD himself will give his benefits;\nour land shall yield its increase.\nJustice shall walk before him,\nand salvation, along the way of his steps.\nR. Our God will come to save us!",
+              "response": "R. (Isaiah 35:4f) Our God will come to save us!"
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia",
+              "content": "R. Alleluia, alleluia.\nBehold the king will come, the Lord of the earth,\nand he himself will lift the yoke of our captivity.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 5:17-26",
+              "content": "One day as Jesus was teaching,\nPharisees and teachers of the law,\nwho had come from every village of Galilee and Judea and Jerusalem,\nwere sitting there,\nand the power of the Lord was with him for healing.\nAnd some men brought on a stretcher a man who was paralyzed;\nthey were trying to bring him in and set him in his presence.\nBut not finding a way to bring him in because of the crowd,\nthey went up on the roof\nand lowered him on the stretcher through the tiles\ninto the middle in front of Jesus.\nWhen Jesus saw their faith, he said,\n\"As for you, your sins are forgiven.\"\n\nThen the scribes and Pharisees began to ask themselves,\n\"Who is this who speaks blasphemies?\nWho but God alone can forgive sins?\"\nJesus knew their thoughts and said to them in reply,\n\"What are you thinking in your hearts?\nWhich is easier, to say, 'Your sins are forgiven,'\nor to say, 'Rise and walk'?\nBut that you may know\nthat the Son of Man has authority on earth to forgive sins\"–\nhe said to the one who was paralyzed,\n\"I say to you, rise, pick up your stretcher, and go home.\"\n\nHe stood up immediately before them,\npicked up what he had been lying on,\nand went home, glorifying God.\nThen astonishment seized them all and they glorified God,\nand, struck with awe, they said,\n\"We have seen incredible things today.\""
+            }
+          },
+          "saint_of_day": {
+            "name": "Ambrose, Bishop and Doctor of the Church",
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-08": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-08": {
+          "date": "2026-12-08",
+          "liturgical_date": "Solemnity of the Immaculate Conception of the Blessed Virgin Mary",
+          "liturgical_color": "white",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Genesis 3:9-15, 20",
+              "content": "After the man, Adam, had eaten of the tree,\n\nthe LORD God called to the man and asked him, \"Where are you?\"\n\nHe answered, \"I heard you in the garden;\n\nbut I was afraid, because I was naked,\n\nso I hid myself.\"\n\nThen he asked, \"Who told you that you were naked?\n\nYou have eaten, then,\n\nfrom the tree of which I had forbidden you to eat!\"\n\nThe man replied, \"The woman whom you put here with me--\n\nshe gave me fruit from the tree, and so I ate it.\"\n\nThe LORD God then asked the woman,\n\n\"Why did you do such a thing?\"\n\nThe woman answered, \"The serpent tricked me into it, so I ate it.\"\n\nThen the LORD God said to the serpent:\n\n\"Because you have done this, you shall be banned\n\nfrom all the animals\n\nand from all the wild creatures;\n\non your belly shall you crawl,\n\nand dirt shall you eat\n\nall the days of your life.\n\nI will put enmity between you and the woman,\n\nand between your offspring and hers;\n\nhe will strike at your head,\n\nwhile you strike at his heel.\"\n\nThe man called his wife Eve,\n\nbecause she became the mother of all the living."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 98:1, 2-3ab, 3cd-4",
+              "content": "R. (1) Sing to the Lord a new song, for he has done marvelous deeds.\n\nSing to the LORD a new song,\n\nfor he has done wondrous deeds;\n\nHis right hand has won victory for him,\n\nhis holy arm.\n\nR. Sing to the Lord a new song, for he has done marvelous deeds.\n\nThe LORD has made his salvation known:\n\nin the sight of the nations he has revealed his justice.\n\nHe has remembered his kindness and his faithfulness\n\ntoward the house of Israel.\n\nR. Sing to the Lord a new song, for he has done marvelous deeds.\n\nAll the ends of the earth have seen\n\nthe salvation by our God.\n\nSing joyfully to the LORD, all you lands;\n\nbreak into song; sing praise.\n\nR. Sing to the Lord a new song, for he has done marvelous deeds.",
+              "response": "R. (1) Sing to the Lord a new song, for he has done marvelous deeds."
+            },
+            "second_reading": {
+              "citation": "Reading 2 Ephesians 1:3-6, 11-12",
+              "content": "Brothers and sisters:\n\nBlessed be the God and Father of our Lord Jesus Christ,\n\nwho has blessed us in Christ\n\nwith every spiritual blessing in the heavens,\n\nas he chose us in him, before the foundation of the world,\n\nto be holy and without blemish before him.\n\nIn love he destined us for adoption to himself through Jesus Christ,\n\nin accord with the favor of his will,\n\nfor the praise of the glory of his grace\n\nthat he granted us in the beloved.\n\nIn him we were also chosen,\n\ndestined in accord with the purpose of the One\n\nwho accomplishes all things according to the intention of his will,\n\nso that we might exist for the praise of his glory,\n\nwe who first hoped in Christ."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia See Luke 1:28",
+              "content": "R. Alleluia, alleluia.\n\nHail, Mary, full of grace, the Lord is with you;\n\nblessed are you among women.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 1:26-38",
+              "content": "The angel Gabriel was sent from God\n\nto a town of Galilee called Nazareth,\n\nto a virgin betrothed to a man named Joseph,\n\nof the house of David,\n\nand the virgin's name was Mary.\n\nAnd coming to her, he said,\n\n\"Hail, full of grace! The Lord is with you.\"\n\nBut she was greatly troubled at what was said\n\nand pondered what sort of greeting this might be.\n\nThen the angel said to her,\n\n\"Do not be afraid, Mary,\n\nfor you have found favor with God.\n\nBehold, you will conceive in your womb and bear a son,\n\nand you shall name him Jesus.\n\nHe will be great and will be called Son of the Most High,\n\nand the Lord God will give him the throne of David his father,\n\nand he will rule over the house of Jacob forever,\n\nand of his Kingdom there will be no end.\"\n\nBut Mary said to the angel,\n\n\"How can this be,\n\nsince I have no relations with a man?\"\n\nAnd the angel said to her in reply,\n\n\"The Holy Spirit will come upon you,\n\nand the power of the Most High will overshadow you.\n\nTherefore the child to be born\n\nwill be called holy, the Son of God.\n\nAnd behold, Elizabeth, your relative,\n\nhas also conceived a son in her old age,\n\nand this is the sixth month for her who was called barren;\n\nfor nothing will be impossible for God.\"\n\nMary said, \"Behold, I am the handmaid of the Lord.\n\nMay it be done to me according to your word.\"\n\nThen the angel departed from her."
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-09": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-09": {
+          "date": "2026-12-09",
+          "liturgical_date": "Wednesday of the Second Week of Advent",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Isaiah 40:25-31",
+              "content": "To whom can you liken me as an equal?\n\nsays the Holy One.\n\nLift up your eyes on high\n\nand see who has created these things:\n\nHe leads out their army and numbers them,\n\ncalling them all by name.\n\nBy his great might and the strength of his power\n\nnot one of them is missing!\n\nWhy, O Jacob, do you say,\n\nand declare, O Israel,\n\n\"My way is hidden from the LORD,\n\nand my right is disregarded by my God\"?\n\nDo you not know\n\nor have you not heard?\n\nThe LORD is the eternal God,\n\ncreator of the ends of the earth.\n\nHe does not faint nor grow weary,\n\nand his knowledge is beyond scrutiny.\n\nHe gives strength to the fainting;\n\nfor the weak he makes vigor abound.\n\nThough young men faint and grow weary,\n\nand youths stagger and fall,\n\nThey that hope in the LORD will renew their strength,\n\nthey will soar as with eagles' wings;\n\nThey will run and not grow weary,\n\nwalk and not grow faint."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 103:1-2, 3-4, 8 and 10",
+              "content": "R. (1) O bless the Lord, my soul!\n\nBless the LORD, O my soul;\n\nand all my being, bless his holy name.\n\nBless the LORD, O my soul,\n\nand forget not all his benefits.\n\nR. O bless the Lord, my soul!\n\nHe pardons all your iniquities,\n\nhe heals all your ills.\n\nHe redeems your life from destruction,\n\nhe crowns you with kindness and compassion.\n\nR. O bless the Lord, my soul!\n\nMerciful and gracious is the LORD,\n\nslow to anger and abounding in kindness.\n\nNot according to our sins does he deal with us,\n\nnor does he requite us according to our crimes.\n\nR. O bless the Lord, my soul!",
+              "response": "R. (1) O bless the Lord, my soul!"
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia",
+              "content": "R. Alleluia, alleluia.\n\nBehold, the Lord comes to save his people;\n\nblessed are those prepared to meet him.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Matthew 11:28-30",
+              "content": "Jesus said to the crowds:\n\n\"Come to me, all you who labor and are burdened,\n\nand I will give you rest.\n\nTake my yoke upon you and learn from me,\n\nfor I am meek and humble of heart;\n\nand you will find rest for yourselves.\n\nFor my yoke is easy, and my burden light.\""
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-10": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-10": {
+          "date": "2026-12-10",
+          "liturgical_date": "Thursday of the Second Week of Advent",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading I Isaiah 41:13-20",
+              "content": "I am the LORD, your God,\n\nwho grasp your right hand;\n\nIt is I who say to you, “Fear not,\n\nI will help you.”\n\nFear not, O worm Jacob,\n\nO maggot Israel;\n\nI will help you, says the LORD;\n\nyour redeemer is the Holy One of Israel.\n\nI will make of you a threshing sledge,\n\nsharp, new, and double-edged,\n\nTo thresh the mountains and crush them,\n\nto make the hills like chaff.\n\nWhen you winnow them, the wind shall carry them off\n\nand the storm shall scatter them.\n\nBut you shall rejoice in the LORD,\n\nand glory in the Holy One of Israel.\n\nThe afflicted and the needy seek water in vain,\n\ntheir tongues are parched with thirst.\n\nI, the LORD, will answer them;\n\nI, the God of Israel, will not forsake them.\n\nI will open up rivers on the bare heights,\n\nand fountains in the broad valleys;\n\nI will turn the desert into a marshland,\n\nand the dry ground into springs of water.\n\nI will plant in the desert the cedar,\n\nacacia, myrtle, and olive;\n\nI will set in the wasteland the cypress,\n\ntogether with the plane tree and the pine,\n\nThat all may see and know,\n\nobserve and understand,\n\nThat the hand of the LORD has done this,\n\nthe Holy One of Israel has created it."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 145:1 and 9, 10-11, 12-13ab",
+              "content": "R. (8) The Lord is gracious and merciful; slow to anger, and of great kindness.\n\nI will extol you, O my God and King,\n\nand I will bless your name forever and ever.\n\nThe LORD is good to all\n\nand compassionate toward all his works.\n\nR. The Lord is gracious and merciful; slow to anger, and of great kindness.\n\nLet all your works give you thanks, O LORD,\n\nand let your faithful ones bless you.\n\nLet them discourse of the glory of your Kingdom\n\nand speak of your might.\n\nR. The Lord is gracious and merciful; slow to anger, and of great kindness.\n\nLet them make known to men your might\n\nand the glorious splendor of your Kingdom.\n\nYour Kingdom is a Kingdom for all ages,\n\nand your dominion endures through all generations.\n\nR. The Lord is gracious and merciful; slow to anger, and of great kindness.",
+              "response": "R. (8) The Lord is gracious and merciful; slow to anger, and of great kindness."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia See Isaiah 45:8",
+              "content": "R. Alleluia, alleluia.\n\nLet the clouds rain down the Just One,\n\nand the earth bring forth a Savior.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Matthew 11:11-15",
+              "content": "Jesus said to the crowds:\n\n“Amen, I say to you,\n\namong those born of women\n\nthere has been none greater than John the Baptist;\n\nyet the least in the Kingdom of heaven is greater than he.\n\nFrom the days of John the Baptist until now,\n\nthe Kingdom of heaven suffers violence,\n\nand the violent are taking it by force.\n\nAll the prophets and the law prophesied up to the time of John.\n\nAnd if you are willing to accept it,\n\nhe is Elijah, the one who is to come.\n\nWhoever has ears ought to hear.”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-11": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-11": {
+          "date": "2026-12-11",
+          "liturgical_date": "Friday of the Second Week of Advent",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Isaiah 48:17-19",
+              "content": "Thus says the LORD, your redeemer,\nthe Holy One of Israel:\nI, the LORD, your God,\nteach you what is for your good,\nand lead you on the way you should go.\nIf you would hearken to my commandments,\nyour prosperity would be like a river,\nand your vindication like the waves of the sea;\nYour descendants would be like the sand,\nand those born of your stock like its grains,\nTheir name never cut off\nor blotted out from my presence."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 1:1-2, 3, 4 and 6",
+              "content": "R. (see John 8:12) Those who follow you, Lord, will have the light of life.\nBlessed the man who follows not\nthe counsel of the wicked\nNor walks in the way of sinners,\nnor sits in the company of the insolent,\nBut delights in the law of the LORD\nand meditates on his law day and night.\nR. Those who follow you, Lord, will have the light of life.\nHe is like a tree\nplanted near running water,\nThat yields its fruit in due season,\nand whose leaves never fade.\nWhatever he does, prospers.\nR. Those who follow you, Lord, will have the light of life.\nNot so the wicked, not so;\nthey are like chaff which the wind drives away.\nFor the LORD watches over the way of the just,\nbut the way of the wicked vanishes.\nR. Those who follow you, Lord, will have the light of life.",
+              "response": "R. (see John 8:12) Those who follow you, Lord, will have the light of life."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia",
+              "content": "R. Alleluia, alleluia.\nThe Lord will come; go out to meet him!\nHe is the prince of peace.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Matthew 11:16-19",
+              "content": "Jesus said to the crowds:\n\"To what shall I compare this generation?\nIt is like children who sit in marketplaces and call to one another,\n'We played the flute for you, but you did not dance,\nwe sang a dirge but you did not mourn.'\nFor John came neither eating nor drinking, and they said,\n'He is possessed by a demon.'\nThe Son of Man came eating and drinking and they said,\n'Look, he is a glutton and a drunkard,\na friend of tax collectors and sinners.'\nBut wisdom is vindicated by her works.\""
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-12": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-12": {
+          "date": "2026-12-12",
+          "liturgical_date": "Feast of Our Lady of Guadalupe\n\n[In the Dioceses of the United States]",
+          "liturgical_color": "white",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Zechariah 2:14-17",
+              "content": "Sing and rejoice, O daughter Zion!\nSee, I am coming to dwell among you, says the LORD.\nMany nations shall join themselves to the LORD on that day,\nand they shall be his people,\nand he will dwell among you,\nand you shall know that the LORD of hosts has sent me to you.\nThe LORD will possess Judah as his portion in the holy land,\nand he will again choose Jerusalem.\nSilence, all mankind, in the presence of the LORD!\nFor he stirs forth from his holy dwelling.\n\nor\n\nRevelation 11:19a; 12:1-6a, 10ab\n\nGod’s temple in heaven was opened,\nand the ark of his covenant could be seen in the temple.\n\nA great sign appeared in the sky, a woman clothed with the sun,\nwith the moon under her feet,\nand on her head a crown of twelve stars.\nShe was with child and wailed aloud in pain as she labored to give birth.\nThen another sign appeared in the sky;\nit was a huge red dragon, with seven heads and ten horns,\nand on its heads were seven diadems.\nIts tail swept away a third of the stars in the sky\nand hurled them down to the earth.\nThen the dragon stood before the woman about to give birth,\nto devour her child when she gave birth.\nShe gave birth to a son, a male child,\ndestined to rule all the nations with an iron rod.\nHer child was caught up to God and his throne.\nThe woman herself fled into the desert\nwhere she had a place prepared by God.\n\nThen I heard a loud voice in heaven say:\n“Now have salvation and power come,\nand the Kingdom of our God\nand the authority of his Anointed.”"
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Judith 13:18bcde, 19",
+              "content": "R. (15:9d) You are the highest honor of our race.\n\nBlessed are you, daughter, by the Most High God,\n\nabove all the women on earth;\n\nand blessed be the LORD God,\n\nthe creator of heaven and earth.\n\nR. You are the highest honor of our race.\n\nYour deed of hope will never be forgotten\n\nby those who tell of the might of God.\n\nR. You are the highest honor of our race.",
+              "response": "R. (15:9d) You are the highest honor of our race."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia",
+              "content": "R. Alleluia, alleluia.\n\nBlessed are you, holy Virgin Mary, deserving of all praise;\n\nfrom you rose the sun of justice, Christ our God.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 1:26-38",
+              "content": "The angel Gabriel was sent from God\n\nto a town of Galilee called Nazareth,\n\nto a virgin betrothed to a man named Joseph,\n\nof the house of David,\n\nand the virgin’s name was Mary.\n\nAnd coming to her, he said,\n\n“Hail, full of grace! The Lord is with you.”\n\nBut she was greatly troubled at what was said\n\nand pondered what sort of greeting this might be.\n\nThen the angel said to her,\n\n“Do not be afraid, Mary,\n\nfor you have found favor with God.\n\nBehold, you will conceive in your womb and bear a son,\n\nand you shall name him Jesus.\n\nHe will be great and will be called Son of the Most High,\n\nand the Lord God will give him the throne of David his father,\n\nand he will rule over the house of Jacob forever,\n\nand of his Kingdom there will be no end.”\n\nBut Mary said to the angel,\n\n“How can this be,\n\nsince I have no relations with a man?”\n\nAnd the angel said to her in reply,\n\n“The Holy Spirit will come upon you,\n\nand the power of the Most High will overshadow you.\n\nTherefore the child to be born\n\nwill be called holy, the Son of God.\n\nAnd behold, Elizabeth, your relative,\n\nhas also conceived a son in her old age,\n\nand this is the sixth month for her who was called barren;\n\nfor nothing will be impossible for God.”\n\nMary said, “Behold, I am the handmaid of the Lord.\n\nMay it be done to me according to your word.”\n\nThen the angel departed from her.\n\nor\n\nLuke 1:39-47\n\nMary set out\n\nand traveled to the hill country in haste\n\nto a town of Judah,\n\nwhere she entered the house of Zechariah\n\nand greeted Elizabeth.\n\nWhen Elizabeth heard Mary’s greeting,\n\nthe infant leaped in her womb,\n\nand Elizabeth, filled with the Holy Spirit,\n\ncried out in a loud voice and said,\n\n“Most blessed are you among women,\n\nand blessed is the fruit of your womb.\n\nAnd how does this happen to me,\n\nthat the mother of my Lord should come to me?\n\nFor at the moment the sound of your greeting reached my ears,\n\nthe infant in my womb leaped for joy.\n\nBlessed are you who believed\n\nthat what was spoken to you by the Lord\n\nwould be fulfilled.”\n\nAnd Mary said:\n\n“My soul proclaims the greatness of the Lord;\n\nmy spirit rejoices in God my savior.”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-13": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-13": {
+          "date": "2026-12-13",
+          "liturgical_date": "Third Sunday of Advent",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Isaiah 61:1-2a, 10-11",
+              "content": "The spirit of the Lord GOD is upon me,\nbecause the LORD has anointed me;\nhe has sent me to bring glad tidings to the poor,\nto heal the brokenhearted,\nto proclaim liberty to the captives\nand release to the prisoners,\nto announce a year of favor from the LORD\nand a day of vindication by our God.\n\nI rejoice heartily in the LORD,\nin my God is the joy of my soul;\nfor he has clothed me with a robe of salvation\nand wrapped me in a mantle of justice,\nlike a bridegroom adorned with a diadem,\nlike a bride bedecked with her jewels.\nAs the earth brings forth its plants,\nand a garden makes its growth spring up,\nso will the Lord GOD make justice and praise\nspring up before all the nations."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Luke 1:46-48, 49-50, 53-54",
+              "content": "R. (Is 61:10b) My soul rejoices in my God.\nMy soul proclaims the greatness of the Lord;\nmy spirit rejoices in God my Savior,\nfor he has looked upon his lowly servant.\nFrom this day all generations will call me blessed:\nR. My soul rejoices in my God.\nthe Almighty has done great things for me,\nand holy is his Name.\nHe has mercy on those who fear him\nin every generation.\nR. My soul rejoices in my God.\nHe has filled the hungry with good things,\nand the rich he has sent away empty.\nHe has come to the help of his servant Israel\nfor he has remembered his promise of mercy,\nR. My soul rejoices in my God.",
+              "response": "R. (Is 61:10b) My soul rejoices in my God."
+            },
+            "second_reading": {
+              "citation": "Reading 2 1 Thessalonians 5:16-24",
+              "content": "Rejoice always. Pray without ceasing.\nIn all circumstances give thanks,\nfor this is the will of God for you in Christ Jesus.\nDo not quench the Spirit.\nDo not despise prophetic utterances.\nTest everything; retain what is good.\nRefrain from every kind of evil.\n\nMay the God of peace make you perfectly holy\nand may you entirely, spirit, soul, and body,\nbe preserved blameless for the coming of our Lord Jesus Christ.\nThe one who calls you is faithful,\nand he will also accomplish it."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Isaiah 61:1 (cited in Luke 4:18)",
+              "content": "R. Alleluia, alleluia.\nThe Spirit of the Lord is upon me,\nbecause he has anointed me\nto bring glad tidings to the poor.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel John 1:6-8, 19-28",
+              "content": "A man named John was sent from God.\nHe came for testimony, to testify to the light,\nso that all might believe through him.\nHe was not the light,\nbut came to testify to the light.\n\nAnd this is the testimony of John.\nWhen the Jews from Jerusalem sent priests\nand Levites to him\nto ask him, “Who are you?”\nHe admitted and did not deny it,\nbut admitted, “I am not the Christ.”\nSo they asked him,\n“What are you then? Are you Elijah?”\nAnd he said, “I am not.”\n“Are you the Prophet?”\nHe answered, “No.”\nSo they said to him,\n“Who are you, so we can give an answer to those who sent us?\nWhat do you have to say for yourself?”\nHe said:\n“I am the voice of one crying out in the desert,\n‘make straight the way of the Lord,’\nas Isaiah the prophet said.”\nSome Pharisees were also sent.\nThey asked him,\n“Why then do you baptize\nif you are not the Christ or Elijah or the Prophet?”\nJohn answered them,\n“I baptize with water;\nbut there is one among you whom you do not recognize,\nthe one who is coming after me,\nwhose sandal strap I am not worthy to untie.”\nThis happened in Bethany across the Jordan,\nwhere John was baptizing."
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-14": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-14": {
+          "date": "2026-12-14",
+          "liturgical_date": "Memorial of Saint John of the Cross, Priest and Doctor of the Church",
+          "liturgical_color": "white",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Numbers 24:2-7, 15-17a",
+              "content": "When Balaam raised his eyes and saw Israel encamped, tribe by tribe,\n\nthe spirit of God came upon him,\n\nand he gave voice to his oracle:\n\nThe utterance of Balaam, son of Beor,\n\nthe utterance of a man whose eye is true,\n\nThe utterance of one who hears what God says,\n\nand knows what the Most High knows,\n\nOf one who sees what the Almighty sees,\n\nenraptured, and with eyes unveiled:\n\nHow goodly are your tents, O Jacob;\n\nyour encampments, O Israel!\n\nThey are like gardens beside a stream,\n\nlike the cedars planted by the LORD.\n\nHis wells shall yield free-flowing waters,\n\nhe shall have the sea within reach;\n\nHis king shall rise higher,\n\nand his royalty shall be exalted.\n\nThen Balaam gave voice to his oracle:\n\nThe utterance of Balaam, son of Beor,\n\nthe utterance of the man whose eye is true,\n\nThe utterance of one who hears what God says,\n\nand knows what the Most High knows,\n\nOf one who sees what the Almighty sees,\n\nenraptured, and with eyes unveiled.\n\nI see him, though not now;\n\nI behold him, though not near:\n\nA star shall advance from Jacob,\n\nand a staff shall rise from Israel."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 25:4-5ab, 6 and 7bc, 8-9",
+              "content": "R.(4) Teach me your ways, O Lord.\n\nYour ways, O LORD, make known to me;\n\nteach me your paths,\n\nGuide me in your truth and teach me,\n\nfor you are God my savior.\n\nR. Teach me your ways, O Lord.\n\nRemember that your compassion, O LORD,\n\nand your kindness are from of old.\n\nIn your kindness remember me,\n\nbecause of your goodness, O LORD.\n\nR. Teach me your ways, O Lord.\n\nGood and upright is the LORD;\n\nthus he shows sinners the way.\n\nHe guides the humble to justice,\n\nhe teaches the humble his way.\n\nR. Teach me your ways, O Lord.",
+              "response": "R.(4) Teach me your ways, O Lord."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Psalm 85:8",
+              "content": "R. Alleluia, alleluia.\n\nShow us, LORD, your love,\n\nand grant us your salvation.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Matthew 21:23-27",
+              "content": "When Jesus had come into the temple area,\n\nthe chief priests and the elders of the people approached him\n\nas he was teaching and said,\n\n\"By what authority are you doing these things?\n\nAnd who gave you this authority?\"\n\nJesus said to them in reply,\n\n\"I shall ask you one question, and if you answer it for me,\n\nthen I shall tell you by what authority I do these things.\n\nWhere was John's baptism from?\n\nWas it of heavenly or of human origin?\"\n\nThey discussed this among themselves and said,\n\n\"If we say 'Of heavenly origin,' he will say to us,\n\n'Then why did you not believe him?'\n\nBut if we say, 'Of human origin,' we fear the crowd,\n\nfor they all regard John as a prophet.\"\n\nSo they said to Jesus in reply, \"We do not know.\"\n\nHe himself said to them,\n\n\"Neither shall I tell you by what authority I do these things.\""
+            }
+          },
+          "saint_of_day": {
+            "name": "John of the Cross, Priest and Doctor of the Church",
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-15": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-15": {
+          "date": "2026-12-15",
+          "liturgical_date": "Tuesday of the Third Week of Advent",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading I Zephaniah 3:1-2, 9-13",
+              "content": "Thus says the LORD:\n\nWoe to the city, rebellious and polluted,\n\nto the tyrannical city!\n\nShe hears no voice,\n\naccepts no correction;\n\nIn the LORD she has not trusted,\n\nto her God she has not drawn near.\n\nFor then I will change and purify\n\nthe lips of the peoples,\n\nThat they all may call upon the name of the LORD,\n\nto serve him with one accord;\n\nFrom beyond the rivers of Ethiopia\n\nand as far as the recesses of the North,\n\nthey shall bring me offerings.\n\nOn that day\n\nYou need not be ashamed\n\nof all your deeds,\n\nyour rebellious actions against me;\n\nFor then will I remove from your midst\n\nthe proud braggarts,\n\nAnd you shall no longer exalt yourself\n\non my holy mountain.\n\nBut I will leave as a remnant in your midst\n\na people humble and lowly,\n\nWho shall take refuge in the name of the LORD:\n\nthe remnant of Israel.\n\nThey shall do no wrong\n\nand speak no lies;\n\nNor shall there be found in their mouths\n\na deceitful tongue;\n\nThey shall pasture and couch their flocks\n\nwith none to disturb them."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 34:2-3, 6-7, 17-18, 19 and 23",
+              "content": "R. (7a) The Lord hears the cry of the poor.\n\nI will bless the LORD at all times;\n\nhis praise shall be ever in my mouth.\n\nLet my soul glory in the LORD;\n\nthe lowly will hear me and be glad.\n\nR. The Lord hears the cry of the poor.\n\nLook to him that you may be radiant with joy,\n\nand your faces may not blush with shame.\n\nWhen the poor one called out, the LORD heard,\n\nand from all his distress he saved him.\n\nR. The Lord hears the cry of the poor.\n\nThe LORD confronts the evildoers,\n\nto destroy remembrance of them from the earth.\n\nWhen the just cry out, the LORD hears them,\n\nand from all their distress he rescues them.\n\nR. The Lord hears the cry of the poor.\n\nThe LORD is close to the brokenhearted;\n\nand those who are crushed in spirit he saves.\n\nThe LORD redeems the lives of his servants;\n\nno one incurs guilt who takes refuge in him.\n\nR. The Lord hears the cry of the poor.",
+              "response": "R. (7a) The Lord hears the cry of the poor."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia",
+              "content": "R. Alleluia, alleluia.\n\nCome, O Lord, do not delay;\n\nforgive the sins of your people.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Matthew 21:28-32",
+              "content": "Jesus said to the chief priests and the elders of the people:\n\n“What is your opinion?\n\nA man had two sons.\n\nHe came to the first and said,\n\n‘Son, go out and work in the vineyard today.’\n\nThe son said in reply, ‘I will not,’\n\nbut afterwards he changed his mind and went.\n\nThe man came to the other son and gave the same order.\n\nHe said in reply, ‘Yes, sir,’ but did not go.\n\nWhich of the two did his father’s will?”\n\nThey answered, “The first.”\n\nJesus said to them, “Amen, I say to you,\n\ntax collectors and prostitutes\n\nare entering the Kingdom of God before you.\n\nWhen John came to you in the way of righteousness,\n\nyou did not believe him;\n\nbut tax collectors and prostitutes did.\n\nYet even when you saw that,\n\nyou did not later change your minds and believe him.”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-16": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-16": {
+          "date": "2026-12-16",
+          "liturgical_date": "Wednesday of the Third Week of Advent",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Isaiah 45:6c-8, 18, 21c-25",
+              "content": "I am the LORD, there is no other;\nI form the light, and create the darkness,\nI make well-being and create woe;\nI, the LORD, do all these things.\nLet justice descend, O heavens, like dew from above,\nlike gentle rain let the skies drop it down.\nLet the earth open and salvation bud forth;\nlet justice also spring up!\nI, the LORD, have created this.\n\nFor thus says the LORD,\nThe creator of the heavens,\nwho is God,\nThe designer and maker of the earth\nwho established it,\nNot creating it to be a waste,\nbut designing it be lived in:\nI am the LORD, and there is no other.\n\nWho announced this from the beginning\nand foretold it from of old?\nWas it not I, the LORD,\nbesides whom there is no other God?\nThere is no just and saving God but me.\n\nTurn to me and be safe,\nall you ends of the earth,\nfor I am God; there is no other!\nBy myself I swear,\nuttering my just decree\nand my unalterable word:\nTo me every knee shall bend;\nby me every tongue shall swear,\nSaying, “Only in the LORD\nare just deeds and power.\nBefore him in shame shall come\nall who vent their anger against him.\nIn the LORD shall be the vindication and the glory\nof all the descendants of Israel.”"
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 85:9ab, 10, 11-12, 13-14",
+              "content": "R. (Isaiah 45:8) Let the clouds rain down the Just One, and the earth bring forth a Savior.\nI will hear what God proclaims;\nthe LORD–for he proclaims peace to his people.\nNear indeed is his salvation to those who fear him,\nglory dwelling in our land.\nR. Let the clouds rain down the Just One, and the earth bring forth a Savior.\nKindness and truth shall meet;\njustice and peace shall kiss.\nTruth shall spring out of the earth,\nand justice shall look down from heaven.\nR. Let the clouds rain down the Just One, and the earth bring forth a Savior.\nThe LORD himself will give his benefits;\nour land shall yield its increase.\nJustice shall walk before him,\nand salvation, along the way of his steps.\nR. Let the clouds rain down the Just One, and the earth bring forth a Savior.",
+              "response": "R. (Isaiah 45:8) Let the clouds rain down the Just One, and the earth bring forth a Savior."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia See Isaiah 40:9-10",
+              "content": "R. Alleluia, alleluia.\nRaise your voice and tell the Good News:\nBehold, the Lord GOD comes with power.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 7:18b-23",
+              "content": "At that time,\nJohn summoned two of his disciples and sent them to the Lord to ask,\n“Are you the one who is to come, or should we look for another?”\nWhen the men came to the Lord, they said,\n“John the Baptist has sent us to you to ask,\n‘Are you the one who is to come, or should we look for another?’”\nAt that time Jesus cured many of their diseases, sufferings, and evil spirits;\nhe also granted sight to many who were blind.\nAnd Jesus said to them in reply,\n“Go and tell John what you have seen and heard:\nthe blind regain their sight,\nthe lame walk,\nlepers are cleansed,\nthe deaf hear, the dead are raised,\nthe poor have the good news proclaimed to them.\nAnd blessed is the one who takes no offense at me.”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-17": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-17": {
+          "date": "2026-12-17",
+          "liturgical_date": "Thursday of the Third Week of Advent",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Genesis 49:2, 8-10",
+              "content": "Jacob called his sons and said to them:\n\n“Assemble and listen, sons of Jacob,\n\nlisten to Israel, your father.\n\n“You, Judah, shall your brothers praise\n\n–your hand on the neck of your enemies;\n\nthe sons of your father shall bow down to you.\n\nJudah, like a lion’s whelp,\n\nyou have grown up on prey, my son.\n\nHe crouches like a lion recumbent,\n\nthe king of beasts–who would dare rouse him?\n\nThe scepter shall never depart from Judah,\n\nor the mace from between his legs,\n\nWhile tribute is brought to him,\n\nand he receives the people’s homage.”"
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 72:1-2, 3-4ab, 7-8, 17",
+              "content": "R. (see 7) Justice shall flourish in his time, and fullness of peace for ever.\n\nO God, with your judgment endow the king,\n\nand with your justice, the king’s son;\n\nHe shall govern your people with justice\n\nand your afflicted ones with judgment.\n\nR. Justice shall flourish in his time, and fullness of peace for ever.\n\nThe mountains shall yield peace for the people,\n\nand the hills justice.\n\nHe shall defend the afflicted among the people,\n\nsave the children of the poor.\n\nR. Justice shall flourish in his time, and fullness of peace for ever.\n\nJustice shall flower in his days,\n\nand profound peace, till the moon be no more.\n\nMay he rule from sea to sea,\n\nand from the River to the ends of the earth.\n\nR. Justice shall flourish in his time, and fullness of peace for ever.\n\nMay his name be blessed forever;\n\nas long as the sun his name shall remain.\n\nIn him shall all the tribes of the earth be blessed;\n\nall the nations shall proclaim his happiness.\n\nR. Justice shall flourish in his time, and fullness of peace for ever.",
+              "response": "R. (see 7) Justice shall flourish in his time, and fullness of peace for ever."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia",
+              "content": "R. Alleluia, alleluia.\n\nO Wisdom of our God Most High,\n\nguiding creation with power and love;\n\ncome to teach us the path of knowledge!\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Matthew 1:1-17",
+              "content": "The book of the genealogy of Jesus Christ,\n\nthe son of David, the son of Abraham.\n\nAbraham became the father of Isaac,\n\nIsaac the father of Jacob,\n\nJacob the father of Judah and his brothers.\n\nJudah became the father of Perez and Zerah,\n\nwhose mother was Tamar.\n\nPerez became the father of Hezron,\n\nHezron the father of Ram,\n\nRam the father of Amminadab.\n\nAmminadab became the father of Nahshon,\n\nNahshon the father of Salmon,\n\nSalmon the father of Boaz,\n\nwhose mother was Rahab.\n\nBoaz became the father of Obed,\n\nwhose mother was Ruth.\n\nObed became the father of Jesse,\n\nJesse the father of David the king.\n\nDavid became the father of Solomon,\n\nwhose mother had been the wife of Uriah.\n\nSolomon became the father of Rehoboam,\n\nRehoboam the father of Abijah,\n\nAbijah the father of Asaph.\n\nAsaph became the father of Jehoshaphat,\n\nJehoshaphat the father of Joram,\n\nJoram the father of Uzziah.\n\nUzziah became the father of Jotham,\n\nJotham the father of Ahaz,\n\nAhaz the father of Hezekiah.\n\nHezekiah became the father of Manasseh,\n\nManasseh the father of Amos,\n\nAmos the father of Josiah.\n\nJosiah became the father of Jechoniah and his brothers\n\nat the time of the Babylonian exile.\n\nAfter the Babylonian exile,\n\nJechoniah became the father of Shealtiel,\n\nShealtiel the father of Zerubbabel,\n\nZerubbabel the father of Abiud.\n\nAbiud became the father of Eliakim,\n\nEliakim the father of Azor,\n\nAzor the father of Zadok.\n\nZadok became the father of Achim,\n\nAchim the father of Eliud,\n\nEliud the father of Eleazar.\n\nEleazar became the father of Matthan,\n\nMatthan the father of Jacob,\n\nJacob the father of Joseph, the husband of Mary.\n\nOf her was born Jesus who is called the Christ.\n\nThus the total number of generations\n\nfrom Abraham to David\n\nis fourteen generations;\n\nfrom David to the Babylonian exile, fourteen generations;\n\nfrom the Babylonian exile to the Christ,\n\nfourteen generations."
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-18": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-18": {
+          "date": "2026-12-18",
+          "liturgical_date": "Friday of the Third Week of Advent",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Jeremiah 23:5-8",
+              "content": "Behold, the days are coming, says the LORD,\n\nwhen I will raise up a righteous shoot to David;\n\nAs king he shall reign and govern wisely,\n\nhe shall do what is just and right in the land.\n\nIn his days Judah shall be saved,\n\nIsrael shall dwell in security.\n\nThis is the name they give him:\n\n“The LORD our justice.”\n\nTherefore, the days will come, says the LORD,\n\nwhen they shall no longer say, “As the LORD lives,\n\nwho brought the children of Israel out of the land of Egypt”;\n\nbut rather, \"As the LORD lives,\n\nwho brought the descendants of the house of Israel\n\nup from the land of the north”–\n\nand from all the lands to which I banished them;\n\nthey shall again live on their own land."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 72:1-2, 12-13, 18-19",
+              "content": "R. (see 7) Justice shall flourish in his time, and fullness of peace for ever.\n\nO God, with your judgment endow the king,\n\nand with your justice, the king’s son;\n\nHe shall govern your people with justice\n\nand your afflicted ones with judgment.\n\nR. Justice shall flourish in his time, and fullness of peace for ever.\n\nFor he shall rescue the poor when he cries out,\n\nand the afflicted when he has no one to help him.\n\nHe shall have pity for the lowly and the poor;\n\nthe lives of the poor he shall save.\n\nR. Justice shall flourish in his time, and fullness of peace for ever.\n\nBlessed be the LORD, the God of Israel,\n\nwho alone does wondrous deeds.\n\nAnd blessed forever be his glorious name;\n\nmay the whole earth be filled with his glory.\n\nR. Justice shall flourish in his time, and fullness of peace for ever.",
+              "response": "R. (see 7) Justice shall flourish in his time, and fullness of peace for ever."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia",
+              "content": "R. Alleluia, alleluia.\n\nO Leader of the House of Israel,\n\ngiver of the Law to Moses on Sinai:\n\ncome to rescue us with your mighty power!\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Matthew 1:18-25",
+              "content": "This is how the birth of Jesus Christ came about.\n\nWhen his mother Mary was betrothed to Joseph,\n\nbut before they lived together,\n\nshe was found with child through the Holy Spirit.\n\nJoseph her husband, since he was a righteous man,\n\nyet unwilling to expose her to shame,\n\ndecided to divorce her quietly.\n\nSuch was his intention when, behold,\n\nthe angel of the Lord appeared to him in a dream and said,\n\n“Joseph, son of David,\n\ndo not be afraid to take Mary your wife into your home.\n\nFor it is through the Holy Spirit\n\nthat this child has been conceived in her.\n\nShe will bear a son and you are to name him Jesus,\n\nbecause he will save his people from their sins.”\n\nAll this took place to fulfill\n\nwhat the Lord had said through the prophet:\n\nBehold, the virgin shall be with child and bear a son,\n\nand they shall name him Emmanuel,\n\nwhich means “God is with us.”\n\nWhen Joseph awoke,\n\nhe did as the angel of the Lord had commanded him\n\nand took his wife into his home.\n\nHe had no relations with her until she bore a son,\n\nand he named him Jesus."
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-19": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-19": {
+          "date": "2026-12-19",
+          "liturgical_date": "Saturday of the Third Week of Advent",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Judges 13:2-7, 24-25a",
+              "content": "There was a certain man from Zorah, of the clan of the Danites,\n\nwhose name was Manoah.\n\nHis wife was barren and had borne no children.\n\nAn angel of the LORD appeared to the woman and said to her,\n\n“Though you are barren and have had no children,\n\nyet you will conceive and bear a son.\n\nNow, then, be careful to take no wine or strong drink\n\nand to eat nothing unclean.\n\nAs for the son you will conceive and bear,\n\nno razor shall touch his head,\n\nfor this boy is to be consecrated to God from the womb.\n\nIt is he who will begin the deliverance of Israel\n\nfrom the power of the Philistines.”\n\nThe woman went and told her husband,\n\n“A man of God came to me;\n\nhe had the appearance of an angel of God, terrible indeed.\n\nI did not ask him where he came from, nor did he tell me his name.\n\nBut he said to me,\n\n‘You will be with child and will bear a son.\n\nSo take neither wine nor strong drink, and eat nothing unclean.\n\nFor the boy shall be consecrated to God from the womb,\n\nuntil the day of his death.’”\n\nThe woman bore a son and named him Samson.\n\nThe boy grew up and the LORD blessed him;\n\nthe Spirit of the LORD stirred him."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 71:3-4a, 5-6ab, 16-17",
+              "content": "R. (see 8) My mouth shall be filled with your praise, and I will sing your glory!\n\nBe my rock of refuge,\n\na stronghold to give me safety,\n\nfor you are my rock and my fortress.\n\nO my God, rescue me from the hand of the wicked.\n\nR. My mouth shall be filled with your praise, and I will sing your glory!\n\nFor you are my hope, O LORD;\n\nmy trust, O God, from my youth.\n\nOn you I depend from birth;\n\nfrom my mother’s womb you are my strength.\n\nR. My mouth shall be filled with your praise, and I will sing your glory!\n\nI will treat of the mighty works of the LORD;\n\nO God, I will tell of your singular justice.\n\nO God, you have taught me from my youth,\n\nand till the present I proclaim your wondrous deeds.\n\nR. My mouth shall be filled with your praise, and I will sing your glory!",
+              "response": "R. (see 8) My mouth shall be filled with your praise, and I will sing your glory!"
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia",
+              "content": "R. Alleluia, alleluia.\n\nO Root of Jesse's stem,\n\nsign of God's love for all his people:\n\ncome to save us without delay!\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 1:5-25",
+              "content": "In the days of Herod, King of Judea,\n\nthere was a priest named Zechariah\n\nof the priestly division of Abijah;\n\nhis wife was from the daughters of Aaron,\n\nand her name was Elizabeth.\n\nBoth were righteous in the eyes of God,\n\nobserving all the commandments\n\nand ordinances of the Lord blamelessly.\n\nBut they had no child, because Elizabeth was barren\n\nand both were advanced in years.\n\nOnce when he was serving as priest\n\nin his division’s turn before God,\n\naccording to the practice of the priestly service,\n\nhe was chosen by lot\n\nto enter the sanctuary of the Lord to burn incense.\n\nThen, when the whole assembly of the people was praying outside\n\nat the hour of the incense offering,\n\nthe angel of the Lord appeared to him,\n\nstanding at the right of the altar of incense.\n\nZechariah was troubled by what he saw, and fear came upon him.\n\nBut the angel said to him, “Do not be afraid, Zechariah,\n\nbecause your prayer has been heard.\n\nYour wife Elizabeth will bear you a son,\n\nand you shall name him John.\n\nAnd you will have joy and gladness,\n\nand many will rejoice at his birth,\n\nfor he will be great in the sight of the Lord.\n\nHe will drink neither wine nor strong drink.\n\nHe will be filled with the Holy Spirit even from his mother’s womb,\n\nand he will turn many of the children of Israel\n\nto the Lord their God.\n\nHe will go before him in the spirit and power of Elijah\n\nto turn the hearts of fathers toward children\n\nand the disobedient to the understanding of the righteous,\n\nto prepare a people fit for the Lord.”\n\nThen Zechariah said to the angel,\n\n“How shall I know this?\n\nFor I am an old man, and my wife is advanced in years.”\n\nAnd the angel said to him in reply,\n\n“I am Gabriel, who stand before God.\n\nI was sent to speak to you and to announce to you this good news.\n\nBut now you will be speechless and unable to talk\n\nuntil the day these things take place,\n\nbecause you did not believe my words,\n\nwhich will be fulfilled at their proper time.”\n\nMeanwhile the people were waiting for Zechariah\n\nand were amazed that he stayed so long in the sanctuary.\n\nBut when he came out, he was unable to speak to them,\n\nand they realized that he had seen a vision in the sanctuary.\n\nHe was gesturing to them but remained mute.\n\nThen, when his days of ministry were completed, he went home.\n\nAfter this time his wife Elizabeth conceived,\n\nand she went into seclusion for five months, saying,\n\n“So has the Lord done for me at a time when he has seen fit\n\nto take away my disgrace before others.”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-20": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-20": {
+          "date": "2026-12-20",
+          "liturgical_date": "Fourth Sunday of Advent",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 2 Samuel 7:1-5, 8b-12, 14a, 16",
+              "content": "When King David was settled in his palace,\nand the LORD had given him rest from his enemies on every side,\nhe said to Nathan the prophet,\n\"Here I am living in a house of cedar,\nwhile the ark of God dwells in a tent!\"\nNathan answered the king,\n\"Go, do whatever you have in mind,\nfor the LORD is with you.\"\nBut that night the LORD spoke to Nathan and said:\n\"Go, tell my servant David, 'Thus says the LORD:\nShould you build me a house to dwell in?'\n\n\"It was I who took you from the pasture\nand from the care of the flock\nto be commander of my people Israel.\nI have been with you wherever you went,\nand I have destroyed all your enemies before you.\nAnd I will make you famous like the great ones of the earth.\nI will fix a place for my people Israel;\nI will plant them so that they may dwell in their place\nwithout further disturbance.\nNeither shall the wicked continue to afflict them as they did of old,\nsince the time I first appointed judges over my people Israel.\nI will give you rest from all your enemies.\nThe LORD also reveals to you\nthat he will establish a house for you.\nAnd when your time comes and you rest with your ancestors,\nI will raise up your heir after you, sprung from your loins,\nand I will make his kingdom firm.\nI will be a father to him,\nand he shall be a son to me.\nYour house and your kingdom shall endure forever before me;\nyour throne shall stand firm forever.\""
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 89:2-3, 4-5, 27, 29",
+              "content": "R. (2a) For ever I will sing the goodness of the Lord.\nThe promises of the LORD I will sing forever;\nthrough all generations my mouth shall proclaim your faithfulness.\nFor you have said, \"My kindness is established forever\";\nin heaven you have confirmed your faithfulness.\nR. For ever I will sing the goodness of the Lord.\n\"I have made a covenant with my chosen one,\nI have sworn to David my servant:\nForever will I confirm your posterity\nand establish your throne for all generations.\"\nR. For ever I will sing the goodness of the Lord.\n\"He shall say of me, 'You are my father,\nmy God, the Rock, my savior.'\nForever I will maintain my kindness toward him,\nand my covenant with him stands firm.\"\nR. For ever I will sing the goodness of the Lord.",
+              "response": "R. (2a) For ever I will sing the goodness of the Lord."
+            },
+            "second_reading": {
+              "citation": "Reading 2 Romans 16:25-27",
+              "content": "Brothers and sisters:\nTo him who can strengthen you,\naccording to my gospel and the proclamation of Jesus Christ,\naccording to the revelation of the mystery kept secret for long ages\nbut now manifested through the prophetic writings and,\naccording to the command of the eternal God,\nmade known to all nations to bring about the obedience of faith,\nto the only wise God, through Jesus Christ\nbe glory forever and ever. Amen."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Luke 1:38",
+              "content": "R. Alleluia, alleluia.\nBehold, I am the handmaid of the Lord.\nMay it be done to me according to your word.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 1:26-38",
+              "content": "The angel Gabriel was sent from God\nto a town of Galilee called Nazareth,\nto a virgin betrothed to a man named Joseph,\nof the house of David,\nand the virgin's name was Mary.\nAnd coming to her, he said,\n\"Hail, full of grace! The Lord is with you.\"\nBut she was greatly troubled at what was said\nand pondered what sort of greeting this might be.\nThen the angel said to her,\n\"Do not be afraid, Mary,\nfor you have found favor with God.\n\n\"Behold, you will conceive in your womb and bear a son,\nand you shall name him Jesus.\nHe will be great and will be called Son of the Most High,\nand the Lord God will give him the throne of David his father,\nand he will rule over the house of Jacob forever,\nand of his kingdom there will be no end.\"\nBut Mary said to the angel,\n\"How can this be,\nsince I have no relations with a man?\"\nAnd the angel said to her in reply,\n\"The Holy Spirit will come upon you,\nand the power of the Most High will overshadow you.\nTherefore the child to be born\nwill be called holy, the Son of God.\nAnd behold, Elizabeth, your relative,\nhas also conceived a son in her old age,\nand this is the sixth month for her who was called barren;\nfor nothing will be impossible for God.\"\nMary said, \"Behold, I am the handmaid of the Lord.\nMay it be done to me according to your word.\"\nThen the angel departed from her."
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-21": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-21": {
+          "date": "2026-12-21",
+          "liturgical_date": "Monday of the Fourth Week of Advent",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Song of Songs 2:8-14",
+              "content": "Hark! my lover–here he comes\nspringing across the mountains,\nleaping across the hills.\nMy lover is like a gazelle\nor a young stag.\nHere he stands behind our wall,\ngazing through the windows,\npeering through the lattices.\nMy lover speaks; he says to me,\n\"Arise, my beloved, my dove, my beautiful one,\nand come!\n\"For see, the winter is past,\nthe rains are over and gone.\nThe flowers appear on the earth,\nthe time of pruning the vines has come,\nand the song of the dove is heard in our land.\nThe fig tree puts forth its figs,\nand the vines, in bloom, give forth fragrance.\nArise, my beloved, my beautiful one,\nand come!\n\n\"O my dove in the clefts of the rock,\nin the secret recesses of the cliff,\nLet me see you,\nlet me hear your voice,\nFor your voice is sweet,\nand you are lovely.\""
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 33:2-3, 11-12, 20-21",
+              "content": "R. (1a; 3a) Exult, you just, in the Lord! Sing to him a new song.\nGive thanks to the LORD on the harp;\nwith the ten-stringed lyre chant his praises.\nSing to him a new song;\npluck the strings skillfully, with shouts of gladness.\nR. Exult, you just, in the Lord! Sing to him a new song.\nBut the plan of the LORD stands forever;\nthe design of his heart, through all generations.\nBlessed the nation whose God is the LORD,\nthe people he has chosen for his own inheritance.\nR. Exult, you just, in the Lord! Sing to him a new song.\nOur soul waits for the LORD,\nwho is our help and our shield,\nFor in him our hearts rejoice;\nin his holy name we trust.\nR. Exult, you just, in the Lord! Sing to him a new song.",
+              "response": "R. (1a; 3a) Exult, you just, in the Lord! Sing to him a new song."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia",
+              "content": "R. Alleluia, alleluia.\nO Emmanuel, our King and Giver of Law:\ncome to save us, Lord our God!\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 1:39-45",
+              "content": "Mary set out in those days\nand traveled to the hill country in haste\nto a town of Judah,\nwhere she entered the house of Zechariah\nand greeted Elizabeth.\nWhen Elizabeth heard Mary's greeting,\nthe infant leaped in her womb,\nand Elizabeth, filled with the Holy Spirit,\ncried out in a loud voice and said,\n\"Most blessed are you among women,\nand blessed is the fruit of your womb.\nAnd how does this happen to me,\nthat the mother of my Lord should come to me?\nFor at the moment the sound of your greeting reached my ears,\nthe infant in my womb leaped for joy.\nBlessed are you who believed\nthat what was spoken to you by the Lord\nwould be fulfilled.\""
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-22": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-22": {
+          "date": "2026-12-22",
+          "liturgical_date": "Tuesday of the Fourth Week of Advent",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 1 Samuel 1:24-28",
+              "content": "In those days,\n\nHannah brought Samuel with her,\n\nalong with a three-year-old bull,\n\nan ephah of flour, and a skin of wine,\n\nand presented him at the temple of the LORD in Shiloh.\n\nAfter the boy’s father had sacrificed the young bull,\n\nHannah, his mother, approached Eli and said:\n\n“Pardon, my lord!\n\nAs you live, my lord,\n\nI am the woman who stood near you here, praying to the LORD.\n\nI prayed for this child, and the LORD granted my request.\n\nNow I, in turn, give him to the LORD;\n\nas long as he lives, he shall be dedicated to the LORD.”\n\nShe left Samuel there."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm 1 Samuel 2:1, 4-5, 6-7, 8abcd",
+              "content": "R. (see 1a) My heart exults in the Lord, my Savior.\n\n“My heart exults in the LORD,\n\nmy horn is exalted in my God.\n\nI have swallowed up my enemies;\n\nI rejoice in my victory.”\n\nR. My heart exults in the Lord, my Savior.\n\n“The bows of the mighty are broken,\n\nwhile the tottering gird on strength.\n\nThe well-fed hire themselves out for bread,\n\nwhile the hungry batten on spoil.\n\nThe barren wife bears seven sons,\n\nwhile the mother of many languishes.”\n\nR. My heart exults in the Lord, my Savior.\n\n“The LORD puts to death and gives life;\n\nhe casts down to the nether world;\n\nhe raises up again.\n\nThe LORD makes poor and makes rich,\n\nhe humbles, he also exalts.”\n\nR. My heart exults in the Lord, my Savior.\n\n“He raises the needy from the dust;\n\nfrom the dung heap he lifts up the poor,\n\nTo seat them with nobles\n\nand make a glorious throne their heritage.”\n\nR. My heart exults in the Lord, my Savior.",
+              "response": "R. (see 1a) My heart exults in the Lord, my Savior."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia",
+              "content": "R. Alleluia, alleluia.\n\nO King of all nations and keystone of the Church;\n\ncome and save man, whom you formed from the dust!\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 1:46-56",
+              "content": "Mary said:\n\n“My soul proclaims the greatness of the Lord;\n\nmy spirit rejoices in God my savior.\n\nfor he has looked upon his lowly servant.\n\nFrom this day all generations will call me blessed:\n\nthe Almighty has done great things for me,\n\nand holy is his Name.\n\nHe has mercy on those who fear him\n\nin every generation.\n\nHe has shown the strength of his arm,\n\nand has scattered the proud in their conceit.\n\nHe has cast down the mighty from their thrones\n\nand has lifted up the lowly.\n\nHe has filled the hungry with good things,\n\nand the rich he has sent away empty.\n\nHe has come to the help of his servant Israel\n\nfor he remembered his promise of mercy,\n\nthe promise he made to our fathers,\n\nto Abraham and his children for ever.”\n\nMary remained with Elizabeth about three months\n\nand then returned to her home."
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-23": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-23": {
+          "date": "2026-12-23",
+          "liturgical_date": "Wednesday of the Fourth Week of Advent",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Malachi 3:1-4, 23-24",
+              "content": "Thus says the Lord GOD:\n\nLo, I am sending my messenger\n\nto prepare the way before me;\n\nAnd suddenly there will come to the temple\n\nthe LORD whom you seek,\n\nAnd the messenger of the covenant whom you desire.\n\nYes, he is coming, says the LORD of hosts.\n\nBut who will endure the day of his coming?\n\nAnd who can stand when he appears?\n\nFor he is like the refiner’s fire,\n\nor like the fuller’s lye.\n\nHe will sit refining and purifying silver,\n\nand he will purify the sons of Levi,\n\nRefining them like gold or like silver\n\nthat they may offer due sacrifice to the LORD.\n\nThen the sacrifice of Judah and Jerusalem\n\nwill please the LORD,\n\nas in the days of old, as in years gone by.\n\nLo, I will send you\n\nElijah, the prophet,\n\nBefore the day of the LORD comes,\n\nthe great and terrible day,\n\nTo turn the hearts of the fathers to their children,\n\nand the hearts of the children to their fathers,\n\nLest I come and strike\n\nthe land with doom."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 25:4-5ab, 8-9, 10 and 14",
+              "content": "R. (see Luke 21:28) Lift up your heads and see; your redemption is near at hand.\n\nYour ways, O LORD, make known to me;\n\nteach me your paths,\n\nGuide me in your truth and teach me,\n\nfor you are God my savior.\n\nR. Lift up your heads and see; your redemption is near at hand.\n\nGood and upright is the LORD;\n\nthus he shows sinners the way.\n\nHe guides the humble to justice,\n\nhe teaches the humble his way.\n\nR. Lift up your heads and see; your redemption is near at hand.\n\nAll the paths of the LORD are kindness and constancy\n\ntoward those who keep his covenant and his decrees.\n\nThe friendship of the LORD is with those who fear him,\n\nand his covenant, for their instruction.\n\nR. Lift up your heads and see; your redemption is near at hand.",
+              "response": "R. (see Luke 21:28) Lift up your heads and see; your redemption is near at hand."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia",
+              "content": "R. Alleluia, alleluia.\n\nO King of all nations and keystone of the Church;\n\ncome and save man, whom you formed from the dust!\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 1:57-66",
+              "content": "When the time arrived for Elizabeth to have her child\n\nshe gave birth to a son.\n\nHer neighbors and relatives heard\n\nthat the Lord had shown his great mercy toward her,\n\nand they rejoiced with her.\n\nWhen they came on the eighth day to circumcise the child,\n\nthey were going to call him Zechariah after his father,\n\nbut his mother said in reply,\n\n“No. He will be called John.”\n\nBut they answered her,\n\n“There is no one among your relatives who has this name.”\n\nSo they made signs, asking his father what he wished him to be called.\n\nHe asked for a tablet and wrote, “John is his name,”\n\nand all were amazed.\n\nImmediately his mouth was opened, his tongue freed,\n\nand he spoke blessing God.\n\nThen fear came upon all their neighbors,\n\nand all these matters were discussed\n\nthroughout the hill country of Judea.\n\nAll who heard these things took them to heart, saying,\n\n“What, then, will this child be?\n\nFor surely the hand of the Lord was with him.”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-24": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-24": {
+          "date": "2026-12-24",
+          "liturgical_date": "Thursday of the Fourth Week of Advent\n\nMass in the Morning",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 2 Samuel 7:1-5, 8b-12, 14a, 16",
+              "content": "When King David was settled in his palace,\n\nand the LORD had given him rest from his enemies on every side,\n\nhe said to Nathan the prophet,\n\n“Here I am living in a house of cedar,\n\nwhile the ark of God dwells in a tent!”\n\nNathan answered the king,\n\n“Go, do whatever you have in mind,\n\nfor the LORD is with you.”\n\nBut that night the LORD spoke to Nathan and said:\n\n“Go, tell my servant David, ‘Thus says the LORD:\n\nShould you build me a house to dwell in?\n\n“‘It was I who took you from the pasture\n\nand from the care of the flock\n\nto be commander of my people Israel.\n\nI have been with you wherever you went,\n\nand I have destroyed all your enemies before you.\n\nAnd I will make you famous like the great ones of the earth.\n\nI will fix a place for my people Israel;\n\nI will plant them so that they may dwell in their place\n\nwithout further disturbance.\n\nNeither shall the wicked continue to afflict them as they did of old,\n\nsince the time I first appointed judges over my people Israel.\n\nI will give you rest from all your enemies.\n\nThe LORD also reveals to you\n\nthat he will establish a house for you.\n\nAnd when your time comes and you rest with your ancestors,\n\nI will raise up your heir after you, sprung from your loins,\n\nand I will make his Kingdom firm.\n\nI will be a father to him,\n\nand he shall be a son to me.\n\nYour house and your Kingdom shall endure forever before me;\n\nyour throne shall stand firm forever.’”"
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 89:2-3, 4-5, 27 and 29",
+              "content": "R. (2) For ever I will sing the goodness of the Lord.\n\nThe favors of the LORD I will sing forever;\n\nthrough all generations my mouth shall proclaim your faithfulness.\n\nFor you have said, “My kindness is established forever”;\n\nin heaven you have confirmed your faithfulness.\n\nR. For ever I will sing the goodness of the Lord.\n\n“I have made a covenant with my chosen one,\n\nI have sworn to David my servant:\n\nForever will I confirm your posterity\n\nand establish your throne for all generations.”\n\nR. For ever I will sing the goodness of the Lord.\n\n“He shall say of me, ‘You are my father,\n\nmy God, the rock, my savior.’\n\nForever I will maintain my kindness toward him,\n\nand my covenant with him stands firm.”\n\nR. For ever I will sing the goodness of the Lord.",
+              "response": "R. (2) For ever I will sing the goodness of the Lord."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia",
+              "content": "R. Alleluia, alleluia.\n\nO Radiant Dawn,\n\nsplendor of eternal light, sun of justice:\n\ncome and shine on those who dwell in darkness and in the shadow of death.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 1:67-79",
+              "content": "Zechariah his father, filled with the Holy Spirit, prophesied, saying:\n\n“Blessed be the Lord, the God of Israel;\n\nfor he has come to his people and set them free.\n\nHe has raised up for us a mighty Savior,\n\nborn of the house of his servant David.\n\nThrough his prophets he promised of old\n\nthat he would save us from our enemies,\n\nfrom the hands of all who hate us.\n\nHe promised to show mercy to our fathers\n\nand to remember his holy covenant.\n\nThis was the oath he swore to our father Abraham:\n\nto set us free from the hand of our enemies,\n\nfree to worship him without fear,\n\nholy and righteous in his sight\n\nall the days of our life.\n\nYou, my child, shall be called the prophet of the Most High,\n\nfor you will go before the Lord to prepare his way,\n\nto give his people knowledge of salvation\n\nby the forgiveness of their sins.\n\nIn the tender compassion of our God\n\nthe dawn from on high shall break upon us,\n\nto shine on those who dwell in darkness and the shadow of death,\n\nand to guide our feet into the way of peace.”"
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-25": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-25": {
+          "date": "2026-12-25",
+          "liturgical_date": "The Nativity of the Lord (Christmas)\n\nMass during the Day",
+          "liturgical_color": "white",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading I Isaiah 52:7-10",
+              "content": "How beautiful upon the mountains\n\nare the feet of him who brings glad tidings,\n\nannouncing peace, bearing good news,\n\nannouncing salvation, and saying to Zion,\n\n“Your God is King!”\n\nHark! Your sentinels raise a cry,\n\ntogether they shout for joy,\n\nfor they see directly, before their eyes,\n\nthe LORD restoring Zion.\n\nBreak out together in song,\n\nO ruins of Jerusalem!\n\nFor the LORD comforts his people,\n\nhe redeems Jerusalem.\n\nThe LORD has bared his holy arm\n\nin the sight of all the nations;\n\nall the ends of the earth will behold\n\nthe salvation of our God."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 98:1, 2-3, 3-4, 5-6.",
+              "content": "R. (3c) All the ends of the earth have seen the saving power of God.\n\nSing to the LORD a new song,\n\nfor he has done wondrous deeds;\n\nhis right hand has won victory for him,\n\nhis holy arm.\n\nR. All the ends of the earth have seen the saving power of God.\n\nThe LORD has made his salvation known:\n\nin the sight of the nations he has revealed his justice.\n\nHe has remembered his kindness and his faithfulness\n\ntoward the house of Israel.\n\nR. All the ends of the earth have seen the saving power of God.\n\nAll the ends of the earth have seen\n\nthe salvation by our God.\n\nSing joyfully to the LORD, all you lands;\n\nbreak into song; sing praise.\n\nR. All the ends of the earth have seen the saving power of God.\n\nSing praise to the LORD with the harp,\n\nwith the harp and melodious song.\n\nWith trumpets and the sound of the horn\n\nsing joyfully before the King, the LORD.\n\nR. All the ends of the earth have seen the saving power of God.",
+              "response": "R. (3c) All the ends of the earth have seen the saving power of God."
+            },
+            "second_reading": {
+              "citation": "Reading II Hebrews 1:1-6",
+              "content": "Brothers and sisters:\n\nIn times past, God spoke in partial and various ways\n\nto our ancestors through the prophets;\n\nin these last days, he has spoken to us through the Son,\n\nwhom he made heir of all things\n\nand through whom he created the universe,\n\nwho is the refulgence of his glory,\n\nthe very imprint of his being,\n\nand who sustains all things by his mighty word.\n\nWhen he had accomplished purification from sins,\n\nhe took his seat at the right hand of the Majesty on high,\n\nas far superior to the angels\n\nas the name he has inherited is more excellent than theirs.\n\nFor to which of the angels did God ever say:\n\nYou are my son; this day I have begotten you?\n\nOr again:\n\nI will be a father to him, and he shall be a son to me?\n\nAnd again, when he leads the firstborn into the world, he says:\n\nLet all the angels of God worship him."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia",
+              "content": "R. Alleluia, alleluia.\n\nA holy day has dawned upon us.\n\nCome, you nations, and adore the Lord.\n\nFor today a great light has come upon the earth.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel John 1:1-18",
+              "content": "In the beginning was the Word,\n\nand the Word was with God,\n\nand the Word was God.\n\nHe was in the beginning with God.\n\nAll things came to be through him,\n\nand without him nothing came to be.\n\nWhat came to be through him was life,\n\nand this life was the light of the human race;\n\nthe light shines in the darkness,\n\nand the darkness has not overcome it.\n\nA man named John was sent from God.\n\nHe came for testimony, to testify to the light,\n\nso that all might believe through him.\n\nHe was not the light,\n\nbut came to testify to the light.\n\nThe true light, which enlightens everyone, was coming into the world.\n\nHe was in the world,\n\nand the world came to be through him,\n\nbut the world did not know him.\n\nHe came to what was his own,\n\nbut his own people did not accept him.\n\nBut to those who did accept him\n\nhe gave power to become children of God,\n\nto those who believe in his name,\n\nwho were born not by natural generation\n\nnor by human choice nor by a man’s decision\n\nbut of God.\n\nAnd the Word became flesh\n\nand made his dwelling among us,\n\nand we saw his glory,\n\nthe glory as of the Father’s only Son,\n\nfull of grace and truth.\n\nJohn testified to him and cried out, saying,\n\n“This was he of whom I said,\n\n‘The one who is coming after me ranks ahead of me\n\nbecause he existed before me.’”\n\nFrom his fullness we have all received,\n\ngrace in place of grace,\n\nbecause while the law was given through Moses,\n\ngrace and truth came through Jesus Christ.\n\nNo one has ever seen God.\n\nThe only Son, God, who is at the Father’s side,\n\nhas revealed him.\n\nOR:\n\nJohn 1:1-5, 9-14\n\nIn the beginning was the Word,\n\nand the Word was with God,\n\nand the Word was God.\n\nHe was in the beginning with God.\n\nAll things came to be through him,\n\nand without him nothing came to be.\n\nWhat came to be through him was life,\n\nand this life was the light of the human race;\n\nthe light shines in the darkness,\n\nand the darkness has not overcome it.\n\nThe true light, which enlightens everyone, was coming into the world.\n\nHe was in the world,\n\nand the world came to be through him,\n\nbut the world did not know him.\n\nHe came to what was his own,\n\nbut his own people did not accept him.\n\nBut to those who did accept him\n\nhe gave power to become children of God,\n\nto those who believe in his name,\n\nwho were born not by natural generation\n\nnor by human choice nor by a man’s decision\n\nbut of God.\n\nAnd the Word became flesh\n\nand made his dwelling among us,\n\nand we saw his glory,\n\nthe glory as of the Father’s only Son,\n\nfull of grace and truth."
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-26": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-26": {
+          "date": "2026-12-26",
+          "liturgical_date": "Feast of Saint Stephen, First Martyr",
+          "liturgical_color": "red",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Acts 6:8-10; 7:54-59",
+              "content": "Stephen, filled with grace and power,\n\nwas working great wonders and signs among the people.\n\nCertain members of the so-called Synagogue of Freedmen,\n\nCyrenians, and Alexandrians,\n\nand people from Cilicia and Asia,\n\ncame forward and debated with Stephen,\n\nbut they could not withstand the wisdom and the spirit with which he spoke.\n\nWhen they heard this, they were infuriated,\n\nand they ground their teeth at him.\n\nBut he, filled with the Holy Spirit,\n\nlooked up intently to heaven\n\nand saw the glory of God and Jesus standing at the right hand of God,\n\nand he said,\n\n\"Behold, I see the heavens opened and the Son of Man\n\nstanding at the right hand of God.\"\n\nBut they cried out in a loud voice, covered their ears,\n\nand rushed upon him together.\n\nThey threw him out of the city, and began to stone him.\n\nThe witnesses laid down their cloaks\n\nat the feet of a young man named Saul.\n\nAs they were stoning Stephen, he called out\n\n\"Lord Jesus, receive my spirit.\""
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 31:3cd-4, 6 and 8ab, 16bc and 17",
+              "content": "R. (6) Into your hands, O Lord, I commend my spirit.\n\nBe my rock of refuge,\n\na stronghold to give me safety.\n\nYou are my rock and my fortress;\n\nfor your name's sake you will lead and guide me.\n\nR. Into your hands, O Lord, I commend my spirit.\n\nInto your hands I commend my spirit;\n\nyou will redeem me, O LORD, O faithful God.\n\nI will rejoice and be glad because of your mercy.\n\nR. Into your hands, O Lord, I commend my spirit.\n\nRescue me from the clutches of my enemies and my persecutors.\n\nLet your face shine upon your servant;\n\nsave me in your kindness.\n\nR. Into your hands, O Lord, I commend my spirit.",
+              "response": "R. (6) Into your hands, O Lord, I commend my spirit."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Psalm 118:26a, 27a",
+              "content": "R. Alleluia, alleluia.\n\nBlessed is he who comes in the name of the LORD:\n\nthe LORD is God and has given us light.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Matthew 10:17-22",
+              "content": "Jesus said to his disciples:\n\n\"Beware of men, for they will hand you over to courts\n\nand scourge you in their synagogues,\n\nand you will be led before governors and kings for my sake\n\nas a witness before them and the pagans.\n\nWhen they hand you over,\n\ndo not worry about how you are to speak\n\nor what you are to say.\n\nYou will be given at that moment what you are to say.\n\nFor it will not be you who speak\n\nbut the Spirit of your Father speaking through you.\n\nBrother will hand over brother to death,\n\nand the father his child;\n\nchildren will rise up against parents and have them put to death.\n\nYou will be hated by all because of my name,\n\nbut whoever endures to the end will be saved.\""
+            }
+          },
+          "saint_of_day": {
+            "name": "Stephen, First Martyr",
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-27": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-27": {
+          "date": "2026-12-27",
+          "liturgical_date": "The Holy Family of Jesus, Mary and Joseph",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 Sirach 3:2-6, 12-14",
+              "content": "God sets a father in honor over his children;\na mother’s authority he confirms over her sons.\nWhoever honors his father atones for sins,\nand preserves himself from them.\nWhen he prays, he is heard;\nhe stores up riches who reveres his mother.\nWhoever honors his father is gladdened by children,\nand, when he prays, is heard.\nWhoever reveres his father will live a long life;\nhe who obeys his father brings comfort to his mother.\n\nMy son, take care of your father when he is old;\ngrieve him not as long as he lives.\nEven if his mind fail, be considerate of him;\nrevile him not all the days of his life;\nkindness to a father will not be forgotten,\nfirmly planted against the debt of your sins\n—a house raised in justice to you.\n\nor\n\nGenesis 15:1-6; 21:1-3\n\nThe word of the LORD came to Abram in a vision, saying:\n“Fear not, Abram!\nI am your shield;\nI will make your reward very great.”\nBut Abram said,\n“O Lord GOD, what good will your gifts be,\nif I keep on being childless\nand have as my heir the steward of my house, Eliezer?”\nAbram continued,\n“See, you have given me no offspring,\nand so one of my servants will be my heir.”\nThen the word of the LORD came to him:\n“No, that one shall not be your heir;\nyour own issue shall be your heir.”\nThe Lord took Abram outside and said,\n“Look up at the sky and count the stars, if you can.\nJust so,” he added, “shall your descendants be.”\nAbram put his faith in the LORD,\nwho credited it to him as an act of righteousness.\n\nThe LORD took note of Sarah as he had said he would;\nhe did for her as he had promised.\nSarah became pregnant and bore Abraham a son in his old age,\nat the set time that God had stated.\nAbraham gave the name Isaac to this son of his\nwhom Sarah bore him."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 128:1-2, 3, 4-5.",
+              "content": "R. (cf. 1) Blessed are those who fear the Lord and walk in his ways.\nBlessed is everyone who fears the LORD,\nwho walks in his ways!\nFor you shall eat the fruit of your handiwork;\nblessed shall you be, and favored.\nR. Blessed are those who fear the Lord and walk in his ways.\nYour wife shall be like a fruitful vine\nin the recesses of your home;\nyour children like olive plants\naround your table.\nR. Blessed are those who fear the Lord and walk in his ways.\nBehold, thus is the man blessed\nwho fears the LORD.\nThe LORD bless you from Zion:\nmay you see the prosperity of Jerusalem\nall the days of your life.\nR. Blessed are those who fear the Lord and walk in his ways.\n\nor\n\nPsalm 105:1-2, 3-4, 5-6, 8-9\n\nR. (7a , 8a) The Lord remembers his covenant for ever.\nGive thanks to the LORD, invoke his name;\nmake known among the nations his deeds.\nSing to him, sing his praise,\nproclaim all his wondrous deeds.\nR. The Lord remembers his covenant for ever.\nGlory in his holy name;\nrejoice, O hearts that seek the LORD!\nLook to the LORD in his strength;\nconstantly seek his face.\nR. The Lord remembers his covenant for ever.\nYou descendants of Abraham, his servants,\nsons of Jacob, his chosen ones!\nHe, the LORD, is our God;\nthroughout the earth his judgments prevail.\nR. The Lord remembers his covenant for ever.\nHe remembers forever his covenant\nwhich he made binding for a thousand generations\nwhich he entered into with Abraham\nand by his oath to Isaac.\nR. The Lord remembers his covenant for ever.",
+              "response": "R. (cf. 1) Blessed are those who fear the Lord and walk in his ways."
+            },
+            "second_reading": {
+              "citation": "Reading 2 Colossians 3:12-21",
+              "content": "Brothers and sisters:\nPut on, as God’s chosen ones, holy and beloved,\nheartfelt compassion, kindness, humility, gentleness, and patience,\nbearing with one another and forgiving one another,\nif one has a grievance against another;\nas the Lord has forgiven you, so must you also do.\nAnd over all these put on love,\nthat is, the bond of perfection.\nAnd let the peace of Christ control your hearts,\nthe peace into which you were also called in one body.\nAnd be thankful.\nLet the word of Christ dwell in you richly,\nas in all wisdom you teach and admonish one another,\nsinging psalms, hymns, and spiritual songs\nwith gratitude in your hearts to God.\nAnd whatever you do, in word or in deed,\ndo everything in the name of the Lord Jesus,\ngiving thanks to God the Father through him.\n\nWives, be subordinate to your husbands,\nas is proper in the Lord.\nHusbands, love your wives,\nand avoid any bitterness toward them.\nChildren, obey your parents in everything,\nfor this is pleasing to the Lord.\nFathers, do not provoke your children,\nso they may not become discouraged.\n\nOr\nColossians 3:12-17\n\nBrothers and sisters:\nPut on, as God’s chosen ones, holy and beloved,\nheartfelt compassion, kindness, humility, gentleness, and patience,\nbearing with one another and forgiving one another,\nif one has a grievance against another;\nas the Lord has forgiven you, so must you also do.\nAnd over all these put on love,\nthat is, the bond of perfection.\nAnd let the peace of Christ control your hearts,\nthe peace into which you were also called in one body.\nAnd be thankful.\nLet the word of Christ dwell in you richly,\nas in all wisdom you teach and admonish one another,\nsinging psalms, hymns, and spiritual songs\nwith gratitude in your hearts to God.\nAnd whatever you do, in word or in deed,\ndo everything in the name of the Lord Jesus,\ngiving thanks to God the Father through him.\n\nOr\n\nHebrews 11:8, 11-12, 17-19\n\nBrothers and sisters:\nBy faith Abraham obeyed when he was called to go out to a place\nthat he was to receive as an inheritance;\nhe went out, not knowing where he was to go.\nBy faith he received power to generate,\neven though he was past the normal age\n--and Sarah herself was sterile--\nfor he thought that the one who had made the promise was trustworthy.\nSo it was that there came forth from one man,\nhimself as good as dead,\ndescendants as numerous as the stars in the sky\nand as countless as the sands on the seashore.\n\nBy faith Abraham, when put to the test, offered up Isaac,\nand he who had received the promises was ready to offer\nhis only son,\nof whom it was said,\n“Through Isaac descendants shall bear your name.”\nHe reasoned that God was able to raise even from the dead,\nand he received Isaac back as a symbol."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Colossians 3:15a, 16a",
+              "content": "R. Alleluia, alleluia.\nLet the peace of Christ control your hearts;\nlet the word of Christ dwell in you richly.\nR. Alleluia, alleluia.\n\nOr\nHebrews 1:1-2\n\nR. Alleluia, alleluia.\nIn the past God spoke to our ancestors through the prophets;\nin these last days, he has spoken to us through the Son.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 2:22-40",
+              "content": "When the days were completed for their purification\naccording to the law of Moses,\nThey took him up to Jerusalem\nto present him to the Lord,\njust as it is written in the law of the Lord,\nEvery male that opens the womb shall be consecrated to the Lord,\nand to offer the sacrifice of\na pair of turtledoves or two young pigeons,\nin accordance with the dictate in the law of the Lord.\n\nNow there was a man in Jerusalem whose name was Simeon.\nThis man was righteous and devout,\nawaiting the consolation of Israel,\nand the Holy Spirit was upon him.\nIt had been revealed to him by the Holy Spirit\nthat he should not see death\nbefore he had seen the Christ of the Lord.\nHe came in the Spirit into the temple;\nand when the parents brought in the child Jesus\nto perform the custom of the law in regard to him,\nHe took him into his arms and blessed God, saying:\n“Now, Master, you may let your servant go\nin peace, according to your word,\nfor my eyes have seen your salvation,\nwhich you prepared in sight of all the peoples,\na light for revelation to the Gentiles,\nand glory for your people Israel.”\nThe child’s father and mother were amazed at what was said about him;\nand Simeon blessed them and said to Mary his mother,\n“Behold, this child is destined\nfor the fall and rise of many in Israel,\nand to be a sign that will be contradicted\n—and you yourself a sword will pierce—\nso that the thoughts of many hearts may be revealed.”\nThere was also a prophetess, Anna,\nthe daughter of Phanuel, of the tribe of Asher.\nShe was advanced in years,\nhaving lived seven years with her husband after her marriage,\nand then as a widow until she was eighty-four.\nShe never left the temple,\nbut worshiped night and day with fasting and prayer.\nAnd coming forward at that very time,\nshe gave thanks to God and spoke about the child\nto all who were awaiting the redemption of Jerusalem.\n\nWhen they had fulfilled all the prescriptions\nof the law of the Lord,\nthey returned to Galilee,\nto their own town of Nazareth.\nThe child grew and became strong, filled with wisdom;\nand the favor of God was upon him.\nOr\n\nLuke 2:22, 39-40\n\nWhen the days were completed for their purification\naccording to the law of Moses,\nthey took him up to Jerusalem\nto present him to the Lord.\n\nWhen they had fulfilled all the prescriptions\nof the law of the Lord,\nthey returned to Galilee,\nto their own town of Nazareth.\nThe child grew and became strong, filled with wisdom;\nand the favor of God was upon him."
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-28": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-28": {
+          "date": "2026-12-28",
+          "liturgical_date": "Feast of the Holy Innocents, Martyrs",
+          "liturgical_color": "red",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 1 John 1:5—2:2",
+              "content": "Beloved:\nThis is the message that we have heard from Jesus Christ\nand proclaim to you:\nGod is light, and in him there is no darkness at all.\nIf we say, \"We have fellowship with him,\"\nwhile we continue to walk in darkness,\nwe lie and do not act in truth.\nBut if we walk in the light as he is in the light,\nthen we have fellowship with one another,\nand the Blood of his Son Jesus cleanses us from all sin.\nIf we say, \"We are without sin,\"\nwe deceive ourselves, and the truth is not in us.\nIf we acknowledge our sins, he is faithful and just\nand will forgive our sins and cleanse us from every wrongdoing.\nIf we say, \"We have not sinned,\" we make him a liar,\nand his word is not in us.\n\nMy children, I am writing this to you\nso that you may not commit sin.\nBut if anyone does sin, we have an Advocate with the Father,\nJesus Christ the righteous one.\nHe is expiation for our sins,\nand not for our sins only but for those of the whole world."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 124:2-3, 4-5, 7cd-8",
+              "content": "R. (7) Our soul has been rescued like a bird from the fowler's snare.\nHad not the LORD been with us—\nWhen men rose up against us,\nthen would they have swallowed us alive,\nWhen their fury was inflamed against us.\nR. Our soul has been rescued like a bird from the fowler's snare.\nThen would the waters have overwhelmed us;\nThe torrent would have swept over us;\nover us then would have swept the raging waters.\nR. Our soul has been rescued like a bird from the fowler's snare.\nBroken was the snare,\nand we were freed.\nOur help is in the name of the LORD,\nwho made heaven and earth.\nR. Our soul has been rescued like a bird from the fowler's snare.",
+              "response": "R. (7) Our soul has been rescued like a bird from the fowler's snare."
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia See",
+              "content": "R. Alleluia, alleluia.\nWe praise you, O God,\nwe acclaim you as Lord;\nthe white robed army of martyrs praise you.\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Matthew 2:13-18",
+              "content": "When the magi had departed, behold,\nthe angel of the Lord appeared to Joseph in a dream and said,\n\"Rise, take the child and his mother, flee to Egypt,\nand stay there until I tell you.\nHerod is going to search for the child to destroy him.\"\nJoseph rose and took the child and his mother by night\nand departed for Egypt.\nHe stayed there until the death of Herod,\nthat what the Lord had said through the prophet might be fulfilled,\nOut of Egypt I called my son.\n\nWhen Herod realized that he had been deceived by the magi,\nhe became furious.\nHe ordered the massacre of all the boys in Bethlehem and its vicinity\ntwo years old and under,\nin accordance with the time he had ascertained from the magi.\nThen was fulfilled what had been said through Jeremiah the prophet:\n\nA voice was heard in Ramah,\nsobbing and loud lamentation;\nRachel weeping for her children,\nand she would not be consoled,\nsince they were no more."
+            }
+          },
+          "saint_of_day": {
+            "name": "the Holy Innocents, Martyrs",
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-29": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-29": {
+          "date": "2026-12-29",
+          "liturgical_date": "The Fifth Day in the Octave of Christmas",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 1 John 2:3-11",
+              "content": "Beloved:\n\nThe way we may be sure that we know Jesus\n\nis to keep his commandments.\n\nWhoever says, \"I know him,\" but does not keep his commandments\n\nis a liar, and the truth is not in him.\n\nBut whoever keeps his word,\n\nthe love of God is truly perfected in him.\n\nThis is the way we may know that we are in union with him:\n\nwhoever claims to abide in him ought to walk just as he walked.\n\nBeloved, I am writing no new commandment to you\n\nbut an old commandment that you had from the beginning.\n\nThe old commandment is the word that you have heard.\n\nAnd yet I do write a new commandment to you,\n\nwhich holds true in him and among you,\n\nfor the darkness is passing away,\n\nand the true light is already shining.\n\nWhoever says he is in the light,\n\nyet hates his brother, is still in the darkness.\n\nWhoever loves his brother remains in the light,\n\nand there is nothing in him to cause a fall.\n\nWhoever hates his brother is in darkness;\n\nhe walks in darkness\n\nand does not know where he is going\n\nbecause the darkness has blinded his eyes."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 96:1-2a, 2b-3, 5b-6",
+              "content": "R. (11a) Let the heavens be glad and the earth rejoice!\n\nSing to the LORD a new song;\n\nsing to the LORD, all you lands.\n\nSing to the LORD; bless his name.\n\nR. Let the heavens be glad and the earth rejoice!\n\nAnnounce his salvation, day after day.\n\nTell his glory among the nations;\n\namong all peoples, his wondrous deeds.\n\nR. Let the heavens be glad and the earth rejoice!\n\nThe LORD made the heavens.\n\nSplendor and majesty go before him;\n\npraise and grandeur are in his sanctuary.\n\nR. Let the heavens be glad and the earth rejoice!",
+              "response": "R. (11a) Let the heavens be glad and the earth rejoice!"
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia Luke 2:32",
+              "content": "R. Alleluia, alleluia.\n\nA light of revelation to the Gentiles\n\nand glory for your people Israel.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 2:22-35",
+              "content": "When the days were completed for their purification\n\naccording to the law of Moses,\n\nthe parents of Jesus took him up to Jerusalem\n\nto present him to the Lord,\n\njust as it is written in the law of the Lord,\n\nEvery male that opens the womb shall be consecrated to the Lord,\n\nand to offer the sacrifice of\n\na pair of turtledoves or two young pigeons,\n\nin accordance with the dictate in the law of the Lord.\n\nNow there was a man in Jerusalem whose name was Simeon.\n\nThis man was righteous and devout,\n\nawaiting the consolation of Israel,\n\nand the Holy Spirit was upon him.\n\nIt had been revealed to him by the Holy Spirit\n\nthat he should not see death\n\nbefore he had seen the Christ of the Lord.\n\nHe came in the Spirit into the temple;\n\nand when the parents brought in the child Jesus\n\nto perform the custom of the law in regard to him,\n\nhe took him into his arms and blessed God, saying:\n\n\"Lord, now let your servant go in peace;\n\nyour word has been fulfilled:\n\nmy own eyes have seen the salvation\n\nwhich you prepared in the sight of every people,\n\na light to reveal you to the nations\n\nand the glory of your people Israel.\"\n\nThe child's father and mother were amazed at what was said about him;\n\nand Simeon blessed them and said to Mary his mother,\n\n\"Behold, this child is destined\n\nfor the fall and rise of many in Israel,\n\nand to be a sign that will be contradicted\n\n(and you yourself a sword will pierce)\n\nso that the thoughts of many hearts may be revealed.\""
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-30": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-30": {
+          "date": "2026-12-30",
+          "liturgical_date": "The Sixth Day in the Octave of Christmas",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading 1 1 John 2:12-17",
+              "content": "I am writing to you, children,\n\nbecause your sins have been forgiven for his name's sake.\n\nI am writing to you, fathers,\n\nbecause you know him who is from the beginning.\n\nI am writing to you, young men,\n\nbecause you have conquered the Evil One.\n\nI write to you, children,\n\nbecause you know the Father.\n\nI write to you, fathers,\n\nbecause you know him who is from the beginning.\n\nI write to you, young men,\n\nbecause you are strong and the word of God remains in you,\n\nand you have conquered the Evil One.\n\nDo not love the world or the things of the world.\n\nIf anyone loves the world, the love of the Father is not in him.\n\nFor all that is in the world,\n\nsensual lust, enticement for the eyes, and a pretentious life,\n\nis not from the Father but is from the world.\n\nYet the world and its enticement are passing away.\n\nBut whoever does the will of God remains forever."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 96:7-8a, 8b-9, 10",
+              "content": "R. (11a) Let the heavens be glad and the earth rejoice!\n\nGive to the LORD, you families of nations,\n\ngive to the LORD glory and praise;\n\ngive to the LORD the glory due his name!\n\nR. Let the heavens be glad and the earth rejoice!\n\nBring gifts, and enter his courts;\n\nworship the LORD in holy attire.\n\nTremble before him, all the earth.\n\nR. Let the heavens be glad and the earth rejoice!\n\nSay among the nations: The LORD is king.\n\nHe has made the world firm, not to be moved;\n\nhe governs the peoples with equity.\n\nR. Let the heavens be glad and the earth rejoice!",
+              "response": "R. (11a) Let the heavens be glad and the earth rejoice!"
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia",
+              "content": "R. Alleluia, alleluia.\n\nA holy day has dawned upon us.\n\nCome, you nations, and adore the Lord.\n\nToday a great light has come upon the earth.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel Luke 2:36-40",
+              "content": "There was a prophetess, Anna,\n\nthe daughter of Phanuel, of the tribe of Asher.\n\nShe was advanced in years,\n\nhaving lived seven years with her husband after her marriage,\n\nand then as a widow until she was eighty-four.\n\nShe never left the temple,\n\nbut worshiped night and day with fasting and prayer.\n\nAnd coming forward at that very time,\n\nshe gave thanks to God and spoke about the child\n\nto all who were awaiting the redemption of Jerusalem.\n\nWhen they had fulfilled all the prescriptions\n\nof the law of the Lord,\n\nthey returned to Galilee,\n\nto their own town of Nazareth.\n\nThe child grew and became strong, filled with wisdom;\n\nand the favor of God was upon him."
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    },
+    "2026-12-31": {
+      "meta": {
+        "version": "1.0",
+        "last_updated": "2026-08-02T03:31:18.105Z",
+        "source": "bible.usccb.org",
+        "liturgical_year": "2026"
+      },
+      "daily_readings": {
+        "2026-12-31": {
+          "date": "2026-12-31",
+          "liturgical_date": "The Seventh Day in the Octave of Christmas",
+          "liturgical_color": "green",
+          "readings": {
+            "first_reading": {
+              "citation": "Reading I 1 John 2:18-21",
+              "content": "Children, it is the last hour;\n\nand just as you heard that the antichrist was coming,\n\nso now many antichrists have appeared.\n\nThus we know this is the last hour.\n\nThey went out from us, but they were not really of our number;\n\nif they had been, they would have remained with us.\n\nTheir desertion shows that none of them was of our number.\n\nBut you have the anointing that comes from the Holy One,\n\nand you all have knowledge.\n\nI write to you not because you do not know the truth\n\nbut because you do, and because every lie is alien to the truth."
+            },
+            "responsorial_psalm": {
+              "citation": "Responsorial Psalm Psalm 96:1-2, 11-12, 13",
+              "content": "R. (11a) Let the heavens be glad and the earth rejoice!\n\nSing to the LORD a new song;\n\nsing to the LORD, all you lands.\n\nSing to the LORD; bless his name;\n\nannounce his salvation, day after day.\n\nR. Let the heavens be glad and the earth rejoice!\n\nLet the heavens be glad and the earth rejoice;\n\nlet the sea and what fills it resound;\n\nlet the plains be joyful and all that is in them!\n\nThen shall all the trees of the forest exult before the LORD.\n\nR. Let the heavens be glad and the earth rejoice!\n\nThe LORD comes,\n\nhe comes to rule the earth.\n\nHe shall rule the world with justice\n\nand the peoples with his constancy.\n\nR. Let the heavens be glad and the earth rejoice!",
+              "response": "R. (11a) Let the heavens be glad and the earth rejoice!"
+            },
+            "gospel_acclamation": {
+              "citation": "Alleluia John 1:14a, 12a",
+              "content": "R. Alleluia, alleluia.\n\nThe Word of God became flesh and dwelt among us.\n\nTo those who accepted him\n\nhe gave power to become the children of God.\n\nR. Alleluia, alleluia."
+            },
+            "gospel": {
+              "citation": "Gospel John 1:1-18",
+              "content": "In the beginning was the Word,\n\nand the Word was with God,\n\nand the Word was God.\n\nHe was in the beginning with God.\n\nAll things came to be through him,\n\nand without him nothing came to be.\n\nWhat came to be through him was life,\n\nand this life was the light of the human race;\n\nthe light shines in the darkness,\n\nand the darkness has not overcome it.\n\nA man named John was sent from God.\n\nHe came for testimony, to testify to the light,\n\nso that all might believe through him.\n\nHe was not the light,\n\nbut came to testify to the light.\n\nThe true light, which enlightens everyone, was coming into the world.\n\nHe was in the world,\n\nand the world came to be through him,\n\nbut the world did not know him.\n\nHe came to what was his own,\n\nbut his own people did not accept him.\n\nBut to those who did accept him\n\nhe gave power to become children of God,\n\nto those who believe in his name,\n\nwho were born not by natural generation\n\nnor by human choice nor by a man’s decision\n\nbut of God.\n\nAnd the Word became flesh\n\nand made his dwelling among us,\n\nand we saw his glory,\n\nthe glory as of the Father’s only-begotten Son,\n\nfull of grace and truth.\n\nJohn testified to him and cried out, saying,\n\n“This was he of whom I said,\n\n‘The one who is coming after me ranks ahead of me\n\nbecause he existed before me.’”\n\nFrom his fullness we have all received,\n\ngrace in place of grace,\n\nbecause while the law was given through Moses,\n\ngrace and truth came through Jesus Christ.\n\nNo one has ever seen God.\n\nThe only-begotten Son, God, who is at the Father’s side,\n\nhas revealed him."
+            }
+          },
+          "saint_of_day": {
+            "name": null,
+            "short_bio": "Brief biography (Premium feature)",
+            "premium_content": true
+          }
+        }
+      }
+    }
+  }
+}
